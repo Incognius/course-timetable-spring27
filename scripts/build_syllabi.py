@@ -2,6 +2,7 @@
 
   python scripts/build_syllabi.py          # M26: data/raw/syllabus.txt -> js/syllabi.js
   python scripts/build_syllabi.py s26      # S26: data/raw/syllabus-s26.txt -> js/syllabi-s26.js
+  python scripts/build_syllabi.py s27      # S27: data/raw/syllabus-s27.txt -> js/syllabi-s27.js
 
 The S26 (Spring 2026) output is used as stand-in course details for the
 Spring 2027 courses that were also offered in Spring 2026; it also keeps each
@@ -99,14 +100,51 @@ FACULTY_FALLBACK_S26 = {
     "SC1.420": "Subhadip Mitra",
 }
 
+# Same for the Spring 2027 syllabus doc. Courses marked "New"/"TBD" there use
+# the code (or NEW-n placeholder) from CourseOfferings-S27 / js/data-s27.js.
+TITLE_TO_CODE_S27 = {
+    "arts 1 and 2": "OC2.102",
+    "behavioral research: statistical methods": "CG3.403",
+    "introduction to human sciences": "HS8.102",
+    "introduction to linguistics 2:": "CL1.102",
+    "mechatronics system design": "EC4.404",
+    "the mathematics of information: theory and application": "EC5.207",
+    "thinking and knowing in the human sciences – i": "HS0.201",
+    "cyber law and cybersecurity": "NEW-3",
+    "debates in indian philosophy": "HS0.306",
+    "algorithmic ethics": "HS0.224",
+    # Index row: "Condensed Matter Physics with Ultracold atoms", Rukmani Bai.
+    "condensed matter physics: quantum many-body systems": "NEW-4",
+    "literary translation: theory and practice": "HS1.211",
+    "ethics in applied linguistics research": "HS0.225",
+    "speculative design": "NEW-2",
+    "multimodal natural language processing": "NEW-1",
+}
+# S27 syllabus codes that differ from CourseOfferings-S27 (same course title).
+CODE_REMAP_S27 = {
+    "CS9.434": "CG4.401",   # Music, Mind, and Technology
+    "HS1.304": "HS1.305",   # Ethics of Witnessing
+}
+# In the S27 syllabus but not in CourseOfferings-S27-V1, so not on the site.
+NOT_OFFERED_S27 = {
+    "science and literature", "personal financial planning",
+    "topics in architectures for nlp", "theory of innovation: the upi experience",
+}
+
 DOCS = {
-    "m26": {"raw": "syllabus.txt", "out": "syllabi.js", "titles": TITLE_TO_CODE,
+    "m26": {"raw": "syllabus.txt", "out": "syllabi.js", "var": "SYLLABI", "titles": TITLE_TO_CODE,
             "fields": ["title", "prerequisites", "outcomes", "topics",
                        "references", "teaching", "assessment", "raw"]},
-    "s26": {"raw": "syllabus-s26.txt", "out": "syllabi-s26.js", "titles": TITLE_TO_CODE_S26,
+    "s26": {"raw": "syllabus-s26.txt", "out": "syllabi-s26.js", "var": "SYLLABI_S26",
+            "titles": TITLE_TO_CODE_S26,
             "fields": ["title", "faculty", "prerequisites", "outcomes", "topics",
                        "references", "teaching", "assessment", "raw"],
             "faculty_fallback": FACULTY_FALLBACK_S26},
+    "s27": {"raw": "syllabus-s27.txt", "out": "syllabi-s27.js", "var": "SYLLABI",
+            "titles": TITLE_TO_CODE_S27, "not_offered": NOT_OFFERED_S27,
+            "remap": CODE_REMAP_S27,
+            "fields": ["title", "faculty", "prerequisites", "outcomes", "topics",
+                       "references", "teaching", "assessment", "raw"]},
 }
 
 CODE_RE = re.compile(r"[A-Z]{2}\d\.\d{3}[a-z]?")
@@ -223,12 +261,13 @@ def parse_block(block):
     return rec
 
 
-def resolve_code(rec, titles):
+def resolve_code(rec, titles, remap=None):
     raw = rec.get("code") or ""
     m = CODE_RE.search(raw)
     if m:
         # e.g. "HS0.203a &HS0.203b" -> first code wins; both variants map here
-        return CODE_REMAP.get(m.group(0), m.group(0))
+        code = CODE_REMAP.get(m.group(0), m.group(0))
+        return (remap or {}).get(code, code)
     title_key = re.sub(r"\s*\((?:H1|H2|H|H1&H2)\)\s*", "", (rec.get("title") or "")).strip().lower()
     title_key = re.sub(r"\s+", " ", title_key)
     return titles.get(title_key)
@@ -241,12 +280,16 @@ def main():
     blocks = TITLE_SPLIT.split(txt)[1:]
     print(f"blocks found: {len(blocks)}")
 
-    out, unresolved, dupes = {}, [], []
+    out, unresolved, dupes, not_offered = {}, [], [], []
     for block in blocks:
         rec = parse_block(block)
-        code = resolve_code(rec, doc["titles"])
+        code = resolve_code(rec, doc["titles"], doc.get("remap"))
         if not code:
-            unresolved.append(rec["title"])
+            title_key = re.sub(r"\s+", " ", (rec.get("title") or "").strip().lower())
+            if title_key in doc.get("not_offered", ()):
+                not_offered.append(rec["title"])
+            else:
+                unresolved.append(rec["title"])
             continue
         if code in out:
             dupes.append(code)
@@ -263,6 +306,8 @@ def main():
         print("UNRESOLVED titles (add to TITLE_TO_CODE):")
         for t in unresolved:
             print("  -", t)
+    if not_offered:
+        print("skipped (not in the offerings doc):", "; ".join(not_offered))
     if dupes:
         print("DUPLICATE codes (later block wins):", ", ".join(dupes))
     if empty_sections:
@@ -271,7 +316,7 @@ def main():
             print(f"  {c}: {', '.join(ks)}")
 
     js = "// GENERATED by scripts/build_syllabi.py from Courses-Syllabus PDF. Do not edit by hand.\n"
-    js += "window.SYLLABI = " + json.dumps(out, ensure_ascii=False, indent=1) + ";\n"
+    js += f"window.{doc['var']} = " + json.dumps(out, ensure_ascii=False, indent=1) + ";\n"
     out_path = os.path.join(ROOT, "js", doc["out"])
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:

@@ -169,6 +169,14 @@
     return { before: oldFaculty };
   }
 
+  // Syllabus record for a course code. "SC1.111b" falls back to "SC1.111" and
+  // then "SC1.111a": a section's syllabus is shared with its sibling section.
+  function syllabusFor(store, code) {
+    if (!store) return null;
+    var base = code.replace(/[ab]$/, "");
+    return store[code] || store[base] || store[base + "a"] || null;
+  }
+
   window.APP = {
     D: D,
     SYLLABI: window.SYLLABI || {},
@@ -183,6 +191,7 @@
     categoryLabel: categoryLabel,
     courseInAnyCategory: courseInAnyCategory,
     requiredBy: requiredBy,
-    facultyChange: facultyChange
+    facultyChange: facultyChange,
+    syllabusFor: syllabusFor
   };
 })();

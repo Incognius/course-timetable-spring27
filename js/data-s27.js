@@ -1,9 +1,11 @@
 // Course data for Spring 2027 (2026-27 Semester II), curated from:
 //   CourseOfferings-S27-V1.pdf (24 Nov 2026)
-// The Spring 2027 lecture timetable and syllabus documents are not published
-// yet, so no course has meeting slots: every course has an empty `sections`
-// list. Course details come from the Spring 2026 syllabus (js/syllabi-s26.js)
-// for courses offered in both semesters, matched by course code.
+// The Spring 2027 lecture timetable is not published yet, so no course has
+// meeting slots: every course has an empty `sections` list.
+// Course details come from the Spring 2027 syllabus (js/syllabi-s27.js). A
+// course missing from it falls back to the Spring 2026 syllabus
+// (js/syllabi-s26.js, matched by course code), marked as a stand-in. The S26
+// records also give the Spring 2026 faculty, for the "faculty changed" flag.
 // When the timetable arrives, add meet:"Mon1 Thu1" / sec:{...} exactly as in
 // js/data.js (same period definitions), then build out spring27/timetable.html.
 // half: "H1" | "H2" | "H" (full-sem, one class a week) | null (regular full-sem).
@@ -529,13 +531,17 @@
       semester: "Spring 2027 (2026-27 Semester II)",
       offeringsVersion: "V1 (24 November 2026)",
       timetableVersion: null,
-      syllabusVersion: "Spring 2026 syllabus V1 (04 Dec 2025), used as a stand-in",
+      syllabusVersion: "V1 (02 December 2026)",
       // Shown in the course details while there is no timetable / syllabus.
       scheduleMissing: "Will Be Updated Once document is available",
       syllabusMissing: "Will be updated once Syllabus doc is released.",
-      // Course details come from the Spring 2026 syllabus (js/syllabi-s26.js).
-      syllabusSource: "Spring 2026",
-      syllabusNote: "Details about the Course are based on 26 Spring Syllabus and might not be completely accurate for 27 Spring"
+      // Top-of-page note on the Courses page.
+      pageNote: "Course details are from the Spring 2027 syllabus (V1, 02 Dec 2026). " +
+        "A few courses missing from it show the Spring 2026 syllabus instead, marked in their details.",
+      // Fallback syllabus (js/syllabi-s26.js) for courses missing from S27;
+      // also the baseline for the "faculty changed" highlight.
+      prevSource: "Spring 2026",
+      standInNote: "Details about the Course are based on 26 Spring Syllabus and might not be completely accurate for 27 Spring"
     },
     periods: PERIODS,
     courses: COURSES,

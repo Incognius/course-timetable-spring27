@@ -10,8 +10,8 @@
   document.getElementById("meta-line").textContent =
     D.meta.semester + " · Offerings " + D.meta.offeringsVersion;
   A.initThemeToggle($("theme-toggle"));
-  if (D.meta.syllabusNote && $("page-note")) {
-    $("page-note").textContent = D.meta.syllabusNote;
+  if (D.meta.pageNote && $("page-note")) {
+    $("page-note").textContent = D.meta.pageNote;
     $("page-note").hidden = false;
   }
 
@@ -126,15 +126,19 @@
   function openModal(code) {
     var c = D.courses[code];
     if (!c) return;
-    var syl = A.SYLLABI[code] || A.SYLLABI[code.replace(/[ab]$/, "")] || null;
+    // This semester's syllabus; else last year's as a marked stand-in.
+    var prev = A.syllabusFor(window.SYLLABI_S26, code);
+    var cur = A.syllabusFor(A.SYLLABI, code);
+    var syl = cur || prev;
+    var standIn = !cur && !!prev;
     var schedule = c.sections.map(function (s) {
       return (s.label ? "Sec " + s.label + ": " : "") + A.meetingsText(s.meetings);
     }).join("<br>") ||
       esc(D.meta.scheduleMissing || c.note || "No scheduled slot on the lecture grid");
     var reqBy = A.requiredBy(code);
-    // Professor change since the semester the syllabus was taken from.
-    var fc = syl && syl.faculty ? A.facultyChange(c.faculty, syl.faculty) : null;
-    var src = D.meta.syllabusSource || "the syllabus";
+    // Professor change since the previous offering (Spring 2026).
+    var fc = prev && prev.faculty ? A.facultyChange(c.faculty, prev.faculty) : null;
+    var src = D.meta.prevSource || "last offering";
     var facHtml = esc(c.faculty.join(", ") || "—") + (fc
       ? '<div class="fac-change"><strong>Faculty changed since ' + esc(src) + ".</strong> " +
         esc(src) + ": " + esc(fc.before) + "</div>"
@@ -156,7 +160,7 @@
       "</dl>";
 
     if (syl) {
-      if (D.meta.syllabusNote) html += '<div class="syl-note">' + esc(D.meta.syllabusNote) + "</div>";
+      if (standIn && D.meta.standInNote) html += '<div class="syl-note">' + esc(D.meta.standInNote) + "</div>";
       html += sylSection("Prerequisites", syl.prerequisites);
       html += sylSection("Course outcomes", syl.outcomes);
       html += sylSection("Detailed syllabus", syl.topics);

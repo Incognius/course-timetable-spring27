@@ -59,6 +59,7 @@ def main():
     # Spring 2026 syllabus: stand-in course details for Spring 2027 courses
     # that were also offered in Spring 2026.
     dump_text(find_pdf("Courses-Syllabus_S26*.pdf"), "syllabus-s26.txt")
+    dump_text(find_pdf("Courses-Syllabus_S27*.pdf"), "syllabus-s27.txt")
 
 
 if __name__ == "__main__":

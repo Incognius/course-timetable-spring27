@@ -11,9 +11,11 @@ const ROOT = path.dirname(__dirname);
 global.window = {};
 eval(fs.readFileSync(path.join(ROOT, "js", "data-s27.js"), "utf8"));
 eval(fs.readFileSync(path.join(ROOT, "js", "syllabi-s26.js"), "utf8"));
+eval(fs.readFileSync(path.join(ROOT, "js", "syllabi-s27.js"), "utf8"));
 eval(fs.readFileSync(path.join(ROOT, "js", "common.js"), "utf8"));
 const DATA = global.window.COURSE_DATA;
-const SYL26 = global.window.SYLLABI;
+const SYL26 = global.window.SYLLABI_S26;
+const SYL27 = global.window.SYLLABI;
 const APP = global.window.APP;
 const RAW = fs.readFileSync(path.join(ROOT, "data", "raw", "offerings-s27.txt"), "utf8");
 
@@ -89,23 +91,29 @@ for (const [pid, p] of Object.entries(DATA.programmes)) {
   }
 }
 
-/* ---- Spring 2026 syllabus stand-ins (matched by code, as dashboard.js does) ---- */
-const sylFor = (code) => SYL26[code] || SYL26[code.replace(/[ab]$/, "")] || null;
+/* ---- syllabi: S27 first, S26 stand-in, else "will be updated" (as dashboard.js) ---- */
 const shown = codes.filter((c) => !DATA.courses[c].nonCourse);
-const withSyl = shown.filter((c) => sylFor(c));
-const changed = [];
 const wordsOf = (t) => new Set(String(t || "").toLowerCase().match(/[a-z]{4,}/g) || []);
-for (const code of withSyl) {
-  const c = DATA.courses[code], syl = sylFor(code);
-  // Same code should mean the same course: the titles must share a word.
-  const a = wordsOf(c.name), b = wordsOf(syl.title);
-  if (![...a].some((w) => b.has(w))) err(`${code}: S26 syllabus title "${syl.title}" doesn't look like "${c.name}"`);
-  if (!syl.outcomes && !syl.topics && !syl.raw) warn(`${code}: S26 syllabus record is empty`);
-  const fc = APP.facultyChange(c.faculty, syl.faculty);
+const groups = { s27: [], s26: [], none: [] }, changed = [];
+for (const code of shown) {
+  const c = DATA.courses[code];
+  const cur = APP.syllabusFor(SYL27, code), prev = APP.syllabusFor(SYL26, code);
+  const syl = cur || prev;
+  (cur ? groups.s27 : prev ? groups.s26 : groups.none).push(code);
+  if (syl) {
+    // Same code should mean the same course: the titles must share a word.
+    if (![...wordsOf(c.name)].some((w) => wordsOf(syl.title).has(w)))
+      err(`${code}: syllabus title "${syl.title}" doesn't look like "${c.name}"`);
+    if (!syl.outcomes && !syl.topics && !syl.raw) warn(`${code}: syllabus record is empty`);
+  }
+  const fc = prev && APP.facultyChange(c.faculty, prev.faculty);
   if (fc) changed.push(`${code}: ${fc.before}  ->  ${c.faculty.join(" + ")}`);
 }
-console.log(`S26 syllabus used for ${withSyl.length} of ${shown.length} courses; ` +
-  `${shown.length - withSyl.length} show "${DATA.meta.syllabusMissing}"`);
+// S27 syllabus entries with no course: either not in the offerings V1, or a code mismatch.
+const orphans = Object.keys(SYL27).filter((k) => !DATA.courses[k] && !DATA.courses[k + "a"]);
+console.log(`syllabus: S27 for ${groups.s27.length}, S26 stand-in for ${groups.s26.length} ` +
+  `(${groups.s26.join(", ")}), none for ${groups.none.length} (${groups.none.join(", ")})`);
+console.log(`S27 syllabus entries not in the offerings: ${orphans.map((k) => k + " " + SYL27[k].title).join("; ")}`);
 console.log(`faculty changed since Spring 2026 (${changed.length}):\n  ` + changed.join("\n  "));
 
 const visible = codes.filter((c) => !DATA.courses[c].nonCourse).length;
