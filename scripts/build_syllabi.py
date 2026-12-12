@@ -117,19 +117,22 @@ TITLE_TO_CODE_S27 = {
     "condensed matter physics: quantum many-body systems": "NEW-4",
     "literary translation: theory and practice": "HS1.211",
     "ethics in applied linguistics research": "HS0.225",
-    "speculative design": "NEW-2",
-    "multimodal natural language processing": "NEW-1",
+    "multimodal natural language processing": "CL3.413",
+    "speculative design": "PD2.406",
+    # V2 (10 Dec 2026)
+    "the universe across scales": "SC1.308",   # "Course Code" glued to the faculty line
+    "compilers for machine learning": "NEW-5",
+    "personal financial planning": "NEW-7",
+    "science and literature": "NEW-8",
+    "theory of innovation: the upi experience": "NEW-9",
 }
 # S27 syllabus codes that differ from CourseOfferings-S27 (same course title).
 CODE_REMAP_S27 = {
     "CS9.434": "CG4.401",   # Music, Mind, and Technology
     "HS1.304": "HS1.305",   # Ethics of Witnessing
 }
-# In the S27 syllabus but not in CourseOfferings-S27-V1, so not on the site.
-NOT_OFFERED_S27 = {
-    "science and literature", "personal financial planning",
-    "topics in architectures for nlp", "theory of innovation: the upi experience",
-}
+# In the S27 syllabus but not in CourseOfferings-S27, so not on the site.
+NOT_OFFERED_S27 = set()
 
 DOCS = {
     "m26": {"raw": "syllabus.txt", "out": "syllabi.js", "var": "SYLLABI", "titles": TITLE_TO_CODE,
@@ -177,16 +180,17 @@ SECTIONS = [
 
 # Matches every observed "Title of the Course" header variant (see docstring).
 # \b stops "Objectives of the course:" (S26, CS3.404) from splitting a block.
-# S26 also uses "Course Title :" (HS4.303) and "Name of the Course :" (CS6.504).
+# S26 also uses "Course Title :" (HS4.303) and "Name of the Course :" (CS6.504);
+# S27 V2 uses "Course Name :" (CS7.504).
 TITLE_SPLIT = re.compile(
     r"(?=\b[Tt]i\w{0,3}\s+of\s+the\s+[Cc]ourse(?:\s+[Nn]ame)?\s*:"
     r"|Title\s+of\s+the\s+Course\s+[A-Z]"
-    r"|^Course\s+Title\s*:|^Name\s+of\s+the\s+Course\s*:)", re.M)
+    r"|^Course\s+Title\s*:|^Name\s+of\s+the\s+Course\s*:|^Course\s+Name\s*:)", re.M)
 
 # Header fields at the top of each block (before the first section marker).
 HEADER_FIELDS = [
     ("title", re.compile(r"^\s*(?:[Tt]i\w{0,3}\s+of\s+the\s+[Cc]ourse(?:\s+[Nn]ame)?|Course\s+Title"
-                         r"|Name\s+of\s+the\s+Course)\s*:?\s*(.*)")),
+                         r"|Name\s+of\s+the\s+Course|Course\s+Name)\s*:?\s*(.*)")),
     ("faculty", re.compile(r"^\s*(?:Name\s*of\s*the\s*Faculty|Faculty\s*Name)\s*\(?s?\)?\s*:?\s*(.*)", re.I)),
     ("code", re.compile(r"^\s*Course\s*Code\s*:?\s*(.*)")),
     ("program", re.compile(r"^\s*Name\s*of\s*the\s*(?:Program|Academic\s*Program)\s*m?e?\s*:?\s*(.*)", re.I)),

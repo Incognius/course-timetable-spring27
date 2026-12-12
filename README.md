@@ -3,50 +3,70 @@
 A static site for exploring the courses offered in **Spring 2027 (2026-27
 Semester II)**.
 
-- **Courses** (`index.html`) — every course from `CourseOfferings-S27-V1.pdf`
-  (24 Nov 2026) as a filterable tile (code, credits, faculty, category, seat
+- **Courses** (`index.html`) — every course from `CourseOfferings-S27-V2.pdf`
+  (09 Dec 2026) as a filterable tile (code, credits, faculty, category, seat
   cap), with Spring-only lists (UG2 breadth buckets, UG2 ECE 2-credit
-  foundation streams, Ethics 2 electives, Bouquet CPS). Four courses listed as
-  "New" have no code yet and show as `NEW-1`…`NEW-4`.
+  foundation streams, Ethics 2 electives, Bouquet CPS, CGD electives). Courses
+  listed as "New" have no code yet and show as `NEW-3`…`NEW-9`.
 - **Course details** — from the **Spring 2027 syllabus**
-  (`Courses-Syllabus_S27-V1.pdf`, 02 Dec 2026 → `js/syllabi-s27.js`) for 134
-  of the 145 courses. Four courses missing from it (MA4.303, CS1.408, CL2.404,
-  CG1.403) show their **Spring 2026 syllabus** instead
-  (`Courses-Syllabus_S26-V1.pdf` → `js/syllabi-s26.js`), with a note that it
-  may not be fully accurate for Spring 2027. The other seven say *"Will be
-  updated once Syllabus doc is released."* If the professor changed since
-  Spring 2026, the details highlight it and show who taught it then.
-- **Timetable** (`timetable.html`) — placeholder: *"Will Be Updated Once
-  document is available"*. The Spring lecture timetable hasn't been
-  published, so no course has a slot yet.
+  (`Courses-Syllabus_S27-V2.pdf`, 10 Dec 2026 → `js/syllabi-s27.js`) for 146
+  of the 150 courses. A course missing from it would fall back to its
+  **Spring 2026 syllabus** (`Courses-Syllabus_S26-V1.pdf` → `js/syllabi-s26.js`)
+  with a note that it may not be fully accurate for Spring 2027; with V2 no
+  course needs that. The four with no syllabus (Sports-2, Sports-4, Geospatial
+  for Sustainable Development, Micro and Nano Fabrication Technology Lab) say
+  *"Will be updated once Syllabus doc is released."* If the professor changed
+  since Spring 2026, the details highlight it and show who taught it then.
+- **Timetable** (`timetable.html`) — the builder: pick a programme (cores
+  fill in), add electives by click or drag, see clashes and the credit total,
+  export an `.ics`. Slots come from `Lecture-Timetable_S27-V1.pdf`.
 
 Everything is client-side vanilla JS — no build step, no backend.
 
 Data: `js/data-s27.js`, `js/syllabi-s27.js` and `js/syllabi-s26.js`
 (regenerate the syllabi with `python scripts/build_syllabi.py s27` / `s26`;
 courses the S27 syllabus marks "New"/"TBD" are mapped to their offerings code
-in `TITLE_TO_CODE_S27`), checked by `node scripts/validate-s27.js`. That check confirms every course code in the
-PDF is in the data, that each programme's cores plus elective slots add up to
-the document's total, and that each S26 syllabus matched by code has a
-matching title; it also lists every faculty change it detects. Faculty names
-are matched loosely (`facultyChange` in `js/common.js`) because the docs spell
-them inconsistently. One known
-doc mismatch, UG4 CHD (adds to 16 but printed as 18), is a warning, not an
-error.
+in `TITLE_TO_CODE_S27`), checked by `node scripts/validate-s27.js`. That check
+confirms every course code in the PDF is in the data, that each programme's
+cores plus elective slots add up to the document's total, that each S26
+syllabus matched by code has a matching title, and that every slot matches
+the timetable grid in both directions; it also lists every faculty change it
+detects and any clash between a programme's own cores. Faculty names are
+matched loosely (`facultyChange` in `js/common.js`) because the docs spell
+them inconsistently.
 
-When the Spring timetable arrives: add `meet:` / `sec:` slots in
-`js/data-s27.js` (same format as `js/data.js`), then bring back the timetable
-builder page from Monsoon (`git show 76e2a81:timetable.html`) and point it at
-`js/data-s27.js`. `js/timetable.js` and `js/ics.js` also hard-code Monsoon
-assumptions (the ICS date range and the syllabus file), so check those too.
+### Spring timetable slots
+
+The slots live in the `MEET` table in `js/data-s27.js`, generated from the
+grid with `node scripts/s27-grid.js` (grid names that differ from the
+offerings names are in its `ALIAS` table). Lab blocks span the periods their
+time covers (e.g. *2–5pm* = periods 4 and 5). Things the published grid does
+that are kept as published, each with a note on the course:
+
+- Irregular slots: Introduction to Information Security (Mon/Thu 14:00 and
+  Thu 15:35), Environment and Politics in India (Wed 10:05, Fri 15:35),
+  Debates in Indian Philosophy (Mon/Thu 17:10 and Sat 10:05), Gutenberg
+  Parenthesis and Literature and the Ethics of Telling a Story (Mon/Thu 17:10
+  and Fri 15:35), Value Education II (Wed only).
+- The grid's *"Compilers"* (Tue/Fri 17:10) is read as CS1.403 Compilers, so
+  Compilers for Machine Learning (NEW-5) has no slot. Sports-2 and Sports-4
+  have none either.
+- Two grid entries are not in offerings V2 and are skipped: *Ethics of
+  Witnessing* and *Engineering Virtual Reality Systems*.
+- Core clashes in the grid itself: UG1 CHD (Linear Algebra and Thinking and
+  Knowing I, both Tue/Fri 11:40), UG2 CSE (Science II Sec A and Value
+  Education II, Wed 11:40), UG2 ECE (Communication Theory, Tue/Fri 11:40, and
+  the Electronics Workshop II lab, 10–1). The builder's clash banner shows them.
+- The Spring 2027 academic calendar isn't out, so the `.ics` export assumes
+  4 Jan – 24 Apr 2027 (`startDate` / `endDate` in the meta); the page says so.
 
 ## Monsoon 2026 (archived)
 
-The Monsoon 2026 site (course dashboard + timetable builder with `.ics`
-export) is no longer served. Its data and code are kept for reuse —
-`js/data.js`, `js/syllabi.js`, `js/timetable.js`, `js/ics.js`, the M26 PDFs
-and `scripts/validate.js` — and the last Monsoon version of the pages is
-commit `76e2a81`. The sections below describe that Monsoon pipeline.
+The Monsoon 2026 site is no longer served. Its data is kept for reuse —
+`js/data.js`, `js/syllabi.js`, the M26 PDFs and `scripts/validate.js` — and
+the last Monsoon version of the pages is commit `76e2a81`. The builder code
+(`js/timetable.js`, `js/ics.js`) is shared and now reads its dates and texts
+from the data's `meta`. The sections below describe that Monsoon pipeline.
 
 ## Running locally
 
@@ -69,8 +89,9 @@ All data is derived from the three official PDFs (kept in the repo root):
 | `CourseOfferings-M26-V5.pdf` | courses, credits, faculty, programme cores |
 | `Consolidated Lecture Time Table_M26.pdf` | weekly slot for each course |
 | `Courses-Syllabus_M26-V1.pdf` | verbatim syllabus text |
-| `CourseOfferings-S27-V1.pdf` | Spring 2027 courses, credits, faculty, programme cores |
-| `Courses-Syllabus_S27-V1.pdf` | Spring 2027 syllabus: course details |
+| `CourseOfferings-S27-V2.pdf` | Spring 2027 courses, credits, faculty, programme cores |
+| `Lecture-Timetable_S27-V1.pdf` | Spring 2027 weekly slot for each course |
+| `Courses-Syllabus_S27-V2.pdf` | Spring 2027 syllabus: course details |
 | `Courses-Syllabus_S26-V1.pdf` | Spring 2026 syllabus: stand-in for courses missing from S27, and the Spring 2026 faculty |
 
 Generated / curated files:

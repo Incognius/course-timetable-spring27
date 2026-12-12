@@ -483,7 +483,8 @@
       offeringsVersion: "V5 (17 July 2026)",
       timetableVersion: "M26",
       syllabusVersion: "V1 (09 July 2026)",
-      startDate: "2026-08-01"
+      startDate: "2026-08-01",
+      endDate: "2026-11-19"
     },
     periods: PERIODS,
     courses: COURSES,

@@ -8,10 +8,12 @@
   var A = window.APP, D = A.D, esc = A.esc;
   var $ = function (id) { return document.getElementById(id); };
 
-  var STORE_KEY = "m26-selection-v1";
+  var STORE_KEY = "s27-selection-v1";
 
   document.getElementById("meta-line").textContent =
-    D.meta.semester + " · Offerings " + D.meta.offeringsVersion;
+    D.meta.semester + " · Offerings " + D.meta.offeringsVersion +
+    (D.meta.timetableVersion ? " · Timetable " + D.meta.timetableVersion : "");
+  if (D.meta.calendarNote && $("ics-note")) $("ics-note").textContent = D.meta.calendarNote;
   A.initThemeToggle($("theme-toggle"));
 
   /* ---------- state ---------- */
@@ -359,10 +361,16 @@
       return;
     }
     var c = D.courses[code];
-    var syl = A.SYLLABI[code] || A.SYLLABI[code.replace(/[ab]$/, "")] || null;
+    // This semester's syllabus; else the previous offering's as a marked stand-in.
+    var prev = A.syllabusFor(window.SYLLABI_S26, code);
+    var cur = A.syllabusFor(A.SYLLABI, code);
+    var syl = cur || prev;
+    var standIn = !cur && !!prev;
+    var fc = prev && prev.faculty ? A.facultyChange(c.faculty, prev.faculty) : null;
+    var src = D.meta.prevSource || "last offering";
     var schedule = c.sections.map(function (s) {
       return (s.label ? "Sec " + s.label + ": " : "") + A.meetingsText(s.meetings);
-    }).join(" · ") || "No scheduled slot on the lecture grid";
+    }).join(" · ") || D.meta.scheduleMissing || "No scheduled slot on the lecture grid";
     var facts = [
       c.faculty.length ? c.faculty.join(", ") : null,
       schedule,
@@ -375,9 +383,12 @@
       '<div class="dc-head"><h2>' + esc(c.name) + "</h2>" +
       '<span class="sub">' + esc(c.code) + " · " + esc(c.ltpc) +
       (c.half ? " · " + esc(c.half) : "") + "</span></div>" +
-      '<p class="dc-facts">' + esc(facts) + "</p>";
+      '<p class="dc-facts">' + esc(facts) + "</p>" +
+      (fc ? '<div class="fac-change"><strong>Faculty changed since ' + esc(src) + ".</strong> " +
+        esc(src) + ": " + esc(fc.before) + "</div>" : "");
 
     if (syl) {
+      if (standIn && D.meta.standInNote) html += '<div class="syl-note">' + esc(D.meta.standInNote) + "</div>";
       var left = sylBlock("Prerequisites", syl.prerequisites) +
                  sylBlock("Course outcomes", syl.outcomes) +
                  sylBlock("Assessment", syl.assessment);
@@ -385,7 +396,7 @@
                   (syl.raw ? sylBlock("Syllabus (as published)", syl.raw) : "");
       html += '<div class="dc-cols"><div>' + left + "</div><div>" + right + "</div></div>";
     } else {
-      html += '<p class="missing">Not included in Courses-Syllabus_M26-V1.</p>';
+      html += '<p class="missing">' + esc(D.meta.syllabusMissing || "No syllabus available.") + "</p>";
     }
     card.innerHTML = html;
   }
@@ -400,7 +411,7 @@
   });
   $("btn-ics").addEventListener("click", function () {
     if ($("btn-ics").disabled) return;
-    window.ICS.download(state.courses, "m26-timetable.ics");
+    window.ICS.download(state.courses, D.meta.icsFile || "timetable.ics");
   });
 
   function renderAll() {

@@ -1,13 +1,15 @@
 // Course data for Spring 2027 (2026-27 Semester II), curated from:
-//   CourseOfferings-S27-V1.pdf (24 Nov 2026)
-// The Spring 2027 lecture timetable is not published yet, so no course has
-// meeting slots: every course has an empty `sections` list.
+//   CourseOfferings-S27-V2.pdf (09 Dec 2026)       - courses, faculty, caps, programmes
+//   Lecture-Timetable_S27-V1.pdf                   - meeting slots (MEET table below)
 // Course details come from the Spring 2027 syllabus (js/syllabi-s27.js). A
 // course missing from it falls back to the Spring 2026 syllabus
 // (js/syllabi-s26.js, matched by course code), marked as a stand-in. The S26
 // records also give the Spring 2026 faculty, for the "faculty changed" flag.
-// When the timetable arrives, add meet:"Mon1 Thu1" / sec:{...} exactly as in
-// js/data.js (same period definitions), then build out spring27/timetable.html.
+// Meeting tokens are "<Day><period>" (same period grid as Monsoon). Slots are
+// stored per day exactly as the grid shows them, including the few places
+// where the grid is not a regular Mon/Thu, Tue/Fri or Wed/Sat pair; those
+// courses carry a note. scripts/validate-s27.js cross-checks every slot
+// against data/raw/timetable-s27.txt in both directions.
 // half: "H1" | "H2" | "H" (full-sem, one class a week) | null (regular full-sem).
 
 (function () {
@@ -26,6 +28,7 @@
   var COURSES = {};
 
   // def(code, name, ltpc, "Fac A + Fac B", {half, cap, cat:[], area, nonCourse, note})
+  // Slots come from the MEET table after the course list.
   function def(code, name, ltpc, faculty, opts) {
     opts = opts || {};
     var credits = null;
@@ -55,8 +58,8 @@
       { half: "H" });
   def("CS1.201", "Data Structures and Algorithms", "3-1-3-5", "Lini Thomas + Kshitij Gajjar + Raghavendra GS");
   def("CS2.201", "Computer Systems Organization", "3-1-0-4", "Deepak Gangadharan + Abhishek Kumar Singh");
-  def("CS3.303", "Introduction to IoT", "1-0-3-3", "Kavitha Vemuri + Sourav Garg");
-  def("MA2.101", "Linear Algebra", "3-1-0-4", "Siddhartha Das + Gowtham Kurri + Atul Kumar Singh");
+  def("CS3.303", "Introduction to IoT", "1-0-3-3", "Kavita Vemuri + Sourav Garg");
+  def("MA2.101", "Linear Algebra", "3-1-0-4", "Siddhartha Das + Gowtham Kurri + Atul Singh Arora");
   def("EC2.103", "Analog Electronic Circuits", "3-1-3-5", "Zia Abbas");
   def("EC5.102", "Information and Communication", "3-1-0-4", "Arti Yardi");
   def("SC4.102", "Computing in Sciences II (H1)", "3-1-0-2", "Abhishek Deshpande", { half: "H1" });
@@ -155,7 +158,7 @@
   def("HS0.222", "Sustainable AI: Hardware, Software and Policy Landscape (H1)", "3-0-0-2",
       "Aakansha Natani + Karthik Vaidhyanathan + Priyesh Shukla",
       { half: "H1", cap: 50, cat: ["ethics2"], note: ETH });
-  def("HS0.225", "Ethics in Applied Linguistics Research (H1)", "3-0-0-2", "Priya Prithviraj",
+  def("HS0.225", "Ethics in Applied Linguistics Research (H1)", "3-0-0-2", "Priya Prithiviraj",
       { half: "H1", cap: 50, cat: ["ethics2"], note: ETH });
   def("HS0.210", "Literature and the Ethics of Telling a Story (H2)", "3-0-0-2", "Sushmita Banerji",
       { half: "H2", cap: 50, cat: ["ethics2"], note: ETH });
@@ -204,10 +207,8 @@
   def("HS1.302", "Readings in Russian Literature", "3-1-0-4", "Nazia Akhtar",
       { cap: 40, cat: ["hss", "chd"] });
   def("HS8.304", "Digital City", "3-1-0-4", "Khaliq Parkar",
-      { cap: 50, cat: ["hss", "chd"] });
+      { cap: 40, cat: ["hss", "chd"] });
   def("HS1.209", "Music, Language, Creativity", "3-1-0-4", "Saroja TK",
-      { cap: 50, cat: ["hss", "chd"] });
-  def("HS1.305", "Ethics of Witnessing", "3-1-0-4", "Subha Chakraburtty",
       { cap: 50, cat: ["hss", "chd"] });
   def("CS9.425", "Social Science Perspectives on HCI", "3-1-0-4", "Nimmi Rangaswamy",
       { cap: 50, cat: ["hss", "chd"] });
@@ -221,7 +222,7 @@
       { cap: 40, cat: ["science", "cnd"] });
   def("SC2.316", "Molecular Modeling and Simulations", "3-1-0-4", "Marimuthu Krishnan + Deva Priyakumar",
       { cap: 50, cat: ["science", "cnd"] });
-  def("SC1.308", "The Universe Across Scales", "3-1-0-4", "Subhadip Mitra + Chittaranjan Hens + Diganta Das",
+  def("SC1.308", "The Universe Across Scales", "3-1-0-4", "Harjinder Singh + Chittaranjan Hens + Diganta Das",
       { cap: 150, cat: ["science"] });
   def("SC1.420", "Introduction to Particle Physics", "3-1-0-4", "Subhadip Mitra",
       { cat: ["science", "cnd"] });
@@ -229,16 +230,12 @@
       { cat: ["science", "cnd"] });
   def("SC2.315", "Molecular Symmetry and Quantum Mechanics", "3-1-0-4", "Harjinder Singh",
       { cat: ["science"], note: "No enrolment limit." });
-  def("SC5.450", "Mathematical Methods in Sciences", "3-1-0-4", "Monalisa Patra",
-      { cat: ["science", "cnd"] });
   def("NEW-4", "Condensed Matter Physics with Ultracold atoms", "3-1-0-4", "Rukmani Bai",
-      { area: "SC", cat: ["science"], note: NEW_CODE });
+      { area: "SC", cat: ["science", "cnd"], note: NEW_CODE });
   def("SC3.404", "Molecular Biology", "3-1-0-4", "Jagan Pongubala", { cat: ["cnd"] });
   def("SC3.410", "NGS Data Analysis", "3-1-0-4", "Nita Parekh", { cat: ["cnd"] });
 
   /* ---------------- Math electives (random selection, max 50 each) ---------------- */
-  def("MA4.303", "Linear Partial Differential Equations and Variational Calculus", "3-1-0-4",
-      "Samyadeb Bhattacharya", { cap: 50, cat: ["math"] });
   def("MA7.501", "Continuous Variable Quantum Information Theory and Computation", "3-1-0-4",
       "Uttam Singh", { cap: 50, cat: ["math"] });
   def("CS1.502", "Information-Theoretic Methods in Computer Science", "3-1-0-4", "Gowtham Kurri",
@@ -255,8 +252,10 @@
       { cap: 25, cat: ["cld", "cse-open"] });
   def("CL3.409", "Evaluation Methods for NLP (H2)", "3-1-0-2", "Parameswari Krishnamurthy + Manish Shrivastava",
       { half: "H2", cat: ["cld", "cse-open"] });
-  def("NEW-1", "Multimodal NLP", "3-1-0-4", "Chiranjeevi Yarra",
-      { area: "CL", cat: ["cld", "cse-open"], note: NEW_CODE });
+  def("CL3.413", "Multimodal Natural Language Processing", "3-1-0-4", "Chiranjeevi Yarra",
+      { cap: 60, cat: ["cld", "cse-open"] });
+  def("CL3.414", "Topics in Architectures for NLP", "3-1-0-4", "Manish Shrivastava + Aparajitha Allamaraju",
+      { cat: ["cld", "cse-open"] });
   def("CL3.406", "Linguistic Data 3: Data Modeling in ILs (H1)", "3-1-0-2", "Rajakrishnan P Rajkumar",
       { half: "H1", cat: ["cld"], note: "Only for B.Tech CLD students." });
 
@@ -267,7 +266,7 @@
   // VLSI & Embedded Systems
   def("EC2.401", "Analog IC Design", "3-1-0-4", "Abhishek Srivastava", { cat: ["ece-vlsi", "cse-open"] });
   def("EC2.502", "Flexible Electronics", "3-1-0-4", "Aftab Hussain", { cat: ["ece-vlsi", "cse-open"] });
-  def("EC2.413", "Instrumentation and Devices", "3-1-0-4", "Anshu Sarje", { cat: ["ece-vlsi", "cse-open"] });
+  def("EC2.411", "Advanced Devices", "3-1-0-4", "Anshu Sarje", { cat: ["ece-vlsi", "cse-open"] });
   def("EC2.412", "CMOS Oscillator Design", "3-1-0-4", "Abhishek Pullela", { cat: ["ece-vlsi", "cse-open"] });
   // Robotics: CS7.505, CS7.403, EC4.404 above, plus:
   def("EC4.403", "Robotics: Planning and Navigation", "3-1-0-4", "Madhava Krishna K + Antony Thomas",
@@ -280,10 +279,9 @@
       { cat: ["cse-open"], note: "Core for M.Tech I yr CSIS." });
   def("CS8.402", "Information Security Audit and Assurance", "3-1-0-4", "Shatrunjay Rawat",
       { cat: ["cse-open"], note: "Core for M.Tech II yr CSIS." });
-  def("CS1.408", "Introduction to Game Theory", "3-1-0-4", "Sujit Gujar", { cat: ["cse-open"] });
   def("CS3.404", "Internals of Application Servers", "3-1-0-4", "Ramesh Loganathan + Arjun Rajashekar",
       { cat: ["cse-open"] });
-  def("CG3.501", "Cognitive Science and AI", "3-1-0-4", "Bapi Raju S", { cat: ["cse-open"] });
+  def("CG3.501", "Cognitive Science and AI", "3-1-0-4", "Bapi Raju S + Subba Reddy Oota", { cat: ["cse-open"] });
   def("CG3.403", "Behavioral Research: Statistical Methods", "3-0-1-4", "Vishnu Sreekumar + Bapi Raju S",
       { cat: ["cse-open"] });
   def("CG2.401", "Cognitive Neuroscience", "3-1-0-4", "Bhaktee Dongaonkar", { cap: 80, cat: ["cse-open"] });
@@ -291,27 +289,44 @@
       { cat: ["cse-open"] });
   def("CG9.600", "Cognitive Science Seminar (for Cognitive Science students)", "0-2-0-0",
       "Bapi Raju S + Priyanka Srivastava", { cat: ["cse-open"], nonCourse: true });
-  def("CL2.404", "Computational Psycholinguistics", "3-1-0-4", "Rajakrishnan P Rajkumar", { cat: ["cse-open"] });
   def("CS7.405", "Responsible & Safe AI Systems", "3-1-0-4", "Ponnurangam Kumaraguru", { cat: ["cse-open"] });
   def("GS1.401", "Optical Remote Sensing", "3-1-0-4", "R C Prasad + Kiran Chand T",
       { cat: ["cse-open"], note: "Core for UG2 CGD." });
   def("CG4.401", "Music, Mind, and Technology", "3-1-0-4", "Vinoo Alluri", { cat: ["cse-open"] });
-  def("EC5.411", "Modern Coding Theory", "3-1-0-4", "Prasad Krishnan", { cat: ["cse-open"] });
+  def("EC5.411", "Modern Coding Theory", "3-1-0-4", "Prasad Krishnan", { cat: ["ece-spc", "cse-open"] });
+  def("CS7.506", "Causal Inference", "3-1-0-4", "Naresh Manwani", { cat: ["cse-open"] });
+  def("EC4.501", "Advances in Robotics and Control", "3-1-0-4", "Spandan Roy", { cat: ["cse-open"] });
+  def("NEW-5", "Compilers for Machine Learning", "3-1-0-4", "Suresh Purini",
+      { area: "CS", cat: ["cse-open"], note: NEW_CODE });
+  def("NEW-6", "Micro and Nano Fabrication Technology Lab", "3-1-0-4", "Abhishek Srivastava + SLD Varma (UoH)",
+      { area: "EC", cat: ["cse-open"],
+        note: NEW_CODE + " Offered as an ECE elective; scheduled for one full day per week." });
+
+  /* ---------------- CGD electives (also CSE / Open) ---------------- */
+  def("GS3.404", "Eco-Informatics", "3-1-0-4", "R C Prasad", { cat: ["cgd", "cse-open"] });
+  def("GS1.502", "Digital Photogrammetry and UAV Data Processing", "3-1-0-4",
+      "K S Rajan + Kuldeep Ramachandra Kurte", { cat: ["cgd", "cse-open"] });
 
   /* ---------------- Open electives ---------------- */
-  def("CG1.403", "Learning and Memory", "3-1-0-4", "Bhaktee Dongaonkar", { cap: 70, cat: ["open"] });
   def("CG5.405", "Art, Vision, & Feelings (H2)", "3-1-0-2", "Priyanka Srivastava + Shrikant Bharadwaj (LVPEI)",
       { half: "H2", cat: ["open"] });
   def("CS6.504", "Law, Technology and Digital Governance", "3-1-0-4", "Raman Saxena + G.K. Goswami",
       { cat: ["open"] });
   def("MA8.402", "Mathematics for Finance", "3-1-0-4", "Sukrit Mittal",
-      { cap: 25, cat: ["open"], note: "Selection by faculty." });
+      { cap: 50, cat: ["open"] });
   def("CS9.433", "Hydro Informatics & Climate Sciences", "3-1-0-4", "Shaik Rehana",
       { cap: 40, cat: ["open"] });
   def("CS5.401", "User Interaction and Usability of Digital Products", "3-1-0-4", "Raman Saxena",
       { cat: ["open", "pdm"] });
   def("CE8.401", "Disaster Management", "3-1-0-4", "Jofin George + Shubham Singhal", { cap: 40, cat: ["open"] });
   def("CS9.441", "Applied Attention Theory", "3-1-0-4", "Priyanka Srivastava", { cat: ["open"] });
+  def("NEW-7", "Personal Financial Planning (H2)", "3-1-0-2", "Rajiv Shah",
+      { area: "OE", half: "H2", cat: ["open"], note: NEW_CODE });
+  def("NEW-8", "Science and Literature", "3-1-0-4", "Harjinder Singh",
+      { area: "HS", cap: 50, cat: ["hss", "chd", "open"], note: NEW_CODE });
+  def("CS2.502", "Hardware for AI", "3-1-0-4", "Priyesh Shukla", { cat: ["open"] });
+  def("NEW-9", "Theory of Innovation: the UPI experience (H1)", "3-1-0-2", "Santanu Paul + Ramesh Loganathan",
+      { area: "OE", half: "H1", cat: ["open"], note: NEW_CODE });
   def("NEW-3", "Cyber Law and Cyber Security", "3-1-0-4", "K.V.K. Santhy + Aakansha Natani + Rohit Negi",
       { area: "OE", cap: 30, cat: ["open"],
         note: NEW_CODE + " Meets in the A4 slot (Mon/Thu 2 PM) plus one Wednesday slot; attending all three sessions is mandatory." });
@@ -320,8 +335,8 @@
   var PDM = "M.Tech PDM elective; open to other students as an Open Elective (max 20 students).";
   def("PD1.411", "Product Design Workshop", "3-1-0-4", "Prakash Yalla + Raghu Reddy",
       { cap: 20, cat: ["pdm"], note: PDM });
-  def("NEW-2", "Speculative Design", "3-1-0-4", "Raman Saxena + Guest Faculty",
-      { area: "PD", cap: 20, cat: ["pdm"], note: NEW_CODE + " " + PDM });
+  def("PD2.406", "Speculative Design", "3-1-0-4", "Raman Saxena + Guest Faculty",
+      { cap: 20, cat: ["pdm"], note: PDM });
   def("CS9.424", "Technology Product Entrepreneurship", "3-1-0-4",
       "Ramesh Loganathan + Prakash Yalla + Satish Kathirisett", { cap: 20, cat: ["pdm"], note: PDM });
   def("PD2.403", "Sustainable Growth Strategy for Startup (H1)", "3-1-0-2", "Sridhar Kalyanasundaram",
@@ -371,6 +386,87 @@
   def("PD9.404", "PDM Project-4", "0-2-6-8", "", { nonCourse: true });
   def("PD9.602", "PDM Seminar", "0 Cr", "Guest Speakers", { nonCourse: true });
 
+  /* ---------------- Meeting slots (Lecture-Timetable_S27-V1) ----------------
+     Generated from the grid with `node scripts/s27-grid.js`. Lab blocks span the
+     periods their time covers (e.g. 2-5pm = periods 4 and 5). */
+  var MEET = {
+    "CS6.201": "Wed1 Sat1", "CS1.201": "Tue1 Fri1", "CS2.201": "Mon1 Thu1",
+    "CS3.303": "Mon2 Thu2 Thu4 Thu5", "MA2.101": "Tue3 Fri3", "EC2.103": "Mon2 Wed4 Wed5 Thu2",
+    "EC5.102": "Mon3 Thu3", "SC4.102": "Mon3 Thu3", "SC1.102": "Tue2 Fri2", "SC1.101": "Tue2 Fri2",
+    "SC2.101": "Mon2 Thu2", "CL1.102": "Mon2 Thu2", "CL3.101": "Tue2 Fri2", "HS8.101": "Mon2 Thu2",
+    "HS0.201": "Tue3 Fri3", "GS0.301": "Mon3 Thu3", "OC2.102": "Wed2 Sat2", "CS6.301": "Mon2 Thu2",
+    "CS7.301": "Wed2 Sat2", "HS8.102a": "Mon3 Thu3", "HS8.102b": "Mon4 Thu4", "SC1.111a": "Wed3 Sat3",
+    "SC1.111b": "Wed3 Sat3", "OC3.102": "Wed3", "EC5.203": "Tue3 Fri3", "EC2.202": "Tue2 Tue3 Fri2 Fri3",
+    "EC2.204": "Mon4 Thu4", "SC1.204": "Mon4 Thu4", "SC1.205": "Tue2 Fri2", "SC2.203": "Tue2 Fri2",
+    "SC2.202": "Mon3 Thu3", "SC4.111": "Tue4 Tue5 Fri4 Fri5", "CL2.204": "Tue3 Fri3",
+    "HS0.302": "Tue3 Fri3", "HS1.211": "Mon4 Thu4", "GS3.401": "Mon4 Thu4", "SC3.203": "Mon4 Thu4",
+    "CS8.301": "Mon4 Thu4 Thu5", "EC5.205": "Mon1 Thu1", "CS1.305": "Tue1 Fri1", "CS9.312": "Tue1 Fri1",
+    "CS1.306": "Tue3 Fri3", "EC5.207": "Mon1 Thu1", "CS6.303": "Mon3 Thu3", "CS7.303": "Mon5 Thu5",
+    "CS4.302": "Tue5 Fri5", "CS9.311": "Tue2 Fri2", "CS7.302": "Wed1 Sat1", "CS3.307": "Tue2 Fri2",
+    "EC4.202": "Tue4 Fri4", "EC5.206": "Tue1 Fri1", "EC2.206": "Tue4 Fri4", "EC2.207": "Tue1 Fri1",
+    "CS7.504": "Wed2 Sat2", "HS0.208": "Wed2 Sat2", "HS0.222": "Wed2 Sat2", "HS0.225": "Wed2 Sat2",
+    "HS0.210": "Mon6 Thu6 Fri5", "HS0.223": "Tue5 Fri5", "HS0.224": "Wed2 Sat2", "CS1.404": "Mon1 Thu1",
+    "CS1.406": "Tue4 Fri4", "CS8.401": "Mon3 Thu3", "CS4.401": "Tue4 Fri4", "CS6.401": "Tue6 Fri6",
+    "CS3.401": "Wed1 Sat1", "CS1.403": "Tue6 Fri6", "CS7.403": "Mon5 Thu5", "CS7.505": "Tue2 Fri2",
+    "EC4.404": "Tue6 Fri6", "GS2.503": "Tue6 Fri6", "HS3.304": "Mon6 Thu6 Fri5", "HS4.303": "Tue5 Fri5",
+    "HS3.305": "Tue5 Fri5", "HS4.301": "Wed2 Fri5", "HS0.306": "Mon6 Thu6 Sat2", "HS1.302": "Tue5 Fri5",
+    "HS8.304": "Tue5 Fri5", "HS1.209": "Tue5 Fri5", "CS9.425": "Tue5 Fri5", "HS7.301": "Tue2 Fri2",
+    "SC4.411": "Mon2 Thu2", "SC2.301": "Mon2 Thu2", "SC2.316": "Tue1 Fri1", "SC1.308": "Mon2 Thu2",
+    "SC1.420": "Tue1 Fri1", "SC3.316": "Tue1 Fri1", "SC2.315": "Tue1 Fri1", "NEW-4": "Mon2 Thu2",
+    "SC3.404": "Tue1 Fri1", "SC3.410": "Mon2 Thu2", "MA7.501": "Mon4 Thu4", "CS1.502": "Tue4 Fri4",
+    "MA4.301": "Tue3 Fri3", "CL5.401": "Mon1 Thu1", "EC5.408": "Mon5 Thu5", "CL3.408": "Tue2 Fri2",
+    "CL3.409": "Tue4 Fri4", "CL3.413": "Tue4 Fri4", "CL3.414": "Tue3 Fri3", "CL3.406": "Wed1 Sat1",
+    "EC5.414": "Tue2 Fri2", "EC2.401": "Tue2 Fri2", "EC2.502": "Mon5 Thu5", "EC2.411": "Tue2 Fri2",
+    "EC2.412": "Mon1 Thu1", "EC4.403": "Mon3 Thu3", "CS7.401": "Wed1 Sat1", "CS8.403": "Tue3 Fri3",
+    "CS8.402": "Wed1 Sat1", "CS3.404": "Tue2 Fri2", "CG3.501": "Tue4 Fri4", "CG3.403": "Mon3 Thu3",
+    "CG2.401": "Mon3 Thu3", "CS7.603": "Mon4 Thu4", "CG9.600": "Mon3 Thu3", "CS7.405": "Mon3 Thu3",
+    "GS1.401": "Tue4 Fri4", "CG4.401": "Tue4 Fri4", "EC5.411": "Tue6 Fri6", "CS7.506": "Tue4 Fri4",
+    "EC4.501": "Tue4 Fri4", "NEW-6": "Wed1 Wed2 Wed3 Wed4 Wed5 Wed6", "GS3.404": "Mon3 Thu3",
+    "GS1.502": "Tue2 Fri2", "CG5.405": "Mon5 Thu5", "CS6.504": "Mon3 Thu3", "MA8.402": "Mon5 Thu5",
+    "CS9.433": "Tue3 Fri3", "CS5.401": "Mon1 Thu1", "CE8.401": "Tue3 Fri3", "CS9.441": "Tue4 Fri4",
+    "NEW-7": "Mon3 Thu3", "NEW-8": "Mon6 Thu6", "CS2.502": "Mon3 Thu3", "NEW-9": "Tue4 Fri4",
+    "NEW-3": "Mon4 Thu4", "PD1.411": "Mon5 Thu5", "PD2.406": "Mon5 Thu5", "CS9.424": "Mon3 Thu3",
+    "PD2.403": "Mon6 Thu6", "PD2.502": "Tue1 Fri1", "CE1.603": "Mon1 Thu1", "CE1.608": "Tue2 Fri2",
+    "CE1.609": "Tue3 Fri3", "CE1.601": "Mon2 Thu2", "CS0.302": "Tue2 Fri2", "PD2.422": "Sat4 Sat5"
+  };
+
+  function parseMeet(str) {
+    return str.split(/\s+/).filter(Boolean).map(function (tok) {
+      return { day: tok.slice(0, 3), period: parseInt(tok.slice(3), 10) };
+    });
+  }
+
+  // Slots that are not a regular day pair, noted on the course so nobody thinks
+  // the data is wrong. Wording describes the grid, not a guess at the reason.
+  var SLOT_NOTES = {
+    "CS3.303": "Lab on Thursday 2:00-5:00 PM.",
+    "EC2.103": "Lab on Wednesday 2:00-5:00 PM.",
+    "EC2.202": "Lab on Tuesday and Friday 10:00 AM-1:00 PM.",
+    "SC4.111": "Lab on Tuesday and Friday 2:00-5:00 PM.",
+    "PD2.422": "Saturday 2:00-5:00 PM.",
+    "NEW-6": "All day Wednesday, 8:30 AM-6:30 PM.",
+    "CS8.301": "The timetable lists it on Mon and Thu 2:00 PM and also Thu 3:35 PM.",
+    "HS4.301": "The timetable lists it on Wed 10:05 AM and Fri 3:35 PM.",
+    "HS0.306": "The timetable lists it on Mon and Thu 5:10 PM and also Sat 10:05 AM.",
+    "HS3.304": "The timetable lists it on Mon and Thu 5:10 PM and also Fri 3:35 PM.",
+    "HS0.210": "The timetable lists it on Mon and Thu 5:10 PM and also Fri 3:35 PM.",
+    "OC3.102": "Wednesday only.",
+    "CS7.504": "The timetable marks it (H1+H2); the offerings document lists it as H1.",
+    "GS3.401": "Project based; the timetable lists it at Mon and Thu 2:00 PM.",
+    "NEW-5": "No slot in lecture timetable V1. The timetable's \"Compilers\" (Tue and Fri 5:10 PM) " +
+      "is taken to be CS1.403 Compilers."
+  };
+
+  Object.keys(MEET).forEach(function (code) {
+    var c = COURSES[code];
+    if (!c) throw new Error("MEET: unknown course " + code);
+    c.sections = [{ label: null, meetings: parseMeet(MEET[code]) }];
+  });
+  Object.keys(SLOT_NOTES).forEach(function (code) {
+    var c = COURSES[code];
+    c.note = c.note ? c.note + " " + SLOT_NOTES[code] : SLOT_NOTES[code];
+  });
+
   /* ---------------- Categories ---------------- */
   var CATEGORIES = {
     "math":            { label: "Maths Elective", group: "Electives" },
@@ -395,6 +491,7 @@
     "chd":             { label: "For CHD Students", group: "Branch Lists" },
     "cnd":             { label: "For CND Students", group: "Branch Lists" },
     "cld":             { label: "For CLD Students", group: "Branch Lists" },
+    "cgd":             { label: "For CGD Students", group: "Branch Lists" },
     "pg-case":         { label: "PG CASE Elective", group: "PG Lists" },
     "pdm":             { label: "M.Tech PDM Elective", group: "PG Lists" }
   };
@@ -463,9 +560,13 @@
       required: ["SC1.111b", "EC9.301"], electiveCredits: 12,
       electiveNote: "Open-2 + Star/Stream-2 + HSS-2 (BTP-I or ECE-Honours Project 2)",
       totalCredits: "18" },
-    "ug3-ecd": { label: "B.Tech III yr - ECD & LED-2K25 II yr", year: 3,
+    "ug3-ecd": { label: "B.Tech III yr - ECD", year: 3,
       required: ["SC1.111b", "EC9.303"], electiveCredits: 16,
       electiveNote: "Open-2 + Star/Stream-2 + Star/Stream-3 + HSS-2",
+      totalCredits: "22" },
+    "le-led-2": { label: "LED-2K25 II yr", year: 3,
+      required: ["EC9.303"], electiveCredits: 20,
+      electiveNote: "Open-2 + Open-3 + Star/Stream-2 + Star/Stream-3 + HSS-2",
       totalCredits: "22" },
     "ug3-cnd": { label: "B.Tech III yr - CND", year: 3,
       required: ["SC9.303", "HS8.102a", "SC3.203", "SC9.600"], electiveCredits: 12,
@@ -509,9 +610,9 @@
       electiveNote: "Ethics 2 (2 Cr) + Maths + CL-4 (2 Cr) + CS-4 + Open-3",
       totalCredits: "18" },
     "ug4-chd": { label: "B.Tech IV yr - CHD", year: 4,
-      required: ["HS9.403"], electiveCredits: 14,
-      electiveNote: "Ethics 2 (2 Cr) + HSS-6 + Open-4 + CS-5",
-      totalCredits: "18" },
+      required: ["HS9.403"], electiveCredits: 18,
+      electiveNote: "Ethics 2 (2 Cr) + Maths + HSS-6 + Open-4 + CS-5",
+      totalCredits: "20" },
 
     "ug5-csd": { label: "B.Tech V yr - CSD & LE-CSD-2K23 IV yr", year: 5,
       required: ["CS9.605", "OC9.600"], totalCredits: "13" },
@@ -529,18 +630,27 @@
   window.COURSE_DATA = {
     meta: {
       semester: "Spring 2027 (2026-27 Semester II)",
-      offeringsVersion: "V1 (24 November 2026)",
-      timetableVersion: null,
-      syllabusVersion: "V1 (02 December 2026)",
-      // Shown in the course details while there is no timetable / syllabus.
-      scheduleMissing: "Will Be Updated Once document is available",
+      offeringsVersion: "V2 (09 December 2026)",
+      timetableVersion: "V1",
+      syllabusVersion: "V2 (10 December 2026)",
+      // Shown in the course details for a course with no slot in the timetable.
+      scheduleMissing: "Not on the lecture timetable (V1).",
       syllabusMissing: "Will be updated once Syllabus doc is released.",
       // Top-of-page note on the Courses page.
-      pageNote: "Course details are from the Spring 2027 syllabus (V1, 02 Dec 2026). " +
-        "A few courses missing from it show the Spring 2026 syllabus instead, marked in their details.",
+      pageNote: "Course details are from the Spring 2027 syllabus (V2, 10 Dec 2026); " +
+        "slots are from the Spring 2027 lecture timetable (V1).",
       // Fallback syllabus (js/syllabi-s26.js) for courses missing from S27;
       // also the baseline for the "faculty changed" highlight.
       prevSource: "Spring 2026",
+      // Calendar export (.ics). The Spring 2027 academic calendar is not out
+      // yet, so these dates are an estimate; update them when it is published.
+      startDate: "2027-01-04",
+      endDate: "2027-04-24",
+      calendarNote: "Calendar export: the Spring 2027 academic calendar isn't out yet, so the .ics " +
+        "assumes classes run 4 Jan – 24 Apr 2027 and repeats every slot weekly for that whole " +
+        "range (half-semester courses included). Adjust in your calendar app if needed.",
+      icsFile: "s27-timetable.ics",
+      icsUidDomain: "s27-timetable",
       standInNote: "Details about the Course are based on 26 Spring Syllabus and might not be completely accurate for 27 Spring"
     },
     periods: PERIODS,

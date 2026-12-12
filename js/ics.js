@@ -1,7 +1,8 @@
 // ICS (RFC 5545) export. One weekly-recurring VEVENT per (course, period-slot),
 // grouped so e.g. Mon+Thu meetings of the same course become one event with
 // BYDAY=MO,TH. Events start on the first occurrence of their weekday on/after
-// the semester start date (2026-08-01) and recur weekly until UNTIL_DATE.
+// the semester start date (D.meta.startDate) and recur weekly until
+// D.meta.endDate (last teaching day, inclusive).
 
 (function () {
   "use strict";
@@ -9,7 +10,8 @@
 
   var BYDAY = { Mon: "MO", Tue: "TU", Wed: "WE", Thu: "TH", Fri: "FR", Sat: "SA" };
   var DOW = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
-  var UNTIL_DATE = "20261119T235959Z"; // final teaching day: 19 Nov 2026 (inclusive)
+  // RRULE UNTIL in UTC: end of the last teaching day, IST (UTC+5:30).
+  var UNTIL_DATE = D.meta.endDate.replace(/-/g, "") + "T182959Z";
 
   function pad(n) { return (n < 10 ? "0" : "") + n; }
 
@@ -49,7 +51,7 @@
     var lines = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//m26-electives//timetable//EN",
+      "PRODID:-//iiith-course-timetable//timetable//EN",
       "CALSCALE:GREGORIAN",
       "METHOD:PUBLISH",
       "BEGIN:VTIMEZONE",
@@ -100,7 +102,7 @@
         ].filter(Boolean).join("\n");
 
         var uid = c.code.replace(/[^A-Za-z0-9]/g, "") +
-          (section.label || "") + "p" + p + "@m26-electives";
+          (section.label || "") + "p" + p + "@" + (D.meta.icsUidDomain || "iiith-timetable");
 
         lines.push("BEGIN:VEVENT");
         lines.push(foldLine("UID:" + uid));
@@ -123,7 +125,7 @@
     var blob = new Blob([buildIcs(selection)], { type: "text/calendar;charset=utf-8" });
     var a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = filename || "m26-timetable.ics";
+    a.download = filename || "timetable.ics";
     document.body.appendChild(a);
     a.click();
     setTimeout(function () {
