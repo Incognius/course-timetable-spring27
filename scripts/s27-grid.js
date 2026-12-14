@@ -1,5 +1,5 @@
 // Parser for the Spring 2027 lecture timetable grid
-// (data/raw/timetable-s27.txt, extracted from Lecture-Timetable_S27-V1.pdf by
+// (data/raw/timetable-s27.txt, extracted from Lecture-Timetable_S27-V*.pdf by
 // scripts/extract_pdfs.py). Shared by scripts/validate-s27.js (cross-check of
 // js/data-s27.js) and usable on its own:
 //   node scripts/s27-grid.js        -> prints "CODE<TAB>Mon1 Thu1 ..." per course
@@ -42,23 +42,27 @@ const ALIAS = {
   "behavioral research statistical methods": "CG3.403",
   "robotics planning and navigation": "EC4.403",
   "ecoinformatics": "GS3.404",
-  "cyber law and cybersecurity": "NEW-3",
+  "cyber law and cybersecurity": "OC6.401",
   "multimodal nlp": "CL3.413",
   "topics in architecture for nlp": "CL3.414",
-  "theory of innovation": "NEW-9",
+  "theory of innovation": "OC6.302",
   "cognitive science and ai": "CG3.501",
   "machine learning for communication": "EC5.414",
-  "fairness privacy and ethics": "CS7.504",
+  // Wed shows the pair as one "(H1+H2)" entry; Sat lists I (H1) and II (H2).
+  "fairness privacy and ethics": ["CS7.504a", "CS7.504b"],
+  "fairness privacy and ethics i": "CS7.504a",
+  "fairness privacy and ethics ii": "CS7.504b",
+  "migrants and migration in modern south asia": "HS3.305",
   "music mind and technology": "CG4.401",
-  "condensed matter physics with ultracold atoms": "NEW-4",
+  "condensed matter physics with ultracold atoms": "SC1.426",
   "literature and the ethics of teiling a story": "HS0.210", // "TeIling" typo in the PDF
   "continuous variable quantum information theory and computation": "MA7.501",
   "intro to iot": "CS3.303",
   "analog electronics circuits": "EC2.103",
-  "micro and nano fabrication technology lab 8 30 am to 6 30pm": "NEW-6",
+  "micro and nano fabrication technology lab 8 30 am to 6 30pm": "EC2.417",
   "business finance 2 00 to 5 00 pm": "PD2.422",
-  // The grid says only "Compilers" (Tue6/Fri6). Read as CS1.403 Compilers;
-  // NEW-5 Compilers for Machine Learning has no slot in timetable V1.
+  // "Compilers" (Tue6/Fri6) is CS1.403; "Compilers for Machine Learning"
+  // (CS1.411) is its own entry and matches by name.
   "cognitive science seminar": "CG9.600",
   "geospatial for sustainable development": "GS3.401",
   "compilers": "CS1.403"
@@ -66,7 +70,7 @@ const ALIAS = {
 
 // Grid entries with no course in the offerings V2 document.
 const NOT_OFFERED = new Set([
-  "ethics of witnessing", // in the grid, dropped from offerings V2
+  "ethics of witnessing", // in timetable V1, dropped from offerings V2
   "engineering virtual reality systems" // CS6.402 is not in offerings V2
 ]);
 
@@ -121,7 +125,8 @@ function parseGrid(raw, courses) {
           const text = frags.slice(i, i + hit.take).join(" ");
           if (index[hit.key]) {
             const periods = lab ? labSpan(col, text) : [COL_PERIOD[col]];
-            for (const p of periods) entries.push({ day, period: p, code: index[hit.key], text, lab });
+            for (const code of [].concat(index[hit.key]))
+              for (const p of periods) entries.push({ day, period: p, code, text, lab });
           }
           i += hit.take;
           continue;

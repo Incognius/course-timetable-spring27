@@ -3,23 +3,24 @@
 A static site for exploring the courses offered in **Spring 2027 (2026-27
 Semester II)**.
 
-- **Courses** (`index.html`) — every course from `CourseOfferings-S27-V2.pdf`
-  (09 Dec 2026) as a filterable tile (code, credits, faculty, category, seat
+- **Courses** (`index.html`) — every course from `CourseOfferings-S27-V3.pdf`
+  (14 Dec 2026) as a filterable tile (code, credits, faculty, category, seat
   cap), with Spring-only lists (UG2 breadth buckets, UG2 ECE 2-credit
-  foundation streams, Ethics 2 electives, Bouquet CPS, CGD electives). Courses
-  listed as "New" have no code yet and show as `NEW-3`…`NEW-9`.
+  foundation streams, Ethics 2 electives, Bouquet CPS, CGD electives). Every course
+  now has a real code (V3 assigned codes to the ones V2 listed as "New").
 - **Course details** — from the **Spring 2027 syllabus**
-  (`Courses-Syllabus_S27-V2.pdf`, 10 Dec 2026 → `js/syllabi-s27.js`) for 146
-  of the 150 courses. A course missing from it would fall back to its
+  (`Courses-Syllabus_S27-V2.pdf`, 10 Dec 2026 → `js/syllabi-s27.js`) for 147
+  of the 152 courses. A course missing from it would fall back to its
   **Spring 2026 syllabus** (`Courses-Syllabus_S26-V1.pdf` → `js/syllabi-s26.js`)
   with a note that it may not be fully accurate for Spring 2027; with V2 no
-  course needs that. The four with no syllabus (Sports-2, Sports-4, Geospatial
-  for Sustainable Development, Micro and Nano Fabrication Technology Lab) say
+  course needs that. The five with no syllabus (Sports-2, Sports-4, Geospatial
+  for Sustainable Development, Learning and Dynamics in Games, Micro and Nano
+  Fabrication Technology Lab) say
   *"Will be updated once Syllabus doc is released."* If the professor changed
   since Spring 2026, the details highlight it and show who taught it then.
 - **Timetable** (`timetable.html`) — the builder: pick a programme (cores
   fill in), add electives by click or drag, see clashes and the credit total,
-  export an `.ics`. Slots come from `Lecture-Timetable_S27-V1.pdf`.
+  export an `.ics`. Slots come from `Lecture-Timetable_S27-V2.pdf`.
 
 Everything is client-side vanilla JS — no build step, no backend.
 
@@ -43,20 +44,17 @@ offerings names are in its `ALIAS` table). Lab blocks span the periods their
 time covers (e.g. *2–5pm* = periods 4 and 5). Things the published grid does
 that are kept as published, each with a note on the course:
 
-- Irregular slots: Introduction to Information Security (Mon/Thu 14:00 and
-  Thu 15:35), Environment and Politics in India (Wed 10:05, Fri 15:35),
-  Debates in Indian Philosophy (Mon/Thu 17:10 and Sat 10:05), Gutenberg
-  Parenthesis and Literature and the Ethics of Telling a Story (Mon/Thu 17:10
-  and Fri 15:35), Value Education II (Wed only).
-- The grid's *"Compilers"* (Tue/Fri 17:10) is read as CS1.403 Compilers, so
-  Compilers for Machine Learning (NEW-5) has no slot. Sports-2 and Sports-4
-  have none either.
-- Two grid entries are not in offerings V2 and are skipped: *Ethics of
-  Witnessing* and *Engineering Virtual Reality Systems*.
-- Core clashes in the grid itself: UG1 CHD (Linear Algebra and Thinking and
-  Knowing I, both Tue/Fri 11:40), UG2 CSE (Science II Sec A and Value
-  Education II, Wed 11:40), UG2 ECE (Communication Theory, Tue/Fri 11:40, and
-  the Electronics Workshop II lab, 10–1). The builder's clash banner shows them.
+- Irregular slots: Introduction to Information Security (Mon/Thu 15:35,
+  marked both H1 and H2 in the grid; offerings say H1), Environment and
+  Politics in India (Wed 10:05, Fri 15:35), Debates in Indian Philosophy
+  (Mon/Thu 17:10 and Sat 10:05), Literature and the Ethics of Telling a Story
+  (Tue 17:10, Fri 15:35 and 17:10), Value Education II (Wed only).
+- *"Compilers"* (Tue/Fri 17:10) is CS1.403; Compilers for Machine Learning
+  (CS1.411) has its own slot. Only Sports-2 and Sports-4 have no slot.
+- *Engineering Virtual Reality Systems* is in the grid but not in the
+  offerings, so it is skipped.
+- Timetable V2 resolved the three core clashes V1 had (UG1 CHD, UG2 CSE,
+  UG2 ECE); the validator reports any that come back.
 - The Spring 2027 academic calendar isn't out, so the `.ics` export assumes
   4 Jan – 24 Apr 2027 (`startDate` / `endDate` in the meta); the page says so.
 
@@ -89,8 +87,8 @@ All data is derived from the three official PDFs (kept in the repo root):
 | `CourseOfferings-M26-V5.pdf` | courses, credits, faculty, programme cores |
 | `Consolidated Lecture Time Table_M26.pdf` | weekly slot for each course |
 | `Courses-Syllabus_M26-V1.pdf` | verbatim syllabus text |
-| `CourseOfferings-S27-V2.pdf` | Spring 2027 courses, credits, faculty, programme cores |
-| `Lecture-Timetable_S27-V1.pdf` | Spring 2027 weekly slot for each course |
+| `CourseOfferings-S27-V3.pdf` | Spring 2027 courses, credits, faculty, programme cores |
+| `Lecture-Timetable_S27-V2.pdf` | Spring 2027 weekly slot for each course |
 | `Courses-Syllabus_S27-V2.pdf` | Spring 2027 syllabus: course details |
 | `Courses-Syllabus_S26-V1.pdf` | Spring 2026 syllabus: stand-in for courses missing from S27, and the Spring 2026 faculty |
 

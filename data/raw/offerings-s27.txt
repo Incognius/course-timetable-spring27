@@ -1,6 +1,6 @@
 
 ===== PAGE 1 =====
-Course offerings in 2026-27 Semester II (Spring) - V2 (9th Dec)
+Course offerings in 2026-27 Semester II (Spring) - V3 (14th Dec)
 UG Programmes
 CD - Course Discription -Programme Requirement; Institute Requirement
 AD - Area Code - MA-Maths; CS-Comp Sci; EC-Electronics, CG-Cognitive Science;
@@ -271,7 +271,7 @@ Systems
 Coordinated by Aniket Alam + Saurabh
 In HS HS8.102a Introduction to Human Sciences 3-1-0-4
 Todariya (co-taught by 6 HSRC teachers)
-In HS OC2.104 Sports-4 0-2-0-1 Physical Education Centre
+In HS OC1.104 Sports-4 0-2-0-1 Physical Education Centre
 Indranil Ch + Saurabh Todariya
 In HS OC3.102 Value Education-2 0-2-0-2
 (Coordinator)
@@ -413,7 +413,7 @@ Pr CS CS Elective 5 3-1-0-4
 Total 15-7-6-20
 * Ethics2 Sub Electives - Random selection based on preferences. Please note that you have to complete Basics of
 Ethics with pass grade (A to D) to register these electives. Max.Seats - 50
-Pr HS CS7.504 Fairness, Privacy and Ethics in AI (H1) 3-0-0-2 Sujit Gujar
+Pr HS CS7.504a Fairness, Privacy and Ethics in AI-I (H1) 3-0-0-2 Sujit Prakash Gujar
 Questions of Crime and Punishment in
 Pr HS HS0.208 3-0-0-2 Nazia Akhtar
 Literature (H2)
@@ -524,7 +524,7 @@ Summer Project 0-2-6-2
 Total 12-6-6-18
 Bouquet Courses - Registration Limit: 150
 Theory Courses
-CS1.404 Optimization Methods 3-1-0-4 Sujit Gujar
+CS1.404 Optimization Methods 3-1-0-4 Sujit Prakash Gujar
 CS1.406 Advanced Algorithms 3-1-0-4 Kishore Kothapalli + Girish Varma
 CS8.401 Principles of Information Security 3-1-0-4 Kannan Srinathan
 Systems Courses
@@ -533,7 +533,7 @@ CS6.401 Software Engineering 3-1-0-4 Raghu Reddy
 Distributed Systems
 CS3.401 Prerequisite: Operating Systems. Networks 3-1-0-4 Suresh Purini
 desirable
-CS1.403 Compilers 3-1-0-4 Venkatesh Choppella
+CS1.403 Compilers 3-1-0-4 Ziaul Choudhury
 AI Courses
 CS7.403 Statistical Methods in AI 3-1-0-4 Vineet Gandhi + CV Jawahar
 CS7.505 Computer Vision 3-1-0-4 Makarand Tapaswi + Charu Sharma
@@ -558,7 +558,7 @@ HS1.302 Readings in Russian Literature (40) 3-1-0-4 Nazia Akhtar
 HS8.304 Digital City (40) 3-1-0-4 Khaliq Parkar
 HS1.209 Music, Language, Creativity (50) 3-1-0-4 Saroja TK
 CS9.425 Social Science Perspectives on HCI 3-1-0-4 Nimmi Rangaswamy
-New Science and Literature 3-1-0-4 Harjinder Singh
+SC6.401 Science and Literature 3-1-0-4 Harjinder Singh
 Electives for CND Students
 SC4.411 Machine Learning for Natural Sciences 3-1-0-4 Vinod PK + Deva Priyakumar + Prabhakar B
 SC2.301 Physics of Soft Condensed Matter 3-1-0-4 Marimuthu Krishnan
@@ -568,7 +568,7 @@ SC1.420 Introduction to Particle Physics 3-1-0-4 Subhadip Mitra
 SC3.404 Molecular Biology 3-1-0-4 Jagan Pongubala
 SC3.410 NGS Data Analysis 3-1-0-4 Nita Parekh
 Condensed Matter Physics with
-New 3-1-0-4 Rukmani Bai
+SC1.426 3-1-0-4 Rukmani Bai
 Ultracold atoms
 Electives for CLD Students
 Chiranjeevi Yarra + Parameswari
@@ -605,10 +605,12 @@ EC5.408 Speech Signal Processing 3-1-0-4 Anil Kumar Vuppala
 ===== PAGE 11 =====
 EC5.411 Modern Coding Theory 3-1-0-4 Prasad Krishnan
 VLSI and Embedded Systems Stream
+CS7.403 Statistical Methods in AI 3-1-0-4 Vineet Gandhi + CV Jawahar
 EC2.401 Analog IC Design 3-1-0-4 Abhishek Srivastava
 EC2.502 Flexible Electronics 3-1-0-4 Aftab Hussain
 EC2.411 Advanced Devices 3-1-0-4 Anshu Sarje
 EC2.412 CMOS Oscillator Design 3-1-0-4 Abhishek Pullela
+CS2.502 Hardware for AI 3-1-0-4 Priyesh Shukla
 Robotics Stream
 CS7.505 Computer Vision 3-1-0-4 Makarand Tapaswi + Charu Sharma
 CS7.403 Statistical Methods in AI 3-1-0-4 Vineet Gandhi + CV Jawahar
@@ -641,7 +643,7 @@ Sustainable Growth Strategy for
 Entrepren
 PD2.403 3-1-0-2 Sridhar Kalyanasundaram
 Elect Startup (H1)
-PD2.502 Product Lifecycle Management (H2) 3-1-0-4 Ravi Warrier
+PD2.502 Product Lifecycle Management 3-1-0-4 Ravi Warrier
 CSE/Open Electives
 CS7.401 Introduction to NLP 3-1-0-4 Hrishikesh Rajesh Terdalkar
 CS8.403 System and Network Security 3-1-0-4 Ashok Kumar Das
@@ -663,10 +665,10 @@ GS1.401 Optical Remote Sensing 3-1-0-4 R C Prasad + Kiran Chand T
 Applications of Language Models
 CL3.408 3-1-0-4 Vasudeva Varma
 Max.25
+===== PAGE 12 =====
 Manish Shrivastava + Parameswari
 CL3.409 Evaluation Methods for NLP (H2) 3-1-0-2
 Krishnamurthy
-===== PAGE 12 =====
 Information-Theoretic Methods in
 CS1.502 3-1-0-4 Gowtham Kurri
 Computer Science
@@ -676,18 +678,20 @@ Digital Photogrammetry and UAV
 GS1.502 3-1-0-4 K S Rajan + Kuldeep Ramachandra Kurte
 Data Processing
 Manish Shrivatava and Aparajitha
-Topics in Architectures for NLP 3-1-0-4
-CL3.414 Allamaraju
-Multimodal Natural Language Processing 3-1-0-4 Chiranjeevi Yarra
-CL3.413
+CL3.414 Topics in Architectures for NLP 3-1-0-4
+Allamaraju
+CL3.413 Multimodal Natural Language Processing 3-1-0-4 Chiranjeevi Yarra
 CG4.401 Music, Mind, and Technology 3-1-0-4 Vinoo Alluri
 EC5.411 Modern Coding Theory 3-1-0-4 Prasad Krishnan
-3-1-0-4 Spandan Roy
-EC4.501 Advances in Robotics and Control
-3-1-0-4
-New Compilers for Machine Learning Suresh Purini
+EC4.501 3-1-0-4 Spandan Roy
+Advances in Robotics and Control
+CS1.411 3-1-0-4
+Compilers for Machine Learning Suresh Purini
+CS1.410 3-1-0-4
+Learning and Dynamics in Games Khushboo Agarwal
+CS7.504b Fairness, Privacy and Ethics in AI (H2) 3-0-0-2 Sujit Prakash Gujar
 Micro and Nano Fabrication Abhishek Srivastava + SLD Varma
-New 3-1-0-4
+EC2.417 3-1-0-4
 Technology Lab** (UoH)
 Note: ** The Micro and Nano Fabrication Technology Lab course is offered as an ECE elective and is scheduled
 for one full day per week. Please check the timetable before registering for the course.
@@ -706,15 +710,14 @@ User Interaction and Usability of Digital
 CS5.401 3-1-0-4 Raman Saxena
 Products
 CE8.401 Disaster Management (40) 3-1-0-4 Jofin George + Shubham Singhal
-Applied Attention Theory 3-1-0-4 Priyanka Srivastava
-CS9.441
-New Personal Financial Planning (H2) 3-1-0-2 Rajiv Shah
-New Science and Literature 3-1-0-4 Harjinder Singh
+CS9.441 Applied Attention Theory 3-1-0-4 Priyanka Srivastava
+OC6.301 Personal Financial Planning (H2) 3-1-0-2 Rajiv Shah
+SC6.401 Science and Literature 3-1-0-4 Harjinder Singh
 CS2.502 Hardware for AI 3-1-0-4 Priyesh Shukla
 Theory of Innovation: the UPI experience
-New 3-1-0-2 Santanu Paul and Ramesh Loganathan
+OC6.302 3-1-0-2 Santanu Paul and Ramesh Loganathan
 (H1)
-New Cyber Law and Cyber Security* (30) 3-1-0-4 K.V.K. Santhy, Aakansha Natani, Rohit Negi
+OC6.401 Cyber Law and Cyber Security* (30) 3-1-0-4 K.V.K. Santhy, Aakansha Natani, Rohit Negi
 Note: *Cyber Law and Cyber Security course will be in A4 slot (M/Th 2 PM) and one slot in W. Attending all
 three sessions is mandatory
 Math Electives (Random selection) Maximum no. of students for the following courses is: 50 each
@@ -724,41 +727,42 @@ Information Theory and Computation
 Information-Theoretic Methods in
 CS1.502 3-1-0-4 Gowtham Kurri
 Computer Science
+===== PAGE 13 =====
 MA4.301 Differential Equations 3-1-0-4 Lakshmi Burra
 Science Electives (Random selection) Max. no of students for each course is given in the brackets
 Machine Learning for Natural Sciences
 SC4.411 3-1-0-4 Vinod PK + Deva Priyakumar + Prabhakar B
 (20)
 SC2.301 Physics of Soft Condensed Matter (40) 3-1-0-4 Marimuthu Krishnan
-===== PAGE 13 =====
 Molecular Modeling and Simulations
 SC2.316 3-1-0-4 Marimuthu Krishnan + Deva Priyakumar
 (50)
 Harjinder Singh+Chittaranjan Hens+Diganta
 SC1.308 The Universe Across Scales (150) 3-1-0-4
 Das
-SC1.420 Introduction to Particle Physics 3-1-0-4 Subhadip Mitra
-SC3.316 Mathematical Models in Biology 3-1-0-4 Abhishek Deshpande
+SC1.420 Introduction to Particle Physics (40) 3-1-0-4 Subhadip Mitra
+SC3.316 Mathematical Models in Biology (35) 3-1-0-4 Abhishek Deshpande
 Molecular Symmetry and Quantum
 SC2.315 3-1-0-4 Harjinder Singh
 Mechanics (No limit)
 Condensed Matter Physics with
-New 3-1-0-4 Rukmani Bai
-Ultracold atoms
+SC1.426 3-1-0-4 Rukmani Bai
+Ultracold atoms (40)
 Humanities Electives for UG3 and UG4 (Random selection) Max. no of students for each course is 50
 HS3.304 Gutenberg Parenthesis (25) 3-1-0-4 Aniket Alam
 Digital Democracy and Data Governance
 HS4.303 3-1-0-4 Aakansha Natani
 in the EU (40)
-Migrants and Migration in Modern South
+Migrants and Migration in South Asia
 HS3.305 3-1-0-4 Isha Dubey
-Asia
+(40)
 HS4.301 Environment and Politics in India (40) 3-1-0-4 Radhika Krishnan
-HS0.306 Debates in Indian Philosophy 3-1-0-4 Saurabh Todariya
+HS0.306 Debates in Indian Philosophy (40) 3-1-0-4 Saurabh Todariya
 HS1.302 Readings in Russian Literature (40) 3-1-0-4 Nazia Akhtar
 HS8.304 Digital City (40) 3-1-0-4 Khaliq Parkar
 HS1.209 Music, Language, Creativity (50) 3-1-0-4 Saroja TK
-CS9.425 Social Science Perspectives on HCI 3-1-0-4 Nimmi Rangaswamy
+CS9.425 Social Science Perspectives on HCI (60) 3-1-0-4 Nimmi Rangaswamy
 HS7.301 Science, Technology and Society (25) 3-1-0-4 Radhika Krishnan
-New Science and Literature 3-1-0-4 Harjinder Singh
-Date:09-December-2026 Dean (Academics)
+SC6.401 Science and Literature 3-1-0-4 Harjinder Singh
+Sd/-
+Date:14-December-2026 Dean (Academics)

@@ -1,6 +1,6 @@
 // Course data for Spring 2027 (2026-27 Semester II), curated from:
-//   CourseOfferings-S27-V2.pdf (09 Dec 2026)       - courses, faculty, caps, programmes
-//   Lecture-Timetable_S27-V1.pdf                   - meeting slots (MEET table below)
+//   CourseOfferings-S27-V3.pdf (14 Dec 2026)       - courses, faculty, caps, programmes
+//   Lecture-Timetable_S27-V2.pdf                   - meeting slots (MEET table below)
 // Course details come from the Spring 2027 syllabus (js/syllabi-s27.js). A
 // course missing from it falls back to the Spring 2026 syllabus
 // (js/syllabi-s26.js, matched by course code), marked as a stand-in. The S26
@@ -51,7 +51,6 @@
     };
   }
 
-  var NEW_CODE = "Listed as 'New' in the offerings document; course code not yet assigned.";
 
   /* ---------------- UG1 cores ---------------- */
   def("CS6.201", "Introduction to Software Systems (H)", "1-0-3-2", "Anil Nelakanti + Anoop Namboodiri",
@@ -151,7 +150,7 @@
   /* ---------------- Ethics 2 electives (UG4) ----------------
      Random selection on preferences; Basics of Ethics must be passed (A–D). Max 50 each. */
   var ETH = "Ethics 2 sub-elective: random selection based on preferences; requires a pass grade (A to D) in Basics of Ethics.";
-  def("CS7.504", "Fairness, Privacy and Ethics in AI (H1)", "3-0-0-2", "Sujit Gujar",
+  def("CS7.504a", "Fairness, Privacy and Ethics in AI-I (H1)", "3-0-0-2", "Sujit Prakash Gujar",
       { half: "H1", cap: 50, cat: ["ethics2"], note: ETH });
   def("HS0.208", "Questions of Crime and Punishment in Literature (H2)", "3-0-0-2", "Nazia Akhtar",
       { half: "H2", cap: 50, cat: ["ethics2"], note: ETH });
@@ -168,7 +167,7 @@
       { half: "H2", cap: 50, cat: ["ethics2"], note: ETH });
 
   /* ---------------- Bouquet courses (registration limit 150 unless noted) ---------------- */
-  def("CS1.404", "Optimization Methods", "3-1-0-4", "Sujit Gujar",
+  def("CS1.404", "Optimization Methods", "3-1-0-4", "Sujit Prakash Gujar",
       { cap: 150, cat: ["bouquet-theory"] });
   def("CS1.406", "Advanced Algorithms", "3-1-0-4", "Kishore Kothapalli + Girish Varma",
       { cap: 150, cat: ["bouquet-theory"] });
@@ -181,10 +180,10 @@
   def("CS3.401", "Distributed Systems", "3-1-0-4", "Suresh Purini",
       { cap: 150, cat: ["bouquet-systems"],
         note: "Prerequisite: Operating Systems. Networks desirable." });
-  def("CS1.403", "Compilers", "3-1-0-4", "Venkatesh Choppella",
+  def("CS1.403", "Compilers", "3-1-0-4", "Ziaul Choudhury",
       { cap: 150, cat: ["bouquet-systems"] });
   def("CS7.403", "Statistical Methods in AI", "3-1-0-4", "Vineet Gandhi + CV Jawahar",
-      { cap: 150, cat: ["bouquet-ai", "ece-spc", "ece-robotics"] });
+      { cap: 150, cat: ["bouquet-ai", "ece-spc", "ece-vlsi", "ece-robotics"] });
   def("CS7.505", "Computer Vision", "3-1-0-4", "Makarand Tapaswi + Charu Sharma",
       { cap: 150, cat: ["bouquet-ai", "ece-spc", "ece-robotics", "cse-open"] });
   def("EC4.404", "Mechatronics System Design", "3-1-0-4", "Harikumar K + Antony Thomas",
@@ -198,12 +197,12 @@
       { cap: 25, cat: ["hss", "chd"] });
   def("HS4.303", "Digital Democracy and Data Governance in the EU", "3-1-0-4", "Aakansha Natani",
       { cap: 40, cat: ["hss", "chd"] });
-  def("HS3.305", "Migrants and Migration in Modern South Asia", "3-1-0-4", "Isha Dubey",
-      { cap: 50, cat: ["hss", "chd"] });
+  def("HS3.305", "Migrants and Migration in South Asia", "3-1-0-4", "Isha Dubey",
+      { cap: 40, cat: ["hss", "chd"] });
   def("HS4.301", "Environment and Politics in India", "3-1-0-4", "Radhika Krishnan",
       { cap: 40, cat: ["hss", "chd"] });
   def("HS0.306", "Debates in Indian Philosophy", "3-1-0-4", "Saurabh Todariya",
-      { cap: 50, cat: ["hss", "chd"] });
+      { cap: 40, cat: ["hss", "chd"] });
   def("HS1.302", "Readings in Russian Literature", "3-1-0-4", "Nazia Akhtar",
       { cap: 40, cat: ["hss", "chd"] });
   def("HS8.304", "Digital City", "3-1-0-4", "Khaliq Parkar",
@@ -211,7 +210,7 @@
   def("HS1.209", "Music, Language, Creativity", "3-1-0-4", "Saroja TK",
       { cap: 50, cat: ["hss", "chd"] });
   def("CS9.425", "Social Science Perspectives on HCI", "3-1-0-4", "Nimmi Rangaswamy",
-      { cap: 50, cat: ["hss", "chd"] });
+      { cap: 60, cat: ["hss", "chd"] });
   def("HS7.301", "Science, Technology and Society", "3-1-0-4", "Radhika Krishnan",
       { cap: 25, cat: ["hss"], note: "Core for UG2 CHD; max 25 as an HSS elective." });
 
@@ -225,13 +224,13 @@
   def("SC1.308", "The Universe Across Scales", "3-1-0-4", "Harjinder Singh + Chittaranjan Hens + Diganta Das",
       { cap: 150, cat: ["science"] });
   def("SC1.420", "Introduction to Particle Physics", "3-1-0-4", "Subhadip Mitra",
-      { cat: ["science", "cnd"] });
+      { cap: 40, cat: ["science", "cnd"] });
   def("SC3.316", "Mathematical Models in Biology", "3-1-0-4", "Abhishek Deshpande",
-      { cat: ["science", "cnd"] });
+      { cap: 35, cat: ["science", "cnd"] });
   def("SC2.315", "Molecular Symmetry and Quantum Mechanics", "3-1-0-4", "Harjinder Singh",
       { cat: ["science"], note: "No enrolment limit." });
-  def("NEW-4", "Condensed Matter Physics with Ultracold atoms", "3-1-0-4", "Rukmani Bai",
-      { area: "SC", cat: ["science", "cnd"], note: NEW_CODE });
+  def("SC1.426", "Condensed Matter Physics with Ultracold atoms", "3-1-0-4", "Rukmani Bai",
+      { cap: 40, cat: ["science", "cnd"] });
   def("SC3.404", "Molecular Biology", "3-1-0-4", "Jagan Pongubala", { cat: ["cnd"] });
   def("SC3.410", "NGS Data Analysis", "3-1-0-4", "Nita Parekh", { cat: ["cnd"] });
 
@@ -296,11 +295,15 @@
   def("EC5.411", "Modern Coding Theory", "3-1-0-4", "Prasad Krishnan", { cat: ["ece-spc", "cse-open"] });
   def("CS7.506", "Causal Inference", "3-1-0-4", "Naresh Manwani", { cat: ["cse-open"] });
   def("EC4.501", "Advances in Robotics and Control", "3-1-0-4", "Spandan Roy", { cat: ["cse-open"] });
-  def("NEW-5", "Compilers for Machine Learning", "3-1-0-4", "Suresh Purini",
-      { area: "CS", cat: ["cse-open"], note: NEW_CODE });
-  def("NEW-6", "Micro and Nano Fabrication Technology Lab", "3-1-0-4", "Abhishek Srivastava + SLD Varma (UoH)",
-      { area: "EC", cat: ["cse-open"],
-        note: NEW_CODE + " Offered as an ECE elective; scheduled for one full day per week." });
+  def("CS1.411", "Compilers for Machine Learning", "3-1-0-4", "Suresh Purini", { cat: ["cse-open"] });
+  def("CS1.410", "Learning and Dynamics in Games", "3-1-0-4", "Khushboo Agarwal", { cat: ["cse-open"] });
+  def("CS7.504b", "Fairness, Privacy and Ethics in AI (H2)", "3-0-0-2", "Sujit Prakash Gujar",
+      { half: "H2", cat: ["cse-open"],
+        note: "Second half of Fairness, Privacy and Ethics in AI (CS7.504a is H1). The offerings " +
+          "document lists it with these electives, not under Ethics 2." });
+  def("EC2.417", "Micro and Nano Fabrication Technology Lab", "3-1-0-4", "Abhishek Srivastava + SLD Varma (UoH)",
+      { cat: ["cse-open"],
+        note: "Offered as an ECE elective; scheduled for one full day per week." });
 
   /* ---------------- CGD electives (also CSE / Open) ---------------- */
   def("GS3.404", "Eco-Informatics", "3-1-0-4", "R C Prasad", { cat: ["cgd", "cse-open"] });
@@ -320,16 +323,16 @@
       { cat: ["open", "pdm"] });
   def("CE8.401", "Disaster Management", "3-1-0-4", "Jofin George + Shubham Singhal", { cap: 40, cat: ["open"] });
   def("CS9.441", "Applied Attention Theory", "3-1-0-4", "Priyanka Srivastava", { cat: ["open"] });
-  def("NEW-7", "Personal Financial Planning (H2)", "3-1-0-2", "Rajiv Shah",
-      { area: "OE", half: "H2", cat: ["open"], note: NEW_CODE });
-  def("NEW-8", "Science and Literature", "3-1-0-4", "Harjinder Singh",
-      { area: "HS", cap: 50, cat: ["hss", "chd", "open"], note: NEW_CODE });
-  def("CS2.502", "Hardware for AI", "3-1-0-4", "Priyesh Shukla", { cat: ["open"] });
-  def("NEW-9", "Theory of Innovation: the UPI experience (H1)", "3-1-0-2", "Santanu Paul + Ramesh Loganathan",
-      { area: "OE", half: "H1", cat: ["open"], note: NEW_CODE });
-  def("NEW-3", "Cyber Law and Cyber Security", "3-1-0-4", "K.V.K. Santhy + Aakansha Natani + Rohit Negi",
-      { area: "OE", cap: 30, cat: ["open"],
-        note: NEW_CODE + " Meets in the A4 slot (Mon/Thu 2 PM) plus one Wednesday slot; attending all three sessions is mandatory." });
+  def("OC6.301", "Personal Financial Planning (H2)", "3-1-0-2", "Rajiv Shah",
+      { half: "H2", cat: ["open"] });
+  def("SC6.401", "Science and Literature", "3-1-0-4", "Harjinder Singh",
+      { cap: 50, cat: ["hss", "chd", "open"] });
+  def("CS2.502", "Hardware for AI", "3-1-0-4", "Priyesh Shukla", { cat: ["ece-vlsi", "open"] });
+  def("OC6.302", "Theory of Innovation: the UPI experience (H1)", "3-1-0-2", "Santanu Paul + Ramesh Loganathan",
+      { half: "H1", cat: ["open"] });
+  def("OC6.401", "Cyber Law and Cyber Security", "3-1-0-4", "K.V.K. Santhy + Aakansha Natani + Rohit Negi",
+      { cap: 30, cat: ["open"],
+        note: "Meets in the A4 slot (Mon/Thu 2 PM) plus one Wednesday slot; attending all three sessions is mandatory." });
 
   /* ---------------- M.Tech PDM electives (open to others, max 20) ---------------- */
   var PDM = "M.Tech PDM elective; open to other students as an Open Elective (max 20 students).";
@@ -341,9 +344,8 @@
       "Ramesh Loganathan + Prakash Yalla + Satish Kathirisett", { cap: 20, cat: ["pdm"], note: PDM });
   def("PD2.403", "Sustainable Growth Strategy for Startup (H1)", "3-1-0-2", "Sridhar Kalyanasundaram",
       { half: "H1", cap: 20, cat: ["pdm"], note: PDM });
-  def("PD2.502", "Product Lifecycle Management (H2)", "3-1-0-4", "Ravi Warrier",
-      { half: "H2", cap: 20, cat: ["pdm"],
-        note: PDM + " Credits are listed as 3-1-0-4 despite the H2 marking." });
+  def("PD2.502", "Product Lifecycle Management", "3-1-0-4", "Ravi Warrier",
+      { cap: 20, cat: ["pdm"], note: PDM });
 
   /* ---------------- PG CASE electives ---------------- */
   def("CE1.603", "Advanced Structural Analysis", "3-1-0-4", "Pravin Kumar Venkat Rao", { cat: ["pg-case"] });
@@ -386,7 +388,7 @@
   def("PD9.404", "PDM Project-4", "0-2-6-8", "", { nonCourse: true });
   def("PD9.602", "PDM Seminar", "0 Cr", "Guest Speakers", { nonCourse: true });
 
-  /* ---------------- Meeting slots (Lecture-Timetable_S27-V1) ----------------
+  /* ---------------- Meeting slots (Lecture-Timetable_S27-V2) ----------------
      Generated from the grid with `node scripts/s27-grid.js`. Lab blocks span the
      periods their time covers (e.g. 2-5pm = periods 4 and 5). */
   var MEET = {
@@ -394,40 +396,41 @@
     "CS3.303": "Mon2 Thu2 Thu4 Thu5", "MA2.101": "Tue3 Fri3", "EC2.103": "Mon2 Wed4 Wed5 Thu2",
     "EC5.102": "Mon3 Thu3", "SC4.102": "Mon3 Thu3", "SC1.102": "Tue2 Fri2", "SC1.101": "Tue2 Fri2",
     "SC2.101": "Mon2 Thu2", "CL1.102": "Mon2 Thu2", "CL3.101": "Tue2 Fri2", "HS8.101": "Mon2 Thu2",
-    "HS0.201": "Tue3 Fri3", "GS0.301": "Mon3 Thu3", "OC2.102": "Wed2 Sat2", "CS6.301": "Mon2 Thu2",
-    "CS7.301": "Wed2 Sat2", "HS8.102a": "Mon3 Thu3", "HS8.102b": "Mon4 Thu4", "SC1.111a": "Wed3 Sat3",
-    "SC1.111b": "Wed3 Sat3", "OC3.102": "Wed3", "EC5.203": "Tue3 Fri3", "EC2.202": "Tue2 Tue3 Fri2 Fri3",
+    "HS0.201": "Tue2 Fri2", "GS0.301": "Mon3 Thu3", "OC2.102": "Wed2 Sat2", "CS6.301": "Mon2 Thu2",
+    "CS7.301": "Wed2 Sat2", "HS8.102a": "Mon3 Thu3", "HS8.102b": "Mon4 Thu4", "SC1.111a": "Tue6 Fri6",
+    "SC1.111b": "Wed3 Sat3", "OC3.102": "Wed3", "EC5.203": "Tue5 Fri5", "EC2.202": "Tue2 Tue3 Fri2 Fri3",
     "EC2.204": "Mon4 Thu4", "SC1.204": "Mon4 Thu4", "SC1.205": "Tue2 Fri2", "SC2.203": "Tue2 Fri2",
     "SC2.202": "Mon3 Thu3", "SC4.111": "Tue4 Tue5 Fri4 Fri5", "CL2.204": "Tue3 Fri3",
     "HS0.302": "Tue3 Fri3", "HS1.211": "Mon4 Thu4", "GS3.401": "Mon4 Thu4", "SC3.203": "Mon4 Thu4",
-    "CS8.301": "Mon4 Thu4 Thu5", "EC5.205": "Mon1 Thu1", "CS1.305": "Tue1 Fri1", "CS9.312": "Tue1 Fri1",
+    "CS8.301": "Mon5 Thu5", "EC5.205": "Mon1 Thu1", "CS1.305": "Tue1 Fri1", "CS9.312": "Tue1 Fri1",
     "CS1.306": "Tue3 Fri3", "EC5.207": "Mon1 Thu1", "CS6.303": "Mon3 Thu3", "CS7.303": "Mon5 Thu5",
     "CS4.302": "Tue5 Fri5", "CS9.311": "Tue2 Fri2", "CS7.302": "Wed1 Sat1", "CS3.307": "Tue2 Fri2",
     "EC4.202": "Tue4 Fri4", "EC5.206": "Tue1 Fri1", "EC2.206": "Tue4 Fri4", "EC2.207": "Tue1 Fri1",
-    "CS7.504": "Wed2 Sat2", "HS0.208": "Wed2 Sat2", "HS0.222": "Wed2 Sat2", "HS0.225": "Wed2 Sat2",
-    "HS0.210": "Mon6 Thu6 Fri5", "HS0.223": "Tue5 Fri5", "HS0.224": "Wed2 Sat2", "CS1.404": "Mon1 Thu1",
-    "CS1.406": "Tue4 Fri4", "CS8.401": "Mon3 Thu3", "CS4.401": "Tue4 Fri4", "CS6.401": "Tue6 Fri6",
+    "CS7.504a": "Wed2 Sat2", "HS0.208": "Wed2 Sat2", "HS0.222": "Wed2 Sat2", "HS0.225": "Wed2 Sat2",
+    "HS0.210": "Tue6 Fri5 Fri6", "HS0.223": "Tue5 Fri5", "HS0.224": "Wed2 Sat2", "CS1.404": "Mon1 Thu1",
+    "CS1.406": "Tue4 Fri4", "CS8.401": "Mon3 Thu3", "CS4.401": "Tue4 Fri4", "CS6.401": "Tue2 Fri2",
     "CS3.401": "Wed1 Sat1", "CS1.403": "Tue6 Fri6", "CS7.403": "Mon5 Thu5", "CS7.505": "Tue2 Fri2",
-    "EC4.404": "Tue6 Fri6", "GS2.503": "Tue6 Fri6", "HS3.304": "Mon6 Thu6 Fri5", "HS4.303": "Tue5 Fri5",
+    "EC4.404": "Tue6 Fri6", "GS2.503": "Tue6 Fri6", "HS3.304": "Mon6 Thu6", "HS4.303": "Tue5 Fri5",
     "HS3.305": "Tue5 Fri5", "HS4.301": "Wed2 Fri5", "HS0.306": "Mon6 Thu6 Sat2", "HS1.302": "Tue5 Fri5",
     "HS8.304": "Tue5 Fri5", "HS1.209": "Tue5 Fri5", "CS9.425": "Tue5 Fri5", "HS7.301": "Tue2 Fri2",
     "SC4.411": "Mon2 Thu2", "SC2.301": "Mon2 Thu2", "SC2.316": "Tue1 Fri1", "SC1.308": "Mon2 Thu2",
-    "SC1.420": "Tue1 Fri1", "SC3.316": "Tue1 Fri1", "SC2.315": "Tue1 Fri1", "NEW-4": "Mon2 Thu2",
+    "SC1.420": "Tue1 Fri1", "SC3.316": "Tue1 Fri1", "SC2.315": "Tue1 Fri1", "SC1.426": "Mon2 Thu2",
     "SC3.404": "Tue1 Fri1", "SC3.410": "Mon2 Thu2", "MA7.501": "Mon4 Thu4", "CS1.502": "Tue4 Fri4",
-    "MA4.301": "Tue3 Fri3", "CL5.401": "Mon1 Thu1", "EC5.408": "Mon5 Thu5", "CL3.408": "Tue2 Fri2",
+    "MA4.301": "Tue3 Fri3", "CL5.401": "Mon1 Thu1", "EC5.408": "Mon3 Thu3", "CL3.408": "Tue2 Fri2",
     "CL3.409": "Tue4 Fri4", "CL3.413": "Tue4 Fri4", "CL3.414": "Tue3 Fri3", "CL3.406": "Wed1 Sat1",
-    "EC5.414": "Tue2 Fri2", "EC2.401": "Tue2 Fri2", "EC2.502": "Mon5 Thu5", "EC2.411": "Tue2 Fri2",
+    "EC5.414": "Tue2 Fri2", "EC2.401": "Tue2 Fri2", "EC2.502": "Mon5 Thu5", "EC2.411": "Wed1 Sat1",
     "EC2.412": "Mon1 Thu1", "EC4.403": "Mon3 Thu3", "CS7.401": "Wed1 Sat1", "CS8.403": "Tue3 Fri3",
-    "CS8.402": "Wed1 Sat1", "CS3.404": "Tue2 Fri2", "CG3.501": "Tue4 Fri4", "CG3.403": "Mon3 Thu3",
+    "CS8.402": "Mon1 Thu1", "CS3.404": "Tue2 Fri2", "CG3.501": "Tue4 Fri4", "CG3.403": "Mon3 Thu3",
     "CG2.401": "Mon3 Thu3", "CS7.603": "Mon4 Thu4", "CG9.600": "Mon3 Thu3", "CS7.405": "Mon3 Thu3",
     "GS1.401": "Tue4 Fri4", "CG4.401": "Tue4 Fri4", "EC5.411": "Tue6 Fri6", "CS7.506": "Tue4 Fri4",
-    "EC4.501": "Tue4 Fri4", "NEW-6": "Wed1 Wed2 Wed3 Wed4 Wed5 Wed6", "GS3.404": "Mon3 Thu3",
-    "GS1.502": "Tue2 Fri2", "CG5.405": "Mon5 Thu5", "CS6.504": "Mon3 Thu3", "MA8.402": "Mon5 Thu5",
-    "CS9.433": "Tue3 Fri3", "CS5.401": "Mon1 Thu1", "CE8.401": "Tue3 Fri3", "CS9.441": "Tue4 Fri4",
-    "NEW-7": "Mon3 Thu3", "NEW-8": "Mon6 Thu6", "CS2.502": "Mon3 Thu3", "NEW-9": "Tue4 Fri4",
-    "NEW-3": "Mon4 Thu4", "PD1.411": "Mon5 Thu5", "PD2.406": "Mon5 Thu5", "CS9.424": "Mon3 Thu3",
-    "PD2.403": "Mon6 Thu6", "PD2.502": "Tue1 Fri1", "CE1.603": "Mon1 Thu1", "CE1.608": "Tue2 Fri2",
-    "CE1.609": "Tue3 Fri3", "CE1.601": "Mon2 Thu2", "CS0.302": "Tue2 Fri2", "PD2.422": "Sat4 Sat5"
+    "EC4.501": "Tue4 Fri4", "CS1.411": "Mon5 Thu5", "CS1.410": "Tue3 Fri3", "CS7.504b": "Wed2 Sat2",
+    "EC2.417": "Wed1 Wed2 Wed3 Wed4 Wed5 Wed6", "GS3.404": "Mon3 Thu3", "GS1.502": "Tue2 Fri2",
+    "CG5.405": "Mon5 Thu5", "CS6.504": "Mon3 Thu3", "MA8.402": "Mon5 Thu5", "CS9.433": "Tue3 Fri3",
+    "CS5.401": "Mon1 Thu1", "CE8.401": "Tue3 Fri3", "CS9.441": "Tue4 Fri4", "OC6.301": "Mon3 Thu3",
+    "SC6.401": "Mon6 Thu6", "CS2.502": "Mon3 Thu3", "OC6.302": "Tue4 Fri4", "OC6.401": "Mon4 Thu4",
+    "PD1.411": "Mon5 Thu5", "PD2.406": "Mon5 Thu5", "CS9.424": "Mon3 Thu3", "PD2.403": "Mon6 Thu6",
+    "PD2.502": "Tue1 Fri1", "CE1.603": "Mon1 Thu1", "CE1.608": "Tue2 Fri2", "CE1.609": "Tue3 Fri3",
+    "CE1.601": "Mon2 Thu2", "CS0.302": "Tue2 Fri2", "PD2.422": "Sat4 Sat5"
   };
 
   function parseMeet(str) {
@@ -444,17 +447,14 @@
     "EC2.202": "Lab on Tuesday and Friday 10:00 AM-1:00 PM.",
     "SC4.111": "Lab on Tuesday and Friday 2:00-5:00 PM.",
     "PD2.422": "Saturday 2:00-5:00 PM.",
-    "NEW-6": "All day Wednesday, 8:30 AM-6:30 PM.",
-    "CS8.301": "The timetable lists it on Mon and Thu 2:00 PM and also Thu 3:35 PM.",
+    "EC2.417": "All day Wednesday, 8:30 AM-6:30 PM.",
+    "CS8.301": "The timetable lists it at Mon and Thu 3:35 PM, marked (H2) on Monday and both (H1) " +
+      "and (H2) on Thursday; the offerings document lists it as H1.",
     "HS4.301": "The timetable lists it on Wed 10:05 AM and Fri 3:35 PM.",
     "HS0.306": "The timetable lists it on Mon and Thu 5:10 PM and also Sat 10:05 AM.",
-    "HS3.304": "The timetable lists it on Mon and Thu 5:10 PM and also Fri 3:35 PM.",
-    "HS0.210": "The timetable lists it on Mon and Thu 5:10 PM and also Fri 3:35 PM.",
+    "HS0.210": "The timetable lists it on Tue 5:10 PM and on Fri at both 3:35 PM and 5:10 PM.",
     "OC3.102": "Wednesday only.",
-    "CS7.504": "The timetable marks it (H1+H2); the offerings document lists it as H1.",
-    "GS3.401": "Project based; the timetable lists it at Mon and Thu 2:00 PM.",
-    "NEW-5": "No slot in lecture timetable V1. The timetable's \"Compilers\" (Tue and Fri 5:10 PM) " +
-      "is taken to be CS1.403 Compilers."
+    "GS3.401": "Project based; the timetable lists it at Mon and Thu 2:00 PM."
   };
 
   Object.keys(MEET).forEach(function (code) {
@@ -630,15 +630,15 @@
   window.COURSE_DATA = {
     meta: {
       semester: "Spring 2027 (2026-27 Semester II)",
-      offeringsVersion: "V2 (09 December 2026)",
-      timetableVersion: "V1",
+      offeringsVersion: "V3 (14 December 2026)",
+      timetableVersion: "V2",
       syllabusVersion: "V2 (10 December 2026)",
       // Shown in the course details for a course with no slot in the timetable.
-      scheduleMissing: "Not on the lecture timetable (V1).",
+      scheduleMissing: "Not on the lecture timetable (V2).",
       syllabusMissing: "Will be updated once Syllabus doc is released.",
       // Top-of-page note on the Courses page.
       pageNote: "Course details are from the Spring 2027 syllabus (V2, 10 Dec 2026); " +
-        "slots are from the Spring 2027 lecture timetable (V1).",
+        "slots are from the Spring 2027 lecture timetable (V2).",
       // Fallback syllabus (js/syllabi-s26.js) for courses missing from S27;
       // also the baseline for the "faculty changed" highlight.
       prevSource: "Spring 2026",

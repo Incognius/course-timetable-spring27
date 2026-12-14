@@ -61,9 +61,7 @@ for (const code of codes) {
 /* ---- every code in the PDF is in the data ---- */
 const rawCodes = new Set((RAW.match(/\b[A-Z]{2}\d\.\d{3}[ab]?\b/g) || []));
 // Known typos / split codes in the document.
-const RAW_ALIASES = {
-  "OC2.104": "OC1.104 (doc typo: UG2 CGD 'Sports-4' printed as OC2.104)"
-};
+const RAW_ALIASES = {};
 for (const rc of rawCodes) {
   if (DATA.courses[rc] || RAW_ALIASES[rc]) continue;
   if (DATA.courses[rc + "a"] || DATA.courses[rc + "b"]) continue;

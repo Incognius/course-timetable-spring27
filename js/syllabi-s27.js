@@ -1353,7 +1353,7 @@ window.SYLLABI = {
   "assessment": " Quiz - 20%\n End semester exam – 30%\n Assignments – 30%\n Short project – 20%",
   "raw": null
  },
- "NEW-3": {
+ "OC6.401": {
   "title": "Cyber Law and Cybersecurity",
   "faculty": null,
   "prerequisites": "None",
@@ -1408,7 +1408,7 @@ window.SYLLABI = {
   "assessment": "Activity Weight\nReading-based in-class exams (4 x 10%) 40%\nGroup Project: Designing audit of 30%\nalgorithmic systems\nAuditing algorithmic systems 30%",
   "raw": null
  },
- "NEW-4": {
+ "SC1.426": {
   "title": "Condensed Matter Physics: Quantum Many-Body Systems",
   "faculty": "Rukmani Bai",
   "prerequisites": "Basics of Quantum Mechanics",
@@ -1441,7 +1441,7 @@ window.SYLLABI = {
   "assessment": "Grounded in an Assessment for Learning (AfL) framework, assessment in this\ncourse comprises a formative quiz (20%) and a summative research proposal (80%),\nwhich constitutes the mid-semester evaluation. The formative quiz assesses\nstudents’ understanding of the theoretical foundations and ethical paradigms\nintroduced in Module I. Following the quiz, students will develop an empirical\nresearch proposal addressing a novel research question or issue in Applied\nLinguistics, drawing on methodological and analytical frameworks introduced in\nModules II or III. Students may propose either an experimental study in SLA or the\nconstruction of a linguistic corpus. The proposal will provide a comprehensive\naccount of the research rationale, methodological design, ethical reflexivity, ethical\ndecision-making, and relevant procedural protocols.\nType of Evaluation Weightage\nQuiz (Formative Assessment) 20%\nResearch Proposal (Summative 80%\nAssessment)\nTotal 100%",
   "raw": null
  },
- "NEW-8": {
+ "SC6.401": {
   "title": "Science and Literature",
   "faculty": "Harjinder Singh",
   "prerequisites": null,
@@ -1452,7 +1452,7 @@ window.SYLLABI = {
   "assessment": null,
   "raw": null
  },
- "NEW-7": {
+ "OC6.301": {
   "title": "Personal Financial Planning",
   "faculty": "Dr Rajiv V Shah [Guest]",
   "prerequisites": "Nil",
@@ -1507,7 +1507,7 @@ window.SYLLABI = {
   "assessment": "Type of Evaluation Weightage (in %)\nQuiz-1 5\nMid Sem Exam 15\nQuiz-2 5\nEnd Sem Exam 25\nAssignments 10\nProject 40\nTerm Paper NA\nOther Evaluation NA",
   "raw": null
  },
- "NEW-9": {
+ "OC6.302": {
   "title": "Theory of Innovation: the UPI experience",
   "faculty": null,
   "prerequisites": null,
@@ -1540,7 +1540,7 @@ window.SYLLABI = {
   "assessment": "Type of Evaluation Weightage (in %)\nMid Sem Exam 10\nEnd Sem Exam 10\nProject 80",
   "raw": null
  },
- "NEW-5": {
+ "CS1.411": {
   "title": "Compilers for Machine Learning",
   "faculty": "Suresh Purini",
   "prerequisites": "Compiler construction, including intermediate representations and basic program analysis; data\nstructures and algorithms; computer architecture; Python/C++ programming; basic machine learning\nand linear algebra.",

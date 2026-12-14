@@ -101,7 +101,7 @@ FACULTY_FALLBACK_S26 = {
 }
 
 # Same for the Spring 2027 syllabus doc. Courses marked "New"/"TBD" there use
-# the code (or NEW-n placeholder) from CourseOfferings-S27 / js/data-s27.js.
+# the code from CourseOfferings-S27 / js/data-s27.js.
 TITLE_TO_CODE_S27 = {
     "arts 1 and 2": "OC2.102",
     "behavioral research: statistical methods": "CG3.403",
@@ -110,21 +110,21 @@ TITLE_TO_CODE_S27 = {
     "mechatronics system design": "EC4.404",
     "the mathematics of information: theory and application": "EC5.207",
     "thinking and knowing in the human sciences – i": "HS0.201",
-    "cyber law and cybersecurity": "NEW-3",
+    "cyber law and cybersecurity": "OC6.401",
     "debates in indian philosophy": "HS0.306",
     "algorithmic ethics": "HS0.224",
     # Index row: "Condensed Matter Physics with Ultracold atoms", Rukmani Bai.
-    "condensed matter physics: quantum many-body systems": "NEW-4",
+    "condensed matter physics: quantum many-body systems": "SC1.426",
     "literary translation: theory and practice": "HS1.211",
     "ethics in applied linguistics research": "HS0.225",
     "multimodal natural language processing": "CL3.413",
     "speculative design": "PD2.406",
     # V2 (10 Dec 2026)
     "the universe across scales": "SC1.308",   # "Course Code" glued to the faculty line
-    "compilers for machine learning": "NEW-5",
-    "personal financial planning": "NEW-7",
-    "science and literature": "NEW-8",
-    "theory of innovation: the upi experience": "NEW-9",
+    "compilers for machine learning": "CS1.411",
+    "personal financial planning": "OC6.301",
+    "science and literature": "SC6.401",
+    "theory of innovation: the upi experience": "OC6.302",
 }
 # S27 syllabus codes that differ from CourseOfferings-S27 (same course title).
 CODE_REMAP_S27 = {
