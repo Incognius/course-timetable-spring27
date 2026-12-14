@@ -21,6 +21,11 @@
   state.programme = state.programme || "";
   state.courses = state.courses || [];       // [{code, sectionLabel}]
   state.lastSelected = state.lastSelected || null;
+  // Drop anything saved under a code the current data no longer has (codes
+  // change between document versions, e.g. "New" courses getting real codes).
+  state.courses = state.courses.filter(function (s) { return s && D.courses[s.code]; });
+  if (state.lastSelected && !D.courses[state.lastSelected]) state.lastSelected = null;
+  if (state.programme && !D.programmes[state.programme]) state.programme = "";
 
   function load() {
     try { return JSON.parse(localStorage.getItem(STORE_KEY)); }
