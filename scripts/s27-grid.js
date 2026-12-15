@@ -59,7 +59,7 @@ const ALIAS = {
   "continuous variable quantum information theory and computation": "MA7.501",
   "intro to iot": "CS3.303",
   "analog electronics circuits": "EC2.103",
-  "micro and nano fabrication technology lab 8 30 am to 6 30pm": "EC2.417",
+  "micro and nano fabrication technology lab 10 30 am to 5 30pm": "EC2.417", // V3 cell missing "("
   "business finance 2 00 to 5 00 pm": "PD2.422",
   // "Compilers" (Tue6/Fri6) is CS1.403; "Compilers for Machine Learning"
   // (CS1.411) is its own entry and matches by name.
