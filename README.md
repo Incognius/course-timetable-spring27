@@ -23,6 +23,9 @@ Semester II)**.
   export an `.ics`. Slots come from `Lecture-Timetable_S27-V3.pdf`.
 
 Everything is client-side vanilla JS — no build step, no backend.
+Page views are counted with [GoatCounter](https://www.goatcounter.com/)
+(`incog.goatcounter.com`, no cookies); the snippet is at the end of
+`index.html` and `timetable.html`.
 
 Data: `js/data-s27.js`, `js/syllabi-s27.js` and `js/syllabi-s26.js`
 (regenerate the syllabi with `python scripts/build_syllabi.py s27` / `s26`;

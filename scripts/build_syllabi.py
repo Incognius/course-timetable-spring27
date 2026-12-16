@@ -130,6 +130,7 @@ TITLE_TO_CODE_S27 = {
 CODE_REMAP_S27 = {
     "CS9.434": "CG4.401",   # Music, Mind, and Technology
     "HS1.304": "HS1.305",   # Ethics of Witnessing
+    "MA8.402": "OC6.303",   # Mathematics for Finance (recoded in offerings V3, 15 Dec)
 }
 # In the S27 syllabus but not in CourseOfferings-S27, so not on the site.
 NOT_OFFERED_S27 = set()

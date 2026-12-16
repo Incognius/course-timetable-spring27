@@ -1,5 +1,5 @@
 // Course data for Spring 2027 (2026-27 Semester II), curated from:
-//   CourseOfferings-S27-V3.pdf (14 Dec 2026)       - courses, faculty, caps, programmes
+//   CourseOfferings-S27-V3.pdf (15 Dec 2026)       - courses, faculty, caps, programmes
 //   Lecture-Timetable_S27-V3.pdf                   - meeting slots (MEET table below)
 // Course details come from the Spring 2027 syllabus (js/syllabi-s27.js). A
 // course missing from it falls back to the Spring 2026 syllabus
@@ -189,7 +189,7 @@
   def("EC4.404", "Mechatronics System Design", "3-1-0-4", "Harikumar K + Antony Thomas",
       { cap: 150, cat: ["bouquet-cps", "ece-robotics"] });
   def("GS2.503", "Spatial Data Sciences", "3-1-0-4", "Kuldeep Kurte + K S Rajan",
-      { cap: 150, cat: ["bouquet-itx", "cse-open"] });
+      { cap: 150, cat: ["bouquet-itx", "cse-open", "cgd"] });
 
   /* ---------------- Humanities (HSS) electives, UG3 & UG4 ----------------
      Random selection; max 50 each unless the document gives a number. */
@@ -297,7 +297,7 @@
   def("EC4.501", "Advances in Robotics and Control", "3-1-0-4", "Spandan Roy", { cat: ["cse-open"] });
   def("CS1.411", "Compilers for Machine Learning", "3-1-0-4", "Suresh Purini", { cat: ["cse-open"] });
   def("CS1.410", "Learning and Dynamics in Games", "3-1-0-4", "Khushboo Agarwal", { cat: ["cse-open"] });
-  def("CS7.504b", "Fairness, Privacy and Ethics in AI (H2)", "3-0-0-2", "Sujit Prakash Gujar",
+  def("CS7.504b", "Fairness, Privacy and Ethics in AI-II (H2)", "3-0-0-2", "Sujit Prakash Gujar",
       { half: "H2", cat: ["cse-open"],
         note: "Second half of Fairness, Privacy and Ethics in AI (CS7.504a is H1). The offerings " +
           "document lists it with these electives, not under Ethics 2." });
@@ -315,10 +315,10 @@
       { half: "H2", cat: ["open"] });
   def("CS6.504", "Law, Technology and Digital Governance", "3-1-0-4", "Raman Saxena + G.K. Goswami",
       { cat: ["open"] });
-  def("MA8.402", "Mathematics for Finance", "3-1-0-4", "Sukrit Mittal",
+  def("OC6.303", "Mathematics for Finance", "3-1-0-4", "Sukrit Mittal",
       { cap: 50, cat: ["open"] });
   def("CS9.433", "Hydro Informatics & Climate Sciences", "3-1-0-4", "Shaik Rehana",
-      { cap: 40, cat: ["open"] });
+      { cap: 40, cat: ["open", "cgd"] });
   def("CS5.401", "User Interaction and Usability of Digital Products", "3-1-0-4", "Raman Saxena",
       { cat: ["open", "pdm"] });
   def("CE8.401", "Disaster Management", "3-1-0-4", "Jofin George + Shubham Singhal", { cap: 40, cat: ["open"] });
@@ -425,7 +425,7 @@
     "GS1.401": "Tue4 Fri4", "CG4.401": "Tue4 Fri4", "EC5.411": "Tue6 Fri6", "CS7.506": "Tue4 Fri4",
     "EC4.501": "Tue4 Fri4", "CS1.411": "Mon5 Thu5", "CS1.410": "Tue3 Fri3", "CS7.504b": "Wed2 Sat2",
     "EC2.417": "Wed2 Wed3 Wed4 Wed5", "GS3.404": "Mon3 Thu3", "GS1.502": "Tue2 Fri2",
-    "CG5.405": "Mon5 Thu5", "CS6.504": "Mon3 Thu3", "MA8.402": "Tue4 Fri4", "CS9.433": "Tue3 Fri3",
+    "CG5.405": "Mon5 Thu5", "CS6.504": "Mon3 Thu3", "OC6.303": "Tue4 Fri4", "CS9.433": "Tue3 Fri3",
     "CS5.401": "Mon1 Thu1", "CE8.401": "Tue3 Fri3", "CS9.441": "Tue4 Fri4", "OC6.301": "Mon3 Thu3",
     "SC6.401": "Mon6 Thu6", "CS2.502": "Mon3 Thu3", "OC6.302": "Tue4 Fri4", "OC6.401": "Mon4 Thu4",
     "PD1.411": "Mon5 Thu5", "PD2.406": "Mon5 Thu5", "CS9.424": "Mon3 Thu3", "PD2.403": "Mon6 Thu6",
@@ -627,7 +627,7 @@
   window.COURSE_DATA = {
     meta: {
       semester: "Spring 2027 (2026-27 Semester II)",
-      offeringsVersion: "V3 (14 December 2026)",
+      offeringsVersion: "V3 (15 December 2026)",
       timetableVersion: "V3",
       syllabusVersion: "V2 (10 December 2026)",
       // Shown in the course details for a course with no slot in the timetable.

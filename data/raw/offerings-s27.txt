@@ -1,6 +1,6 @@
 
 ===== PAGE 1 =====
-Course offerings in 2026-27 Semester II (Spring) - V3 (14th Dec)
+Course offerings in 2026-27 Semester II (Spring) - V3 (15th Dec)
 UG Programmes
 CD - Course Discription -Programme Requirement; Institute Requirement
 AD - Area Code - MA-Maths; CS-Comp Sci; EC-Electronics, CG-Cognitive Science;
@@ -551,14 +551,14 @@ HS4.303 3-1-0-4 Aakansha Natani
 in the EU (40)
 Migrants and Migration in Modern South
 HS3.305 3-1-0-4 Isha Dubey
-Asia
+Asia (40)
 HS4.301 Environment and Politics in India (40) 3-1-0-4 Radhika Krishnan
-HS0.306 Debates in Indian Philosophy 3-1-0-4 Saurabh Todariya
+HS0.306 Debates in Indian Philosophy (40) 3-1-0-4 Saurabh Todariya
 HS1.302 Readings in Russian Literature (40) 3-1-0-4 Nazia Akhtar
 HS8.304 Digital City (40) 3-1-0-4 Khaliq Parkar
 HS1.209 Music, Language, Creativity (50) 3-1-0-4 Saroja TK
-CS9.425 Social Science Perspectives on HCI 3-1-0-4 Nimmi Rangaswamy
-SC6.401 Science and Literature 3-1-0-4 Harjinder Singh
+CS9.425 Social Science Perspectives on HCI (60) 3-1-0-4 Nimmi Rangaswamy
+SC6.401 Science and Literature (50) 3-1-0-4 Harjinder Singh
 Electives for CND Students
 SC4.411 Machine Learning for Natural Sciences 3-1-0-4 Vinod PK + Deva Priyakumar + Prabhakar B
 SC2.301 Physics of Soft Condensed Matter 3-1-0-4 Marimuthu Krishnan
@@ -630,6 +630,10 @@ GS3.404 Eco-Informatics 3-1-0-4 R C Prasad
 Digital Photogrammetry and UAV
 GS1.502 3-1-0-4 K S Rajan + Kuldeep Ramachandra Kurte
 Data Processing
+GS2.503 Spatial Data Sciences 3-1-0-4 Kuldeep Kurte + K S Rajan
+Hydro Informatics & Climate Sciences
+CS9.433 3-1-0-4 Shaik Rehana
+(Max:40)
 Electives for M.Tech PDM students - Offering to other students as Open elective- Max 20 students allowed
 PD1.411 Product Design Workshop 3-1-0-4 Prakash Yalla+Raghu Reddy
 Design User Interaction and Usability of Digital
@@ -661,11 +665,11 @@ Cognitive Science Seminar (For
 CG9.600 0-2-0-0 Bapi Raju S + Priyanka Srivastava
 Cognitive Sci Students)
 CS7.405 Responsible & Safe AI Systems 3-1-0-4 Ponnurangam Kumaraguru
+===== PAGE 12 =====
 GS1.401 Optical Remote Sensing 3-1-0-4 R C Prasad + Kiran Chand T
 Applications of Language Models
 CL3.408 3-1-0-4 Vasudeva Varma
 Max.25
-===== PAGE 12 =====
 Manish Shrivastava + Parameswari
 CL3.409 Evaluation Methods for NLP (H2) 3-1-0-2
 Krishnamurthy
@@ -689,7 +693,7 @@ CS1.411 3-1-0-4
 Compilers for Machine Learning Suresh Purini
 CS1.410 3-1-0-4
 Learning and Dynamics in Games Khushboo Agarwal
-CS7.504b Fairness, Privacy and Ethics in AI (H2) 3-0-0-2 Sujit Prakash Gujar
+CS7.504b Fairness, Privacy and Ethics in AI-II (H2) 3-0-0-2 Sujit Prakash Gujar
 Micro and Nano Fabrication Abhishek Srivastava + SLD Varma
 EC2.417 3-1-0-4
 Technology Lab** (UoH)
@@ -702,7 +706,7 @@ Bharadwaj, LVPEI
 Law, Technology and Digital
 CS6.504 3-1-0-4 Raman Saxena + G.K. Goswami
 Governance
-MA8.402 Mathematics for Finance - Max:50 3-1-0-4 Sukrit Mittal
+OC6.303 Mathematics for Finance - Max:50 3-1-0-4 Sukrit Mittal
 Hydro Informatics & Climate Sciences
 CS9.433 3-1-0-4 Shaik Rehana
 (Max:40)
@@ -712,7 +716,7 @@ Products
 CE8.401 Disaster Management (40) 3-1-0-4 Jofin George + Shubham Singhal
 CS9.441 Applied Attention Theory 3-1-0-4 Priyanka Srivastava
 OC6.301 Personal Financial Planning (H2) 3-1-0-2 Rajiv Shah
-SC6.401 Science and Literature 3-1-0-4 Harjinder Singh
+SC6.401 Science and Literature (50) 3-1-0-4 Harjinder Singh
 CS2.502 Hardware for AI 3-1-0-4 Priyesh Shukla
 Theory of Innovation: the UPI experience
 OC6.302 3-1-0-2 Santanu Paul and Ramesh Loganathan
@@ -721,13 +725,13 @@ OC6.401 Cyber Law and Cyber Security* (30) 3-1-0-4 K.V.K. Santhy, Aakansha Natan
 Note: *Cyber Law and Cyber Security course will be in A4 slot (M/Th 2 PM) and one slot in W. Attending all
 three sessions is mandatory
 Math Electives (Random selection) Maximum no. of students for the following courses is: 50 each
+===== PAGE 13 =====
 Continuous Variable Quantum
 MA7.501 3-1-0-4 UttamSingh
 Information Theory and Computation
 Information-Theoretic Methods in
 CS1.502 3-1-0-4 Gowtham Kurri
 Computer Science
-===== PAGE 13 =====
 MA4.301 Differential Equations 3-1-0-4 Lakshmi Burra
 Science Electives (Random selection) Max. no of students for each course is given in the brackets
 Machine Learning for Natural Sciences
@@ -763,6 +767,6 @@ HS8.304 Digital City (40) 3-1-0-4 Khaliq Parkar
 HS1.209 Music, Language, Creativity (50) 3-1-0-4 Saroja TK
 CS9.425 Social Science Perspectives on HCI (60) 3-1-0-4 Nimmi Rangaswamy
 HS7.301 Science, Technology and Society (25) 3-1-0-4 Radhika Krishnan
-SC6.401 Science and Literature 3-1-0-4 Harjinder Singh
+SC6.401 Science and Literature (50) 3-1-0-4 Harjinder Singh
 Sd/-
-Date:14-December-2026 Dean (Academics)
+Date:15-December-2026 Dean (Academics)

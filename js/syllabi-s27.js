@@ -1562,7 +1562,7 @@ window.SYLLABI = {
   "assessment": "(The table is only indicative)\nType of Evaluation Weightage (in %)\nQuizzes (Best X=3/4 out of Y=5 or\n35\n6 model)\nEnd Sem Exam\n40\nProject/Term-paper 25",
   "raw": null
  },
- "MA8.402": {
+ "OC6.303": {
   "title": "Mathematics for Finance",
   "faculty": "Sukrit Mittal",
   "prerequisites": "MA6.101 Probability and Statistics or Equivalent\nCS 7.403 Statistical methods in AI",
