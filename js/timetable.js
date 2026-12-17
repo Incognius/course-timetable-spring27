@@ -8,13 +8,15 @@
   var A = window.APP, D = A.D, esc = A.esc;
   var $ = function (id) { return document.getElementById(id); };
 
-  var STORE_KEY = "s27-selection-v1";
+  // One saved selection per semester.
+  var STORE_KEY = D.meta.storeKey || "selection-v1";
 
   document.getElementById("meta-line").textContent =
     D.meta.semester + " · Offerings " + D.meta.offeringsVersion +
     (D.meta.timetableVersion ? " · Timetable " + D.meta.timetableVersion : "");
   if (D.meta.calendarNote && $("ics-note")) $("ics-note").textContent = D.meta.calendarNote;
   A.initThemeToggle($("theme-toggle"));
+  A.initSemesterSwitch($("sem-toggle"), "Timetable");
 
   /* ---------- state ---------- */
   var state = load() || {};

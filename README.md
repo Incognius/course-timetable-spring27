@@ -22,6 +22,14 @@ Semester II)**.
   fill in), add electives by click or drag, see clashes and the credit total,
   export an `.ics`. Slots come from `Lecture-Timetable_S27-V3.pdf`.
 
+**Semester switch** — the toggle in the header flips the whole site between
+**Spring 2027** (default) and **Monsoon 2026** (last semester: offerings V5,
+the consolidated lecture timetable, syllabus V1). Each semester is its own
+data set and keeps its own saved timetable selection; the choice is
+remembered in the browser and carried in the URL (`?sem=m26`), so a link
+opens the same semester. `js/semester.js` lists the semesters and their data
+files and loads them before the shared page code.
+
 Everything is client-side vanilla JS — no build step, no backend.
 Page views are counted with [GoatCounter](https://www.goatcounter.com/)
 (`incog.goatcounter.com`, no cookies); the snippet is at the end of
@@ -62,7 +70,7 @@ that are kept as published, each with a note on the course:
 
 ## Monsoon 2026 (archived)
 
-The Monsoon 2026 site is no longer served. Its data is kept for reuse —
+The Monsoon 2026 site is served through the semester switch (`?sem=m26`). Its data —
 `js/data.js`, `js/syllabi.js`, the M26 PDFs and `scripts/validate.js` — and
 the last Monsoon version of the pages is commit `76e2a81`. The builder code
 (`js/timetable.js`, `js/ics.js`) is shared and now reads its dates and texts

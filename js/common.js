@@ -177,6 +177,32 @@
     return store[code] || store[base] || store[base + "a"] || null;
   }
 
+  // ---- semester switch (see js/semester.js) ----
+  // Renders the Spring / Monsoon toggle into `el`, names the page after the
+  // chosen semester, and keeps the tab links on that semester.
+  function initSemesterSwitch(el, pageName) {
+    var S = window.SEMESTER;
+    if (!S) return;
+    var title = document.getElementById("site-title");
+    if (title) title.textContent = "IIIT-H " + S.label;
+    if (pageName) document.title = pageName + " — " + S.label;
+    if (!S.isDefault) {
+      Array.prototype.forEach.call(document.querySelectorAll("nav.tabs a"), function (a) {
+        a.setAttribute("href", a.getAttribute("href").split("?")[0] + "?sem=" + S.id);
+      });
+    }
+    if (!el) return;
+    el.innerHTML = S.all.map(function (s) {
+      return '<button type="button" data-sem="' + esc(s.id) + '"' +
+        (s.id === S.id ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + ">" +
+        esc(s.label) + "</button>";
+    }).join("");
+    el.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-sem]");
+      if (b) S.choose(b.getAttribute("data-sem"));
+    });
+  }
+
   window.APP = {
     D: D,
     SYLLABI: window.SYLLABI || {},
@@ -184,6 +210,7 @@
     AREA_LABELS: AREA_LABELS,
     matchesQuery: matchesQuery,
     initThemeToggle: initThemeToggle,
+    initSemesterSwitch: initSemesterSwitch,
     esc: esc,
     periodTime: periodTime,
     meetingsText: meetingsText,

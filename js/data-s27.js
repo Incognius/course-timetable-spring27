@@ -646,6 +646,7 @@
       calendarNote: "Calendar export: the Spring 2027 academic calendar isn't out yet, so the .ics " +
         "assumes classes run 4 Jan – 24 Apr 2027 and repeats every slot weekly for that whole " +
         "range (half-semester courses included). Adjust in your calendar app if needed.",
+      storeKey: "s27-selection-v1",
       icsFile: "s27-timetable.ics",
       icsUidDomain: "s27-timetable",
       standInNote: "Details about the Course are based on 26 Spring Syllabus and might not be completely accurate for 27 Spring"

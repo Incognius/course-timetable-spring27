@@ -484,7 +484,13 @@
       timetableVersion: "M26",
       syllabusVersion: "V1 (09 July 2026)",
       startDate: "2026-08-01",
-      endDate: "2026-11-19"
+      endDate: "2026-11-19",
+      // Shown when the site is switched to this semester (js/semester.js).
+      pageNote: "Monsoon 2026 is last semester, kept for reference: offerings V5, the consolidated " +
+        "lecture timetable and syllabus V1.",
+      storeKey: "m26-selection-v1",
+      icsFile: "m26-timetable.ics",
+      icsUidDomain: "m26-electives"
     },
     periods: PERIODS,
     courses: COURSES,

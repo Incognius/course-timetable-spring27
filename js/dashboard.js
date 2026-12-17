@@ -10,6 +10,7 @@
   document.getElementById("meta-line").textContent =
     D.meta.semester + " · Offerings " + D.meta.offeringsVersion;
   A.initThemeToggle($("theme-toggle"));
+  A.initSemesterSwitch($("sem-toggle"), "Courses");
   if (D.meta.pageNote && $("page-note")) {
     $("page-note").textContent = D.meta.pageNote;
     $("page-note").hidden = false;
