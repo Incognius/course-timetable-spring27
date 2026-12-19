@@ -631,12 +631,12 @@
       semester: "Spring 2027 (2026-27 Semester II)",
       offeringsVersion: "V3 (15 December 2026)",
       timetableVersion: "V4",
-      syllabusVersion: "V2 (10 December 2026)",
+      syllabusVersion: "V3 (17 December 2026)",
       // Shown in the course details for a course with no slot in the timetable.
       scheduleMissing: "Not on the lecture timetable (V4).",
       syllabusMissing: "Will be updated once Syllabus doc is released.",
       // Top-of-page note on the Courses page.
-      pageNote: "Course details are from the Spring 2027 syllabus (V2, 10 Dec 2026); " +
+      pageNote: "Course details are from the Spring 2027 syllabus (V3, 17 Dec 2026); " +
         "slots are from the Spring 2027 lecture timetable (V4).",
       // Fallback syllabus (js/syllabi-s26.js) for courses missing from S27;
       // also the baseline for the "faculty changed" highlight.

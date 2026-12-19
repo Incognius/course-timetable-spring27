@@ -111,6 +111,7 @@ TITLE_TO_CODE_S27 = {
     "the mathematics of information: theory and application": "EC5.207",
     "thinking and knowing in the human sciences – i": "HS0.201",
     "cyber law and cybersecurity": "OC6.401",
+    "cyber law and cyber security": "OC6.401",   # V3 spelling; its code is printed "OC6. 401"
     "debates in indian philosophy": "HS0.306",
     "algorithmic ethics": "HS0.224",
     # Index row: "Condensed Matter Physics with Ultracold atoms", Rukmani Bai.
@@ -132,6 +133,10 @@ CODE_REMAP_S27 = {
     "HS1.304": "HS1.305",   # Ethics of Witnessing
     "MA8.402": "OC6.303",   # Mathematics for Finance (recoded in offerings V3, 15 Dec)
 }
+# Blocks whose printed course code is wrong: resolve these by title instead.
+TRUST_TITLE_S27 = {
+    "theory of innovation: the upi experience",  # V3 prints OC6.401 (Cyber Law's code); offerings: OC6.302
+}
 # In the S27 syllabus but not in CourseOfferings-S27, so not on the site.
 NOT_OFFERED_S27 = set()
 
@@ -146,7 +151,7 @@ DOCS = {
             "faculty_fallback": FACULTY_FALLBACK_S26},
     "s27": {"raw": "syllabus-s27.txt", "out": "syllabi-s27.js", "var": "SYLLABI",
             "titles": TITLE_TO_CODE_S27, "not_offered": NOT_OFFERED_S27,
-            "remap": CODE_REMAP_S27,
+            "remap": CODE_REMAP_S27, "trust_title": TRUST_TITLE_S27,
             "fields": ["title", "faculty", "prerequisites", "outcomes", "topics",
                        "references", "teaching", "assessment", "raw"]},
 }
@@ -266,16 +271,19 @@ def parse_block(block):
     return rec
 
 
-def resolve_code(rec, titles, remap=None):
+def resolve_code(rec, titles, remap=None, trust_title=()):
     raw = rec.get("code") or ""
     m = CODE_RE.search(raw)
-    if m:
+    if m and title_key_of(rec) not in trust_title:
         # e.g. "HS0.203a &HS0.203b" -> first code wins; both variants map here
         code = CODE_REMAP.get(m.group(0), m.group(0))
         return (remap or {}).get(code, code)
-    title_key = re.sub(r"\s*\((?:H1|H2|H|H1&H2)\)\s*", "", (rec.get("title") or "")).strip().lower()
-    title_key = re.sub(r"\s+", " ", title_key)
-    return titles.get(title_key)
+    return titles.get(title_key_of(rec))
+
+
+def title_key_of(rec):
+    key = re.sub(r"\s*\((?:H1|H2|H|H1&H2)\)\s*", "", (rec.get("title") or "")).strip().lower()
+    return re.sub(r"\s+", " ", key)
 
 
 def main():
@@ -288,7 +296,7 @@ def main():
     out, unresolved, dupes, not_offered = {}, [], [], []
     for block in blocks:
         rec = parse_block(block)
-        code = resolve_code(rec, doc["titles"], doc.get("remap"))
+        code = resolve_code(rec, doc["titles"], doc.get("remap"), doc.get("trust_title", ()))
         if not code:
             title_key = re.sub(r"\s+", " ", (rec.get("title") or "").strip().lower())
             if title_key in doc.get("not_offered", ()):

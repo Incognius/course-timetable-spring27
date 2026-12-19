@@ -9,13 +9,12 @@ Semester II)**.
   foundation streams, Ethics 2 electives, Bouquet CPS, CGD electives). Every course
   now has a real code (V3 assigned codes to the ones V2 listed as "New").
 - **Course details** — from the **Spring 2027 syllabus**
-  (`Courses-Syllabus_S27-V2.pdf`, 10 Dec 2026 → `js/syllabi-s27.js`) for 147
+  (`Courses-Syllabus_S27-V3.pdf`, 17 Dec 2026 → `js/syllabi-s27.js`) for 148
   of the 152 courses. A course missing from it would fall back to its
   **Spring 2026 syllabus** (`Courses-Syllabus_S26-V1.pdf` → `js/syllabi-s26.js`)
-  with a note that it may not be fully accurate for Spring 2027; with V2 no
-  course needs that. The five with no syllabus (Sports-2, Sports-4, Geospatial
-  for Sustainable Development, Learning and Dynamics in Games, Micro and Nano
-  Fabrication Technology Lab) say
+  with a note that it may not be fully accurate for Spring 2027; with V3 no
+  course needs that. The four with no syllabus (Sports-2, Sports-4, Geospatial
+  for Sustainable Development, Micro and Nano Fabrication Technology Lab) say
   *"Will be updated once Syllabus doc is released."* If the professor changed
   since Spring 2026, the details highlight it and show who taught it then.
 - **Timetable** (`timetable.html`) — the builder: pick a programme (cores
@@ -102,7 +101,7 @@ All data is derived from the three official PDFs (kept in the repo root):
 | `Courses-Syllabus_M26-V1.pdf` | verbatim syllabus text |
 | `CourseOfferings-S27-V3.pdf` | Spring 2027 courses, credits, faculty, programme cores |
 | `Lecture-Timetable_S27-V4.pdf` | Spring 2027 weekly slot for each course |
-| `Courses-Syllabus_S27-V2.pdf` | Spring 2027 syllabus: course details |
+| `Courses-Syllabus_S27-V3.pdf` | Spring 2027 syllabus: course details |
 | `Courses-Syllabus_S26-V1.pdf` | Spring 2026 syllabus: stand-in for courses missing from S27, and the Spring 2026 faculty |
 
 Generated / curated files:

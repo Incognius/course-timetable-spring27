@@ -1,7 +1,7 @@
 
 ===== PAGE 1 =====
 Syllabus for Courses of Spring 2027
-10-12-2026 Ver.2
+17-12-2026 Ver.3
 Course Credits
 S.No. Course Name Faculty Name(s)
 No L-T-P-C
@@ -51,7 +51,7 @@ EC5.203
 23 Compilers 3-1-0-4 Venkatesh Choppella
 CS1.403
 24 Compilers for Machine Learning 3-1-0-4 Suresh Purini
-New
+CS1.411
 25 Computational Linguistics 1 3-1-0-4 Parameshwari Krishnamurthy
 CL3.101
 ===== PAGE 2 =====
@@ -66,12 +66,12 @@ SC4.102
 30 Computing Tools 3-1-3-4 Ravi Kiran Sarvadevabhatla
 CS0.302
 31 Condensed Matter Physics with 3-1-0-4 Rukmani Bai
-New Ultracold atoms
+SC1. 426 Ultracold atoms
 32 Continuous Variable Quantum 3-1-0-4 UttamSingh
 Information Theory and
 MA7.501 Computation
 33 Cyber Law and Cyber Security* (30) 3-1-0-4 K.V.K. Santhy, Aakansha
-New Natani, Rohit Negi
+OC6. 401 Natani, Rohit Negi
 34 Data Structures and Algorithms 3-1-3-5 Lini Thomas + Kshitij Gajjar +
 CS1.201 Raghavendra GS
 35 Data Systems 3-1-0-4 Kamal Karlapalem
@@ -155,7 +155,7 @@ EC5.205
 & Introduction to Human Sciences 3-1-0-4 Saurabh Todariya
 HS8.102b
 73 Introduction to Information 3-1-0-2 Ashok Kumar Das
-CS8.301 Security (H1)
+CS8.301 Security (H2)
 74 Introduction to IoT 1-0-3-3 Kavita Vemuri + Sourav Garg
 CS3.303
 75 Introduction to Linguistics II 3-1-0-4 Aditi Mukherjee
@@ -177,134 +177,134 @@ EC5.206 Processing (H2)
 CL2.204
 83 Law, Technology and Digital 3-1-0-4 Raman Saxena + G.K.
 CS6.504 Governance Goswami
-84 Linear Algebra 3-1-0-4 Siddhartha Das + Gowtham
+84 Learning and Dynamics in Games 3-1-0-4 Khushboo Agarwal
+CS1.410
+85 Linear Algebra 3-1-0-4 Siddhartha Das + Gowtham
 MA2.101 Kurri +Atul Singh Arora
-85 Linguistic Data 3: Data Modeling in 3-1-0-2 Rajakrishnan P Rajkumar
+86 Linguistic Data 3: Data Modeling in 3-1-0-2 Rajakrishnan P Rajkumar
 CL3.406 ILs (H1)
-86 Literary Translation: Theory and 3-1-0-2 Nazia Akhtar
+87 Literary Translation: Theory and 3-1-0-2 Nazia Akhtar
 HS1.211 Practice (H1)
-87 Literature and the Ethics of TeIling 3-0-0-2 Sushmita Banerji
+88 Literature and the Ethics of TeIling 3-0-0-2 Sushmita Banerji
 HS0.210 a Story (H2)
-88 Machine Learning for 3-1-0-4 Saikiran Bulusu
+89 Machine Learning for 3-1-0-4 Saikiran Bulusu
 EC5.414 Communication
-89 Machine Learning for Natural 3-1-0-4 Vinod PK + Deva Priyakumar +
+90 Machine Learning for Natural 3-1-0-4 Vinod PK + Deva Priyakumar +
 SC4.411 Sciences Prabhakar B
-90 Machine, Data and Learning 3-1-0-4 Naresh Manwani + Praveen P
+91 Machine, Data and Learning 3-1-0-4 Naresh Manwani + Praveen P
 CS7.301
-91 Making of Contemporary World 3-1-0-4 Khaliq Parkar + Angarika
+92 Making of Contemporary World 3-1-0-4 Khaliq Parkar + Angarika
 HS8.101 Rakshit
-92 Mathematical Models in Biology 3-1-0-4 Abhishek Deshpande
+93 Mathematical Models in Biology 3-1-0-4 Abhishek Deshpande
 SC3.316
-93 Mathematics for Finance 3-1-0-4 Sukrit Mittal
-MA8.402
-94 Mechatronics System Design 3-1-0-4 Harikumar K + Antony
+94 OC6.303 Mathematics for Finance 3-1-0-4 Sukrit Mittal
+95 Mechatronics System Design 3-1-0-4 Harikumar K + Antony
 EC4.404 Thomas
-95 Migrants and Migration in Modern 3-1-0-4 Isha Dubey
-South
-HS3.305 Asia
-96 Modern Coding Theory 3-1-0-4 Prasad Krishnan
+96 Migrants and Migration in Modern 3-1-0-4 Isha Dubey
+HS3.305 South Asia
+97 Modern Coding Theory 3-1-0-4 Prasad Krishnan
 EC5.411
-97 Molecular Biology 3-1-0-4 Jagan Pongubala
+98 Molecular Biology 3-1-0-4 Jagan Pongubala
 SC3.404
-98 Molecular Modeling and 3-1-0-4 Marimuthu Krishnan + Deva
+99 Molecular Modeling and 3-1-0-4 Marimuthu Krishnan + Deva
 SC2.316 Simulations Priyakumar
-99 Molecular Symmetry and Quantum 3-1-0-4 Harjinder Singh
-SC2.315 Mechanics (No limit)
-100 Multimodal Natural Language 3-1-0-4 Chiranjeevi Yarra
+100 Molecular Symmetry and Quantum 3-1-0-4 Harjinder Singh
+SC2.315 Mechanics
+101 Multimodal Natural Language 3-1-0-4 Chiranjeevi Yarra
 CL3.413 Processing
-101 Music, Language, Creativity (50) 3-1-0-4 Saroja TK
+102 Music, Language, Creativity (50) 3-1-0-4 Saroja TK
 HS1.209
-102 Music, Mind, and Technology 3-1-0-4 Vinoo Alluri
+103 Music, Mind, and Technology 3-1-0-4 Vinoo Alluri
 CG4.401
-103 NGS Data Analysis 3-1-0-4 Nita Parekh
+104 NGS Data Analysis 3-1-0-4 Nita Parekh
 SC3.410
-104 Numerical Algorithms (H2) 3-1-0-2 Pawan Kumar
+105 Numerical Algorithms (H2) 3-1-0-2 Pawan Kumar
 CS1.306
-105 Optical Remote Sensing 3-1-0-4 R C Prasad + Kiran Chand T
+106 Optical Remote Sensing 3-1-0-4 R C Prasad + Kiran Chand T
 GS1.401
-106 Optimization Methods 3-1-0-4 Sujit Gujar
+107 Optimization Methods 3-1-0-4 Sujit Gujar
 CS1.404
-107 Organic Chemistry (H2) 3-1-0-2 Prabhakar Bhimalapuram
+108 Organic Chemistry (H2) 3-1-0-2 Prabhakar Bhimalapuram
 SC2.202
 ===== PAGE 5 =====
-108 Performance Modeling of 3-1-0-2 Tejas Bodas
+109 Performance Modeling of 3-1-0-2 Tejas Bodas
 CS3.307 Computer Systems (H1)
-109 Personal Financial Planning (H2) 3-1-0-2 Rajiv Shah
-New
-110 Physics of Soft Condensed Matter 3-1-0-4 Marimuthu Krishnan
+110 Personal Financial Planning (H2) 3-1-0-2 Rajiv Shah
+OC6.301
+111 Physics of Soft Condensed Matter 3-1-0-4 Marimuthu Krishnan
 SC2.301
-111 Principles of Information Security 3-1-0-4 Srinathan Kannan
+112 Principles of Information Security 3-1-0-4 Srinathan Kannan
 CS8.401
-112 Product Design Workshop 3-1-0-4 Prakash Yalla+Raghu Reddy
+113 Product Design Workshop 3-1-0-4 Prakash Yalla+Raghu Reddy
 PD1.411
-113 Product Lifecycle Management 3-1- Ravi Warrier
+114 Product Lifecycle Management 3-1- Ravi Warrier
 PD2.502 (H2) 0-4
-114 Questions of Crime and 3-0- Nazia Akhtar
+115 Questions of Crime and 3-0- Nazia Akhtar
 HS0.208 Punishment in Literature (H2) 0-2
-115 Readings in Russian Literature (40) 3-1-0-4 Nazia Akhtar
+116 Readings in Russian Literature (40) 3-1-0-4 Nazia Akhtar
 HS1.302
-116 Research Methods in Human 3-1-0-4 Angarika Rakshit + Rajorshi
+117 Research Methods in Human 3-1-0-4 Angarika Rakshit + Rajorshi
 HS0.302 Sciences Ray
-117 Responsible & Safe AI Systems 3-1- Ponnurangam Kumaraguru
+118 Responsible & Safe AI Systems 3-1- Ponnurangam Kumaraguru
 CS7.405 0-4
-118 Robotics: Planning and Navigation 3-1- Madhava Krishna K + Antony
+119 Robotics: Planning and Navigation 3-1- Madhava Krishna K + Antony
 EC4.403 0-4 thomas
-119 Science and Literature 3-1-0-4 Harjinder Singh
-New
-120 Science II 3-1-0-4 Prabhakar B + Chittaranjan
+120 Science and Literature 3-1-0-4 Harjinder Singh
+SC6.401
+121 Science II 3-1-0-4 Prabhakar B + Chittaranjan
 SC1.111a Hens
-121 Science Lab II (H) 0-0-3-2 Tapan Kumar Sau +
+122 Science Lab II (H) 0-0-3-2 Tapan Kumar Sau +
 SC4.111 Chittaranjan Hens
-122 Science, Technology and Society 3-1-0-4 Radhika Krishnan
+123 Science, Technology and Society 3-1-0-4 Radhika Krishnan
 HS7.301
-123 Social Science Perspectives on HCI 3-1-0-4 Nimmi Rangaswamy
+124 Social Science Perspectives on HCI 3-1-0-4 Nimmi Rangaswamy
 CS9.425
-124 Software Engineering 3-1- Raghu Reddy
+125 Software Engineering 3-1- Raghu Reddy
 CS6.401 0-4
-125 Spatial Data Sciences 3-1- Kuldeep Kurte + K S Rajan
+126 Spatial Data Sciences 3-1- Kuldeep Kurte + K S Rajan
 GS2.503 0-4
-126 Speculative Design 3-1- Raman Saxena + Guest
+127 Speculative Design 3-1- Raman Saxena + Guest
 PD2.406 0-4 Faculty
-127 Speech Signal Processing 3-1-0-4 Anil Kumar Vuppala
+128 Speech Signal Processing 3-1-0-4 Anil Kumar Vuppala
 EC5.408
-128 Statistical Mechanics (H2) 3-1-0-2 Marimuthu Krishnan
+129 Statistical Mechanics (H2) 3-1-0-2 Marimuthu Krishnan
 SC1.205
-129 Statistical Methods in AI 3-1-0-4 Vineet Gandhi + CV Jawahar
+130 Statistical Methods in AI 3-1-0-4 Vineet Gandhi + CV Jawahar
 CS7.403
-130 Sustainable AI: Hardware, Software 3-0-0-2 Aakansha Natani, Karthik
+131 Sustainable AI: Hardware, Software 3-0-0-2 Aakansha Natani, Karthik
 and Policy Landscape (H1) Vaidhyanathan and Priyesh
 HS0.222 Shukla
-131 Sustainable Growth Strategy for 3-1-0-2 Sridhar Kalyanasundaram
+132 Sustainable Growth Strategy for 3-1-0-2 Sridhar Kalyanasundaram
 PD2.403 Startup (H1)
-132 System and Network Security 3-1-0-4 Ashok Kumar Das
+133 System and Network Security 3-1-0-4 Ashok Kumar Das
 CS8.403
-133 Systems Biology (H2) 3-1-0-2 Vinod PK
+134 Systems Biology (H2) 3-1-0-2 Vinod PK
 SC3.203
-134 Technology Product 3-1-0-4 Ramesh Loganathan +
+135 Technology Product 3-1-0-4 Ramesh Loganathan +
 Entrepreneurship Prakash Yalla + Satish
 CS9.424 Kathirisetti
-135 The Mathematics of Information: 3-1-0-2 Prasad Krishnan
+136 The Mathematics of Information: 3-1-0-2 Prasad Krishnan
 EC5.207 Theory & Application (H2)
 ===== PAGE 6 =====
-136 The Universe Across Scales (150) 3-1-0-4 Harjinder Singh+Chittaranjan
+137 The Universe Across Scales (150) 3-1-0-4 Harjinder Singh+Chittaranjan
 SC1.308 Hens+DigantaDas
-137 Theory of Innovation: the UPI 3-1-0-2 Santanu Paul and Ramesh
-New experience (H1) Loganathan
-138 Thermodynamics (H1) 3-1-0-2 Tapan Kumar Sau
+138 Theory of Innovation: the UPI 3-1-0-2 Santanu Paul and Ramesh
+OC6.401 experience (H1) Loganathan
+139 Thermodynamics (H1) 3-1-0-2 Tapan Kumar Sau
 SC1.204
-139 Thinking and Knowing in the 3-1-0-4 Ashwin J + Sushmita Banerji
+140 Thinking and Knowing in the 3-1-0-4 Ashwin J + Sushmita Banerji
 HS0.201 Human Sciences-I
-140 Thinking through design and use of 3-0-0-2 Ashwin Jayanti
+141 Thinking through design and use of 3-0-0-2 Ashwin Jayanti
 HS0.223 artefacts (H2)
-141 Topics in Architectures for NLP 3-1-0-4 Manish Shrivatava and
+142 Topics in Architectures for NLP 3-1-0-4 Manish Shrivatava and
 CL3.414 Aparajitha Allamaraju
-142 Topics in Reinforcement Learning 3-1-0-4 Tejas Bodas + Harikumar K
+143 Topics in Reinforcement Learning 3-1-0-4 Tejas Bodas + Harikumar K
 CS7.603
-143 Topics in SSMT 3-1-0-4 Chiranjeevi Yarra +
+144 Topics in SSMT 3-1-0-4 Chiranjeevi Yarra +
 CL5.401 Parameswari Krishnamurthy
-144 User Interaction and Usability of 3-1-0-4 Raman Saxena
+145 User Interaction and Usability of 3-1-0-4 Raman Saxena
 CS5.401 Digital Products
-145 Value Education II (H) 0-2-0-2 Indranil Ch + Saurabh
+146 Value Education II (H) 0-2-0-2 Indranil Ch + Saurabh
 OC3.102 Todariya(Coordinator)
 Title of the Course : Advanced Algorithms
 Faculty Name : Kishore Kothapalli + Girish Varma
@@ -4023,8 +4023,7 @@ Faculty Name : Gowtham Kurri
 Name of the Program : Elective for B.Tech. in CSE/ECE
 Course Code : CS1.502
 L-T-P : 3-1-0
-(L=Lecture Hours, T=Tutorial Hours,
-P=Practical Hours)
+(L=Lecture Hours, T=Tutorial Hours, P=Practical Hours)
 Credits : 4
 Semester, Year : Spring, 2027
 Prerequisites : Basics of discrete probability theory and mathematical maturity (there will be a
@@ -4035,8 +4034,8 @@ Course Outcomes : After the completion of this course successfully, the students
 2. Demonstrate a familiarity with non-trivial proofs of combinatorial results like Shearer’s lemma using
 Entropy.
 3. Articulate the underlying interconnections between the concepts of Information Theory and
-===== PAGE 100 =====
 Computer Science.
+===== PAGE 100 =====
 4. Illustrate the applications of various statistical distances in theoretical computer science.
 5. Explain the role of Information-Theoretic quantities in Machine Learning models like GANs.
 Course Topics : A tentative list of topics to be covered in this course is below.
@@ -4050,31 +4049,36 @@ Repetitions in a Square matrix, Shearer’s Lemma and its Applications (Loomis W
 Module 3 - Hypothesis Testing
 Binary Hypothesis Testing, Neyman-Pearson Lemma, Pinsker’s Inequality, Sample Complexity in Distinguishing
 Two Coins
-Module 4 - Special Topics
-(i) Generalization Error Bounds in Machine Learning (ML) --- Statistical ML framework, generalization error,
-bounds via information quantities (mutual information etc.)
-(ii) Entropy and Guessing - Boltzmann Distribution, Guesswork, and Bounds via Entropy.
-(iii) Generative Adversarial Networks (GANs) - Jensen-Shannon Divergence and Its Application in GANs.
-Preferred Textbooks/Reference Material: There is no dedicated textbook for the course. The course broadly
-covers topics and material from various textbooks, research papers, and other similar courses. Some of them
-are listed below.
+Module 4 – Statistical Learning
+Generative Adversarial Networks (GANs) and f-divergences, Autoregressive models, Latent variable models
+and the Evidence lower bound (ELBO), Variational Autoencoders, and Diffusion models
+Preferred Textbooks/Reference material:
+There is no dedicated textbook for the course. The course broadly covers topics and material from various
+textbooks, research papers, and other similar courses. Some of them are listed below.
 1. Cover and Thomas. Elements of Information Theory. John Wiley and Sons.
-2. Jaikumar Radhakrishnan, “Entropy and Counting,” Computational Mathematics Modelling and
-Algorithms, 2003.
+2. Jaikumar Radhakrishnan, “Entropy and Counting,” Computational Mathematics Modelling and Algorithms,
+2003.
 3. David Galvin, “Three Tutorial Lectures on Entropy and Counting”, https://arxiv.org/abs/1406.7872.
-4. ‘Information and Coding Theory’ by Madhur Tulsiani @ TTIC, 2021.
-5. Issa, Wagner, and Kamath, “An Operational Approach to Information Leakage,” IEEE Transactions
-on Information Theory, 2020.
-6. J. L. Massey, “Guessing and Entropy”, International Symposium on Information Theory, 1994.
-7. I. J. Goodfellow et al., “Generative Adversarial Networks,” NIPS, 2014.
+4. ‘Information and Coding Theory’ Course by Madhur Tulsiani @ TTIC, 2021.
+5. Gamal, Abbas El. "Information Theory and Statistical Learning." arXiv preprint arXiv:2605.02989 (2026).
+6. I. J. Goodfellow et al., “Generative Adversarial Networks,” NIPS, 2014.
 Grading Plan :
-Type of Evaluation Weightage (in %)
-Assignments 15%
-Quizzes 10%
 ===== PAGE 101 =====
-Mid-Sem Exam 20%
-End-Sem Exam 30%
-Term Paper 25%
+Weightage
+Type of Evaluation
+(in %)
+Assignments 15
+In-Class
+10
+Practice
+Quiz 10
+Mid-Sem
+15
+Exam
+End-Sem
+25
+Exam
+Term Paper 25
 Mapping of Course Outcomes to Program Objectives (1– Lowest, 2 – Medium, 3 – Highest, or a ‘–’ dash
 mark if not at all relevant):
 PO1 PO PO PO PO PO PO PO PO PO1 PO1 PO1 PS PS PS PS
@@ -4088,10 +4092,13 @@ CO 3 3 2 3 2 2 3 2 3 3 2 2 3 2 3 3
 4
 CO 2 2 3 2 2 3 3 1 2 3 2 3 2 2 3 3
 5
-Teaching-Learning Strategies in brief: Even though basic probability theory is a prerequisite, there will be a
-refresher lecture reviewing all the related concepts from it to ensure all the students are on the same page.
-All the concepts and the theoretical results in the course are illustrated through examples and/or applications
-wherever possible so that the students can comprehend them easily.
+Teaching-Learning Strategies in brief: Even though basic probability theory is a prerequisite, a refresher
+lecture will be conducted to review the relevant concepts and ensure that all students are on the same page.
+All the concepts and theoretical results in the course are illustrated through examples and/or applications
+wherever possible to facilitate better understanding. Regular in-class practice sessions involving guided
+problem-solving are conducted to reinforce the concepts covered in lectures, clarify students’ queries, and
+ensure that all students keep pace with the course.
+===== PAGE 102 =====
 Title of the Course : Internals of Application Servers
 Faculty Name : Ramesh Loganathan + Arjun Rajashekar
 Course Code : CS3.404
@@ -4108,7 +4115,6 @@ CO2: Understand Distributed Application Platforms through a project-based system
 structure.
 CO3: Understand Key aspects of distributed applications, and the requirements from an underlying
 applications’ platform
-===== PAGE 102 =====
 CO4:Understand the design of key subsystems of a contemporary application platform, and the same to be
 built as part of the course project
 Course Topics :
@@ -4139,6 +4145,7 @@ middleware etc.
 • Project Platform Deep dive (concepts)
 • Discussion on major platform components.
 • Functionality finalization and designing major components
+===== PAGE 103 =====
 • Project Documentation.
 • System Building Experience
 • A full distributed app platform will be built.
@@ -4160,7 +4167,6 @@ Class quizzes
 Lab submissions
 Hackathons 10
 Projects 40
-===== PAGE 103 =====
 - Reqts& Design
 15
 docs
@@ -4183,6 +4189,7 @@ Platforms. Ai on the Edge. Fog computing (IOT) platform)
 There will be labs to understand basic concepts and then hackathons to help build susbsystems. And through
 the course projects understand the various elemensot and subsystems of a distributed applications erver
 platforms.
+===== PAGE 104 =====
 Title of the Course : Introduction to Human Sciences
 Name of the faculty : Aniket Alam + Saurabh Todariya
 Course code : HS8.102a & HS8.102b
@@ -4199,7 +4206,6 @@ CO3: Demonstrate knowledge of concepts related to theorizing about reflection, s
 CO4: Analyze crucial normative elements and descriptive frameworks in human sciences inquiry.
 CO5: Develop skills to formulate nuances involved in problems concerning humans and societies.
 CO6: Write clear and well thought out short essays on topics in humanities and social sciences.
-===== PAGE 104 =====
 Syllabus:
 The course will be divided into five modules, each of which will introduce students to a particular discipline
 in the human sciences. The various disciplines that constitute human sciences are:
@@ -4226,6 +4232,7 @@ Quiz 1 20%
 Mid-Sem 20%
 Quiz 2 20%
 End-Sem 40%
+===== PAGE 105 =====
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘- ’dash
 mark if not at all relevant). Program outcomes are posted at
 Matrix for CSE
@@ -4239,7 +4246,6 @@ CO4 2 2 2 2 2
 CO5 2 2 3 2 2 1 2 2 2 2 1 2 3
 2 2 2 3 2 2 2 1 2 3
 CO6
-===== PAGE 105 =====
 Matrix for ECE
 PO1 PO1 PSO PSO PSO PSO
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO11
@@ -4260,6 +4266,7 @@ debates about how we produce, distribute, consume, reflect, represent, and gover
 impress upon students the need to critically reflect on issues that are impacted by technology, the historical
 and social context of the world they live in, the literary and philosophical ideas that permeate human thought
 and psychological principles of human behaviour.
+===== PAGE 106 =====
 Title of the course : Intro to Processor Architecture
 Faculty Name : Priyesh Shukla
 Course Code : EC2.204
@@ -4277,7 +4284,6 @@ CO-3. Describe the instruction encoding in an ISA.
 CO-4. Design and Develop Sequential and Pipelined Implementation of a Processor.
 CO-5. Explain the different types of cache memories in memory hierarchy and its impact.
 CO-6. Explain the importance of virtual memory and associated concepts such as page table, page faults
-===== PAGE 106 =====
 and address translation.
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific Outcomes
 (PSOs) – Course Articulation Matrix
@@ -4300,6 +4306,7 @@ Branches, Loops, Switch Statements
 Unit 3:Processor Architecture – Instruction Set Architecture, Sequential Implementation, Principles of
 Pipelining, Pipelined Implementation
 Unit 4: Memory Hierarchy – Storage Technologies, Locality, Types of Cache Memories, Impact of Cache on
+===== PAGE 107 =====
 Program Performance
 Unit 5: Virtual Memory – Physical and Virtual Addressing, Page Tables, Page Hits, Page Faults, Address
 Translation
@@ -4315,7 +4322,6 @@ architecture – such as instruction decode, ALU, etc. There is one major projec
 and develops a HDL program for a pipelined processor architecture based on the theory covered in the
 lectures.
 Assessment methods and weightages in brief
-===== PAGE 107 =====
 Type of Evaluation Weightage (in %)
 Quiz 1 10
 30
@@ -4336,6 +4342,7 @@ Course outcomes (CO's): After completion of the course, the students will be abl
 motion planning and feedback control.
 2. Apply these methods to a robotic platform in a simulation environment
 Course Topics:
+===== PAGE 108 =====
 Module 1: Perception and Localization: Introduction to the localization and perception problem, The need for
 perception and localization, The idea of error drift with time, Sensors used for perception and localization,
 introductory frameworks.
@@ -4347,7 +4354,6 @@ Reference Books :
 2) Robot Modeling and Control, M.W. Spong, S. Hutchinson, M. Vidyasagar, Wiley India.
 3) Springer Handbook of Robotics, Siciliano, B., Khatib, O. and Kröger, T
 Grading Plan :
-===== PAGE 108 =====
 Type of Evaluation Weightage (in %)
 10
 Quiz-1
@@ -4372,6 +4378,7 @@ O
 Teaching-Learning Strategies in brief (4-5 sentences) :
 The key elements of robotic autonomy viz. localization and perception, motion planning, and feedback
 control will be covered with necessary mathematical details. Assignment problems will cover both
+===== PAGE 109 =====
 theory and state of the art robotic simulations. The end project will enable the student to execute the
 complete pipeline of localization, perception, planning and control in high fidelity robotic simulation
 software.
@@ -4389,7 +4396,6 @@ CourseOutcomes :
 The action verbs to be used for writing the course outcomes can be found on slide 22 in
 thefollowing presentation. You may remove this line and the following link after the course
 outcomesareformulated.
-===== PAGE 109 =====
 https://iiitaphyd-my.sharepoint.com/:b:/r/personal/dyacad_iiit_ac_in/Documents/NBA-2020-
 21/Reference%20Documents/Curriculum%20Design%20in%20NBA%20Framework%20and%20Course%20
 design%20for%20all%20faculty%20IIIT%20Hyderabad%207th%20july%202021.pdf?csf=1&web=1&e=387W1k
@@ -4415,6 +4421,7 @@ posted astheyarediscussedinclass.
 E-bookLinks : Book beingdeveloped by the instructor available at
 http://cstar.iiit.ac.in/~kkishore/pgae.pdf
 Grading Plan: Since the courseisahalf-course, we will have one quiz evaluation and one
+===== PAGE 110 =====
 finalevaluation.
 Type of Evaluation Weightage(in%)
 Quiz-1 20%
@@ -4425,7 +4432,6 @@ Assignments 25%
 Project 25%
 MappingofCourseOutcomestoProgramObjectives:(1–Lowest,2—Medium,3–Highest, ora‘-
 ’dashmarkifnotat allrelevant).Programoutcomes are postedat
-===== PAGE 110 =====
 P
 PO PO PO PO PO1 PO PO PSO PSO PSO PSO
 PO1 PO3 PO5 PO7 O
@@ -4455,6 +4461,7 @@ After completion of this course successfully, the students willbeable to:
 CO-1:develop understanding and familiarity with seminal research findings in brain and cognition.
 CO-2:read, interpret, critique, and evaluate research explaining brain/mind/behavior.
 CO-3:critically think about the relationship between diverse fields such neuroscience, cognitive psychology,
+===== PAGE 111 =====
 and cognitive science
 CO-4:critical understanding and evaluation of the experiments, methods and practices for empirical and
 computational investigation of cognition utilizing various instruments by different teams in Cognitive
@@ -4472,7 +4479,6 @@ Acquisition; Relation between Acquisition and Retrieval; Memory of Complex Event
 Module 4: Knowledge
 Concepts; Language
 Module 5: Thinking
-===== PAGE 111 =====
 Problem Solving and Intelligence; Conscious and Unconscious Thought
 Preferred Text Books :
 • Daniel Reisberg (2019). Cognition: exploring the science of the mind. 7th Edition. W. W. Norton &
@@ -4499,6 +4505,7 @@ PO1 PO PO PO PO PO PO PO PO PO1 PO1 PO1 PS PS PS PS
 CO1 1 1 2 1 1 2 1 1 1 1 1 2 1 1 1 1
 CO 3 1 2 3 1 3 3 1 1 1 1 2 2 2 3 2
 2
+===== PAGE 112 =====
 CO 2 1 2 2 1 3 2 2 1 1 1 2 1 2 3 1
 3
 CO 1 1 1 1 1 1 1 1 2 3 1 2 1 1 1 1
@@ -4517,7 +4524,6 @@ CourseCode : EC5.205
 L-T-P : 1.5-0.5-0
 Credits 2
 (L=Lecture hours, T=Tutorial hours,P=Practical hours)
-===== PAGE 112 =====
 Name of the Academic Program: B.Tech in ECE, B.Tech in CSE
 Semester, Year : Spring 2027
 Pre-Requisites : Linear Algebra
@@ -4542,6 +4548,7 @@ Preferred Textbooks:
 3.W.C. Huffman and V. Pless, Fundamentals of Error Correcting Codes, Cambridge University
 Press, 2003.
 Reference Books :
+===== PAGE 113 =====
 1. S. Lin and D.J. Costello, Error Control Coding, Pearson, 2011
 2. R.E. Blahut, Algebraic Codes for Data Transmission, Cambridge University Press, 2003
 E-book Links : https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/
@@ -4552,7 +4559,6 @@ Scribing 10%
 Assignments/Problem Sets 15%
 End Sem Exam 40%
 Viva based on Problem Sets 15%
-===== PAGE 113 =====
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘-’ dash
 mark if not at all relevant).
 PO1 PO1 PSO PSO PSO PSO
@@ -4575,6 +4581,7 @@ Course Code : CS8.301
 L-T-P : 3-1-0
 Credits :2 (Half semester course)
 ( L= Lecture hours, T=Tutorial hours, P=Practical hours)
+===== PAGE 114 =====
 Name of the Academic Program B.Tech. In CSE / M.Tech. in CSE/CSIS
 1. Prerequisite Course / Knowledge:
 Discrete Structures, Programming Languages
@@ -4587,7 +4594,6 @@ CO-4: Demonstrate knowledge of Blockchain technology and its security aspects
 CO-5: Demonstrate knowledge ofDesign and analysis of Internet of Things (IoT)-related security protocols
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific Outcomes
 (PSOs) – Course Articulation Matrix
-===== PAGE 114 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 1 1 2 2 3 2 2 2 2 2 2 2 2 2 2 3
 CO2 1 1 2 2 2 2 2 2 2 2 2 2 2 2 3 3
@@ -4614,6 +4620,7 @@ Reference Books:
 Edition, 2014.
 2. Bernard Menezes, “Network Security and Cryptography,” Cengage Learning, 2010.
 3. Behrouz A. Forouzan, “Cryptography and Network Security,” Special Indian Edition, 2010.
+===== PAGE 115 =====
 5. Teaching-Learning Strategies in brief (4 to 5 sentences):
 * Design of efficient and secure symmetric/public key cryptosystems
 * Design of efficient intrusion detection systems
@@ -4626,7 +4633,6 @@ Edition, 2014.
 • Mid Semester Examination: 20%
 • End Semester Examination: 40%
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-===== PAGE 115 =====
 Title of the Course : Introduction to IoT
 Faculty Name : Kavita Vemuri + Sourav Garg
 Course Code : CS3.303
@@ -4651,6 +4657,7 @@ CO-8. Employ an Interoperability standard called oneM2M.
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) andProgram Specific
 Outcomes (PSOs) – Course ArticulationMatrix
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
+===== PAGE 116 =====
 CO1 1 1 1 1 - 1 - - - 2 - 3 1 1 - -
 CO2 1 1 1 1 - 1 - - - 2 - 3 1 1 - -
 CO3 1 1 1 1 - 1 - - - 2 - 3 1 1 - -
@@ -4663,7 +4670,6 @@ Note: Each Course Outcome (CO) may be mapped with one or more Program Outcomes (
 and PSOs.
 Write ‘3’ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for
 ‘Low’-level’ mapping
-===== PAGE 116 =====
 4. DetailedSyllabus
 Unit 1:Introduction – Definition, Architectures and Use Cases
 Unit 2:Sensor and Actuators – Definition, features, classification, characteristics,physicsoffew
@@ -4685,6 +4691,7 @@ Unit 6:Interoperability –
 • Concepts and Types of Interoperability
 • Interoperability Standards andoneM2M
 Unit 7:Data Handling and Analytics –
+===== PAGE 117 =====
 • Handling - Definition, Data Types, Characteristics of Big Data, Data Flow (Generation,
 Acquisition, Storage,Analysis)
 • Analytics - Definition, Types of Analytics (Descriptive, Diagnostic, Predictive,
@@ -4700,7 +4707,6 @@ examwill test the students on the relevant theory taught for IoT systems. The pr
 give the students an end-to-end IoT system development covering all the concepts
 learned in the labs.
 6. Assessment methods and weightages inbrief
-===== PAGE 117 =====
 Type of Evaluation Weightage (in %)
 Quizzes 15
 30
@@ -4728,6 +4734,7 @@ Course Topics :
 Unit 1: Stages of NLP: from lexical to semantic. Fundamental Language processing: Tokenization, Language
 modeling, Text classification,
 Unit 2: Morphology, POS Tagging, Chunking, Discriminative vs generative modes, HMM and CRF
+===== PAGE 118 =====
 Unit 3: Syntax parsing: Constituency and Dependency, PCFG, projectivity Arc-eager
 Unit 4: Distributed semantics: SVD, Word2Vec, RNN, LSTM,
 Unit 5: Contextual Distributed semantics: ElMO, BERT
@@ -4746,7 +4753,6 @@ Assignments 20
 Project 40
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘-’ dash
 mark if not at all relevant).Program outcomes are posted at
-===== PAGE 118 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 1 3 3 2 2 2 1 - 1 1 1 3 3 3 3 2
 CO2 3 3 3 3 3 1 1 1 3 3 3 3 3 3 2 3
@@ -4766,6 +4772,7 @@ Code : CL1-102
 Type when : Spring 2027
 Prerequisite : Introduction to Linguistics 1.
 COURSE OUTCOME:
+===== PAGE 119 =====
 CO-1: Students will have a good understanding of semantic and contextual analysis of texts
 CO-2: Students will be introduced to different semantic and pragmatic theories
 CO-3: It will enable them in building text processing tools and systems
@@ -4784,7 +4791,6 @@ illocutions, propositions and illocutions, felicity conditions. Conversational i
 and presupposition. Gricean maxims: cooperative principles.
 DISCOURSE
 Structure of text and coherence. Local coherence and global structure. Conversation analysis. Coreference.
-===== PAGE 119 =====
 Anaphora, Cataphora, Endophora. Discourse connectives and relations.
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘-’ dash
 mark if not at all relevant).Program outcomes are posted at
@@ -4805,6 +4811,7 @@ Cruse Alan (2004). Meaning in Language: An Introduction to Semantics and Pragmat
 Levinson, Stephen C. (1983). Pragmatics.
 Brown, G and Yule, G. (1983). Discourse Analysis.
 Cutting Joan (2002). Pragmatics and Discourse: A resource book for students. ‘’
+===== PAGE 120 =====
 GRADING:
 Assignments: 15%,
 Mid Sem: 30%,
@@ -4821,7 +4828,7 @@ P=Practical hours)
 1. Prerequisite Course / Knowledge:
 Some exposure to Quantum Mechanics & basic Mathematics (i.e., some linear algebra & complex analysis,
 basic group theory etc.) and most importantly, interest about the subject.
-===== PAGE 120 =====
+===== PAGE 121 =====
 2. Course Outcomes (COs):
 After completing this course successfully, the students will be able to
 CO-1 Describe the particle content of the Standard Model.
@@ -4862,7 +4869,7 @@ This is an introductory (elective) course on Particle Physics designed to give t
 exposure to Quantum Field Theory a broad overview and some taste of the exciting world of Particle Physics.
 The approach would be somewhat intuitive. The design is for students with diverse backgrounds. The focus
 would be on concepts, simple explanations, and intuition building.
-===== PAGE 121 =====
+===== PAGE 122 =====
 6. Assessment methods and weights in brief:
 Assignments + Quizzes – (30%), Mid-term evaluation (30%), Final exam (40%)
 Title of the Course : Introduction to Quantum Information and
@@ -4911,7 +4918,7 @@ Cambridge University Press.
 Other Books: 1. Quantum Computer Science: An Introduction --- N. D. Mermin, Cambridge University Press.
 2. Quantum Computing: From Linear Algebra to Physical Realizations---M. Nakahara, T. Ohmi, Taylor and
 Franchis Group. 3. Lectures on Quantum Information (Physics Textbook)---D. Brub, G. Leuchs, WILEYVCH.
-===== PAGE 122 =====
+===== PAGE 123 =====
 Teaching-Learning Strategies in brief (4 to 5 sentences):
 First of all there will be lectures which will introduce the motivations, concepts, definitions along with
 simpler examples. After that there are going to be assignments and quizzes that will make sure that the
@@ -4952,7 +4959,7 @@ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for
 4. Detailed Syllabus:
 Unit 1: Software and Systems overview - SHELL: OS concepts, Kernel, Memory, Shell basics, Advance
 Linux commands including file management and schedulers, Control flows, Regex, Awk,
-===== PAGE 123 =====
+===== PAGE 124 =====
 Unit 2: Developing web applications- Introduction to HTML, CSS and Javascript concepts, Data types,
 variables, operators, conditions, loops, functions, function expressions, events, form controls, data
 structures, java script libraries, AFrame, Three.js
@@ -4993,7 +5000,7 @@ Basic Physics and computational knowledge.
 2. Course Outcomes (COs)
 After completion of this course successfully, the students will be able to
 CO-1: Describe the characteristics of satellite imagery
-===== PAGE 124 =====
+===== PAGE 125 =====
 CO-2: Comprehend different techniques of satellite data processing
 CO-3: Apply conventional and advanced computational techniques for feature extraction
 CO-4: Understand how to Capture, handle and store spatial data
@@ -5021,7 +5028,7 @@ References:
 2. Remote sensing Digital Image Analysis by J.A Richards and Xiuping Tia
 3. https://webgispro.ir/Files/getting-know-web-gis-3rd.pdf
 4.https://d1.amobbs.com/bbs_upload782111/files_33/ourdev_584835O21W59.pdf
-===== PAGE 125 =====
+===== PAGE 126 =====
 5. Teaching-Learning Strategies in brief:
 Teaching, discussing current approaches of information extraction, challenges, and limitations with spatial
 data; Research papers presentations by students on chosen topic and written assignments, periodical
@@ -5058,7 +5065,7 @@ filtering, prediction, noise cancellation, and deconvolution.
 Adaptive filters – gradient descent, stochastic gradient descent, least mean squares (LMS) filter,
 convergence of LMS; recursive least squares (RLS) filter, applications of adaptive filters.
 State space model – Kalman filter, extended Kalman filter, object tracking and other applications.
-===== PAGE 126 =====
+===== PAGE 127 =====
 Preferred Text Books : “Statistical Digital Signal Processing and Modeling” by Monson H. Hayes
 th
 Reference Books : “Digital Signal Processing” by Proakis & Manolakis, 4 Edition
@@ -5097,7 +5104,7 @@ Credits : 2
 Prerequisite Course / Knowledge:
 Analog Electronic Circuits, Digital Systems and Microcontrollers.
 Course Outcomes (COs):
-===== PAGE 127 =====
+===== PAGE 128 =====
 After completion of this course successfully, the students will be able to.
 CO-1: Understand basics of the process of obtaining silicon chips
 CO-2: Understand the development of microprocessors, memories and other VLSI circuits.
@@ -5130,7 +5137,7 @@ Assessment methods and weightages in brief (half course):
 – Quiz: 25%
 – End Semester Exam: 45%
 ====================================================================
-===== PAGE 128 =====
+===== PAGE 129 =====
 Title of the Course : Language Typology and Universals
 Faculty Name : Radhika Mamidi
 Course Code : CL2.204
@@ -5161,7 +5168,7 @@ Unit 1: INTRODUCTION: Nature of human language and its design features and compa
 communication systems - Duality of patterning, creativity, displacement etc; Levels of language organization-
 Phonological, Morphological; Grammatical and Discourse; LANGUAGE CHANGE: Concepts from Historical
 linguistics; language families
-===== PAGE 129 =====
+===== PAGE 130 =====
 and subfamilies; Comparative methods: spelling changes, types of sound changes, morphological changes,
 syntactic and semantic changes; Analogical change; Borrowing; the Great Vowel Shift; Grimm's law; Lexical
 comparisons
@@ -5193,7 +5200,7 @@ Reference Books:
 3. Aitchison Jean. 1976. The Articulate Mammal. London: Hutchinson. Chapters 1-5.
 4. Subbarao K.V. 2012. South Asian Languages: A Syntactic Typology. Cambridge University Press. Chapters
 1,2,5,6 and 8.
-===== PAGE 130 =====
+===== PAGE 131 =====
 5. Masica, Colin P.1979. Defining a Linguistic Area. Chicago and London: The University of Chicago Press.
 6. Emeneau, Murray (1956), "India as a Linguistic Area", Language32 (1): 3–16.
 7. Jakobson, Roman. 1968. Child Language, Aphasia and Phonological Universals. The Hauge: Muoton.
@@ -5226,7 +5233,7 @@ sustainable innovation.
 Legal frameworks such as the EU’s General Data Protection Regulation (GDPR, 2018) and India’s Digital
 Personal Data Protection Act (DPDP Act, 2023) have set new global standards for how technology must
 respect individual rights and organisational accountability. As a result, tomorrow’s technology leaders
-===== PAGE 131 =====
+===== PAGE 132 =====
 must be equipped not only with technical expertise but also with a deep appreciation of the legal and
 ethical boundaries within which innovation thrives.
 The joint elective course by IIIT Hyderabad and the Partner Institute (UPIFS), a leading authority in the
@@ -5253,7 +5260,7 @@ CO4- To equip students to identify legal, ethical, and compliance challenges in 
 CO5- To encourage students to apply legal reasoning to real-world technological problems.
 Mapping of Course Outcomes (COs) with M.Tech in Computer Science & Information Security Program
 Outcomes (POs) and Program Specific Outcomes (PSOs) – Course Articulation Matrix
-===== PAGE 132 =====
+===== PAGE 133 =====
 PS PS PS PS
 PO1 PO2 PO3 PO PO5 PO PO7 PO PO PO10 PO11 PO12
 O 1 O 2 O 3 O 4
@@ -5280,7 +5287,7 @@ Course Credit: 3 (2 Lecture + 1 Tutorial/Practical per week) Mode:
 Interactive Lectures, Case Studies and Simulation Exercises Evaluation
 Scheme:
 Assessment methods and weightage
-===== PAGE 133 =====
+===== PAGE 134 =====
 Assessment Methods Weightage
 1 Class Participation and Reflection Notes 10%
 2 Mid-Term Test 20%
@@ -5312,7 +5319,7 @@ Week 14: Student Presentations and Final Assessment – Techno-Legal Case Analys
 • Digital Persona Data Protection Act, 2023
 • Solove, D. J. (2021). Understanding Privacy. Harvard University Press
 • Kuner, C. (2020). Transborder Data Flows and Data Privacy Law. Oxford University Press
-===== PAGE 134 =====
+===== PAGE 135 =====
 • Shreya Singhal v. Union of India (2015) – Supreme Court of India
 • Justice K.S. Puttaswamy (Retd.) v. Union of India (2017 SC) – Privacy Judgment
 • Justice K.S. Puttaswamy (Retd.) v. Union of India (2018 SC) – Aadhaar Judgment
@@ -5351,7 +5358,7 @@ PO PO PO PO PO PO PO PO PO PO PO PO PSO1 PSO2 PSO3 PSO4
 1 2 3 4 5 6 7 8 9 10 11 12
 CO1 2 3 1 3 1 1 1 1 2 2 1 3 1 1 1 2
 CO2 1 2 2 2 1 1 1 1 2 2 1 1 3 1 1 2
-===== PAGE 135 =====
+===== PAGE 136 =====
 CO3 2 3 1 3 1 1 1 1 2 2 1 3 2 1 1 2
 CO4 1 3 2 2 1 1 1 1 2 2 1 1 3 1 2 2
 CO5 1 3 2 3 1 1 1 1 2 2 1 1 3 1 1 3
@@ -5393,7 +5400,7 @@ Assessment methods and weightages in brief (4 to 5 sentences):
 – Quiz 2: 10%
 – Mid Exam: 20%
 – End Exam: 30%
-===== PAGE 136 =====
+===== PAGE 137 =====
 Title of the Course : Linguistic Data III-Data modelling in ILs
 Name of the faculty : Rajakrishnan P Rajkumar
 Course Code : CL3.406
@@ -5435,7 +5442,7 @@ Grading Scheme:
 Assignment: 40 points
 Quiz: 20
 End Semester Exam: 40 points
-===== PAGE 137 =====
+===== PAGE 138 =====
 Title of the Course : Literature and the Ethics of telling a Story
 Faculty Name : Sushmita Banerji
 Course Code : HS0.210
@@ -5480,7 +5487,7 @@ Ao, Temsula, These Hills Called Home: Stories from a War Zone.Zubaan/Penguin, 20
 Bhalla, Alok. ed. Stories About the Partition of India. Vol.1,2,3. New Delhi: Indus, 1994.
 Levi, Primo, The Truce, 1963 trans. by Stuart Woolf. London: Abacus Books (1987).
 Reference Books:
-===== PAGE 138 =====
+===== PAGE 139 =====
 Caruth, Cathy. Unclaimed Experience: Trauma and the Possibility of History.Baltimore: Johns Hopkins
 University Press, 1996.
 Das, Veena, “Language and Body: Transactions and the Construction of Pain.” Life and Words: Violence and
@@ -5521,7 +5528,7 @@ L - T - P : 3-1-0
 Semester, Year : Spring, 2027
 Pre-Requisites : Mathematical maturity, basics of probability theory, linear algebra, and digital
 communications. Background in wireless communication and machine learning will be helpful but should not
-===== PAGE 139 =====
+===== PAGE 140 =====
 be necessary.
 Course Outcomes : After successful completion of the course, the students will be able to
 1. Understand fundamental machine learning algorithms and their applications in wireless
@@ -5554,7 +5561,7 @@ Part 2: Wireless Networks for Machine Learning:
 Module 3: Federated Learning in Wireless Networks with Constrained Resources – Model training at the
 wireless edge, FedAvg, Resource-constrained federated learning, Quantization theory, Quantization methods
 for federated learning, Performance analysis (approx. 5 Lectures)
-===== PAGE 140 =====
+===== PAGE 141 =====
 Module 4: Over-the-Air Computation for Distributed Learning: Federated learning with over-the-air
 computations, Federated learning with user scheduling, Model compression, Federated learning without CSI,
 Differentially private wireless federated learning (approx. 4 Lectures)
@@ -5586,7 +5593,7 @@ learning are a prerequisite for the course, there will be refresher lectures rev
 to ensure all the students are on the same page. All the concepts and the theoretical results in the course are
 illustrated through examples and/or applications whenever possible so that the students can comprehend
 them easily.
-===== PAGE 141 =====
+===== PAGE 142 =====
 ======================================================================
 Title of the course : Machine Learning for Natural Sciences
 Name of the Faculty : Vinod PK + Deva Priyakumar and Prabhakar B
@@ -5629,7 +5636,7 @@ Unit 4: Project discussion and implementation: Selection of a problem in natural
 solution using ML techniques
 Reference Books:
 1. “Probabilistic Machine Learning”, Kevin Murphy, MIT Press 2022
-===== PAGE 142 =====
+===== PAGE 143 =====
 2. Other material (websites, technical articles) will be given to the students, based on need.
 Teaching-Learning Strategies in brief (4 to 5 sentences):
 Lectures will initially introduce the motivations, concepts, definitions along with simpler examples. This will
@@ -5668,7 +5675,7 @@ PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3
 CO1 3 3 3 2 2 3 - - 3 2 2 2 1 2 2 1
 CO2 2 2 3 1 1 3 - - 3 2 1 2 1 2 2 1
 CO3 2 1 3 1 1 3 - - 3 2 1 2 1 2 2 1
-===== PAGE 143 =====
+===== PAGE 144 =====
 CO4 2 2 3 2 2 3 - - 3 2 2 2 1 2 2 1
 CO5 3 3 3 2 1 3 - - 3 2 1 2 1 2 2 1
 CO6 3 2 3 2 1 3 - - 3 2 1 2 1 2 2 1
@@ -5710,7 +5717,7 @@ the students about the contemporary world and how it came to be, and to apprecia
 diversity of ideas and practices, which constitute it. The objective is also to teach the student how to analyse
 social, economic, political and intellectual trends in the world in which they will work and live. It will bring
 them up-to-speed to the moment of digital transformations they are living through.
-===== PAGE 144 =====
+===== PAGE 145 =====
 CO1:Identifythe main events of world history over the last fewcenturies
 CO2: DescribeandExplaintheimportance of the scientific revolution, capitalism, colonialism, industrial
 revolution, etc
@@ -5747,7 +5754,7 @@ Reference Books :
 5. Francois Furet: Interpreting the French Revolution
 6. Eric Hobsbawm: The Age of Revolution: Europe 1789-1848
 7. Priya Setia: Time’s Monster: How History Makes History
-===== PAGE 145 =====
+===== PAGE 146 =====
 E-book Links:
 Grading Plan:
 Type of Evaluation Weightage (in %)
@@ -5780,7 +5787,7 @@ Credits 4
 1. Prerequisite Course / Knowledge: NA
 2. Course Outcomes (COs):
 After completion of this course successfully, the students will be able to
-===== PAGE 146 =====
+===== PAGE 147 =====
 CO-1 State and prove theorems related to dynamical systems arising from biological interaction networks.
 CO-2 Apply modeling techniques to complex biological problems.
 CO-3 Demonstrate the familiarity in operating softwares like pplane, MATLAB commonly used in simulating
@@ -5822,7 +5829,7 @@ Steven Strogatz.
 The objective of the course is to give the students a flavor of mathematical techniques used in modeling
 biological systems. In particular, the focus will be on analyzing biological systems from a dynamical systems
 point of view. Applications include analysis of enzymatic pathways, reaction networks, epidemic models and
-===== PAGE 147 =====
+===== PAGE 148 =====
 stability of steady states. The course will familiarize students with state-of-the-art softwares like pplane for
 simulating dynamical systems arising from biological networks.
 6. Assessment methods and weightages in brief (4 to 5 sentences):
@@ -5868,7 +5875,7 @@ Sampled data control, sampling and hold, PID control implementation, stability, 
 Unit 3: Introduction to mechanical elements and transformations, basic concepts of kinematics
 anddynamics.
 Unit4:Designandanalysisofmechanisms.
-===== PAGE 148 =====
+===== PAGE 149 =====
 Unit5:Programmingandhardwareexperiments.
 ReferenceBooks:
 1. Bentley,JohnP.“Principlesofmeasurementsystems,”Pearsoneducation,2005.
@@ -5912,7 +5919,7 @@ CO2: Explain the academic theories and conceptual frameworks relating to human m
 modern world.
 CO3: Analysethe nature and impact of some of the most important internal, cross-border and
 transnational migrations which have shaped modern and contemporary South Asia
-===== PAGE 149 =====
+===== PAGE 150 =====
 CO4: Evaluate the different methods used for understanding how, why, and when people move from one
 place to another.
 CO5: Examine what tools can be used to narrate, document and curate the lived experience of migrating
@@ -5961,7 +5968,7 @@ technology plays/can play in these processes.
 Preferred Textbooks :
  Ranabir Samaddar: The Postcolonial Age of Migration
  Lucy Mayblin and Joe Turner: Migration Studies and Colonialism
-===== PAGE 150 =====
+===== PAGE 151 =====
  Ian Goldin, Geoffrey Cameron, and Meera Balarajan: Exceptional People: How migration shaped our world
 and will define our future
  Neilesh Bose: South Asian Migrations in Global History: Labour, Law and Wayward Lives
@@ -6007,7 +6014,7 @@ Mid SemExam
 20%
 Quiz-2 7%
 End Sem Exam 35%
-===== PAGE 151 =====
+===== PAGE 152 =====
 Assignments
 (15x2) 30%
 Mapping of Course Outcomes to Program Objectives:
@@ -6047,7 +6054,7 @@ replication, transcription and gene regulation.
 pathways.
 3. Determine the implications of molecular biology in modern applications such as genomics, genetic
 engineering and therapeutic development.
-===== PAGE 152 =====
+===== PAGE 153 =====
 4. Interpret high-throughput experimental data from various molecular biology assays and
 development of gene regulatory networks.
 Course Topics: (# lectures)
@@ -6085,7 +6092,7 @@ Cummins Publishing Co.,
 Grading Scheme:
 Quiz-1: 10%
 Quiz-2: 10%
-===== PAGE 153 =====
+===== PAGE 154 =====
 Midsem: 20%
 Assignments: 20%
 End-semester: 40%
@@ -6125,7 +6132,7 @@ CO-4: Evaluate the dynamic characteristics of biomolecules such as protein, DNA 
 dynamics simulations.
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific Outcomes
 (PSOs) – Course Articulation Matrix
-===== PAGE 154 =====
+===== PAGE 155 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 3 2 1 2 1 1 1 1 1 1 1 3 1 2 1 2
 CO2 2 2 1 2 1 1 1 1 1 1 1 2 1 2 1 2
@@ -6170,7 +6177,7 @@ Name of the Academic Program: B Tech (CSE/ECE), B Tech (CSD, CXD, ECD)
 2. Course Outcomes (COs) (5 to 8 for a 3 or 4 credit course):
 After completion of this course successfully, the students will be able to..
 CO-1 State and prove theorems of group theory relevant to physics
-===== PAGE 155 =====
+===== PAGE 156 =====
 CO-2 Apply group theory in molecular physics
 CO-3 Derive molecular wavefunctions using symmetry behaviour of molecules
 CO-4 Explain molecular properties using symmetry behaviour of molecules
@@ -6212,7 +6219,7 @@ Two Quizzes : 20%
 Mid sem Exam 25%
 Assignments (8) 20%
 Final exam 35%
-===== PAGE 156 =====
+===== PAGE 157 =====
 Title of the Course: Music-Language-Creativity
 Name of the Faculty: Saroja T K
 Course Code: HS1.209
@@ -6251,7 +6258,7 @@ Note: Each Course Outcome (CO) may be mapped with one or more Program Outcomes (
 Write ‘3’ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping
 4. Detailed Syllabus:
 Chapter 1: Basics of musicand Language
-===== PAGE 157 =====
+===== PAGE 158 =====
 a. Notes, semitones, microtones, octave, ornamentations, rhythm, patterns, speeds, linear
 structures.
 b. Basic concepts of Indian music:
@@ -6286,7 +6293,7 @@ The students would be taught a good number of songs that enable them to understa
 creativity in binding music and language together to generate aesthetics. Personal demonstrations and
 you tube videos would be the main resources. Various experiments in music based on creative ideas would
 be discussed. At least one or two lecture demonstrations by experienced artists and professionals.
-===== PAGE 158 =====
+===== PAGE 159 =====
 6. Assessment methods and weightages in brief (4 to 5 sentences):
 …Assignments: 20%
 …Mid term exams: 20%
@@ -6327,7 +6334,7 @@ CO4
 CO5
 Note: Each Course Outcome (CO) may be mapped with one or more Program Outcomes (POs) and PSOs.
 Write ‘3’ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping
-===== PAGE 159 =====
+===== PAGE 160 =====
 4. Detailed Syllabus:
 Unit 1: Workflow of NGS data analysis, Types of reads - single-end, paired-end, mate-pairs
 Sequencing technologies – Illumina, SOLiD, 454 - read lengths, accuracy, biases introduced, etc.
@@ -6364,7 +6371,7 @@ Term paper + Project - 15%,
 Mid semester exams - 20%
 End semester exam - 50%
 -------------------------------------------------------------------------------------------------------------------------------------
-===== PAGE 160 =====
+===== PAGE 161 =====
 Title of the Course : Numerical Algorithms
 Name of the Faculty : Pawan Kumar
 Course Code : CS1.306
@@ -6402,7 +6409,7 @@ ReferenceBooks:
 Teaching-LearningStrategiesinbrief(4to5sentences):
 This course aims to bridge the gap between various linear algebra, calculus concepts, and
 howtheyareimplementedinpracticekeepinginmindnumericalissuesandinstabilityofnumericalschemes.
-===== PAGE 161 =====
+===== PAGE 162 =====
 Lectures will initially introduce the motivations, concepts, definitions alongwith simpler examples. Lectures
 will develop numerical analysistoolstokeeptrack of numerical accuracy of the numerical algorithms learnt.
 Tutorials will be held every week to clarify doubts and to discuss solutions to assignment and exam
@@ -6435,7 +6442,7 @@ CO-5: Discuss satellite imagery applications (ex. Forest, Urban, Agriculture)
 CO-6: Explain the basics of advanced remote sensing technologies
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific Outcomes
 (PSOs) – Course Articulation Matrix
-===== PAGE 162 =====
+===== PAGE 163 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 1 1 2 1 2 1 1 1 1 1 1 1 2 2 2 2
 CO2 2 1 2 2 2 2 2 2 2 1 2 2 3 2 2 2
@@ -6466,7 +6473,7 @@ evaluation of course project implemented with open data and tools.
 6. Assessment methods and weightages in brief:
 1. Assignments [written, lab and presentations] - (30%)
 2. Theory [Mid exams-2] - (20%)
-===== PAGE 163 =====
+===== PAGE 164 =====
 3. Project - (35%)
 4. End Semester Exam in Theory - (15%)
 Title of the Course : Optimization Methods
@@ -6511,7 +6518,7 @@ http://www.ee.ucla.edu/~vandenbe/103/reader.pdf).
 3. Edwin K. P. Chong, Stanislaw H. Żak, Introduction to Optimization, Fourth Edition, Wiley-Interscience
 Series in Discrete Mathematics and Optimization, John Wiley & Sons.
 REFERENCE BOOKS:
-===== PAGE 164 =====
+===== PAGE 165 =====
 1. M T Heath, ``Scientific Computing'', TMH (Most of First six chapters)
 2. C H Papadimitriou and K Steiglitz,Combinatorial Optimization: Algorithms andComplexity'' (Most of First
 seven chapters), Dover.
@@ -6540,7 +6547,7 @@ End Sem Exam 20%
 Assignments 25%
 Term Paper/Project 10%
 Scribe 5%
-===== PAGE 165 =====
+===== PAGE 166 =====
 Title of the Course : Organic Chemistry
 Name of the Faculty : Prabhakar Bhimalapuram
 Name of the Academic Program : CND
@@ -6585,7 +6592,7 @@ Electrocyclic reactions, Cycloadditions, Sigmatropic rearrangements and Group tr
 Important name reactions involving rearrangements Functional group wise reactions Conversions and
 Identifications.
 5. Teaching-Learning Strategies in brief (4 to 5 sentences):
-===== PAGE 166 =====
+===== PAGE 167 =====
 The objective of the course is to familiarize the CND students with basic concepts of organic reaction
 mechanisms. Since organic reactions are wide spread in natural biological systems as well as their
 applications in various industries, understanding the mechanisms is crucial. The course would provide the
@@ -6630,7 +6637,7 @@ Module2:(2lectures)
 ● ContinuoustimeMarkovchains
 Module3 : Elementary Queues(2lectures)
 ● M/M/1queue
-===== PAGE 167 =====
+===== PAGE 168 =====
 ● Lossqueues
 ● Little'slawandPASTAproperty
 Module4;Server-farmsandnetworks(3lectures)
@@ -6673,7 +6680,7 @@ CO
 CO5 3 3 3 2 1 1 2 1 1 1 1 2 3 2 3 3
 C06 3 3 3 2 2 1 2 1 1 1 1 2 3 2 3 3
 Teaching-LearningStrategiesinbrief(4-5sentences):
-===== PAGE 168 =====
+===== PAGE 169 =====
 ● Thecourseisplannedto beafinebalancebetweentheoryandpractice.
 ● Traditionally,thiscoursehasbeenatheoryintensivecoursewithlittleemphasisonpracticala
 pplications.Wewillhoweverflipthisaround.
@@ -6715,7 +6722,7 @@ CO4 3 2 1 1 2 2
 CO5 3 3 1 1 1 2
 CO6 3 2 1 1 2 1
 4. Detailed Syllabus:
-===== PAGE 169 =====
+===== PAGE 170 =====
 Unit 1: Introduction to soft condensed matter
 Unit 2: Phase space probability density functions (PDFs) and their time evolution, Liouville equation
 and Liouville theorem
@@ -6762,7 +6769,7 @@ CO-5 Analyse protocols for various system security objectives using cryptographi
 CO-6 Evaluate the role of different security mechanisms like passwords, access control mechanisms,
 firewalls, etc.
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific
-===== PAGE 170 =====
+===== PAGE 171 =====
 Outcomes (PSOs) – Course Articulation Matrix
 4.
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
@@ -6802,7 +6809,7 @@ fundamental course, it requires critical thinking and active learning by the stu
 Assignments 30 marks
 Mid Semester Examination 30 marks
 End Semester Examination 40 marks
-===== PAGE 171 =====
+===== PAGE 172 =====
 Title of the Course : Product Design Workshop
 Faculty Name : Prakash Yalla + Raghu Reddy
 Course Code : PD1.411
@@ -6848,7 +6855,7 @@ needs e.g. How could the everyday object manifest in the context of say r a Park
 Part 3: Embedding Intelligence:
 In this module students are taught how to capture physical world information and how to embed smarts in
 a seamless manner into the physical system. This module brings into focus the behavior of software
-===== PAGE 172 =====
+===== PAGE 173 =====
 systems while engaging with real world parameters.
 Part4: Putting it all Together: Final project
 This part of the course assembles all the learning in the form of a end to end system/object that students
@@ -6889,7 +6896,7 @@ involved in the lifecycle of a product, including the unique characteristics and
 each stage. They will learn how to accurately identify and differentiate these stages, allowing them to
 effectively strategize and mitigate risks at every step of the lifecycle. By mastering the ability to adapt to
 changes, manage product development across stages, and prepare for seamless transitions, participants
-===== PAGE 173 =====
+===== PAGE 174 =====
 will develop the expertise needed to navigate the complexities of the product lifecycle.
 Course Outcomes
 1. Understand and Identify Product Lifecycle Stages: Students will gain a clear understanding of what a
@@ -6922,7 +6929,7 @@ CO3 2 2 2 1 3 3 2 2 3 3 2 2 3 2
 CO4 2 2 2 3 2 2 2 1 3 3 2 3 3 3
 CO5 3 3 2 2 3 2 1 3 3 2 2 2 3
 CO6 1 2 2 1 3 3 2 2 3 3 3 3 3 2
-===== PAGE 174 =====
+===== PAGE 175 =====
 Proposed Course Outline
 Week 1 - Introduction to Product Lifecycle Management (PLM)
 Learning Objectives
@@ -6951,7 +6958,7 @@ Topics Covered
 Assessments
 • Written submission identifying and describing the stages of a product's lifecycle using real or
 hypothetical products (Understanding, Applying)
-===== PAGE 175 =====
+===== PAGE 176 =====
 Instructional Methodology
 • Lecture with presentation
 Learning Activities
@@ -6988,7 +6995,7 @@ Topics Covered
 • Marketing strategy for Maturity stage: Brand loyalty, market segmentation
 • Customer Engagement strategy for Maturity stage: Customer retention programs, personalized
 customer experiences
-===== PAGE 176 =====
+===== PAGE 177 =====
 • Product strategy for Decline stage: Discontinuation, pivoting
 • Marketing strategy for Decline stage: Retention, clearance
 • Customer Engagement strategy for Decline stage: Support and services, managing customer
@@ -7024,7 +7031,7 @@ Learning Objectives
 • Apply this understanding to create a product development plan for a hypothetical product.
 Topics Covered
 • Product development in the Introduction stage: Ideation, prototyping, testing
-===== PAGE 177 =====
+===== PAGE 178 =====
 • Product development in the Growth stage: Scaling, quality assurance
 • Product development in the Maturity stage: Incremental improvements, cost reduction
 • Product development in the Decline stage: Maintenance, end-of-life planning
@@ -7059,7 +7066,7 @@ Topics Covered
 dealing with production processes
 • Understanding PLM in the service industry: Lifecycle management for services, dealing with service
 delivery processes
-===== PAGE 178 =====
+===== PAGE 179 =====
 • Comparison of PLM implementation in manufacturing vs services: Similarities, differences, and
 potential cross-industry learnings
 Assessments
@@ -7093,7 +7100,7 @@ Topics Covered
 • Data collection in PLM: Methods and best practices
 • Data analysis in PLM: Turning data into insights
 • Data-driven decision making in PLM: Case studies and exercises
-===== PAGE 179 =====
+===== PAGE 180 =====
 Assessments
 • Individual assignment: Develop a data collection and analysis plan for a hypothetical product
 (Understanding, Creating)
@@ -7129,7 +7136,7 @@ Topics Covered
 • Current technology in PLM: PLM software, automation, AI in PLM
 • Trends in PLM: Sustainability, servitization, customer-centric PLM
 • Impact of technology and trends on PLM: Case studies and exercises
-===== PAGE 180 =====
+===== PAGE 181 =====
 Assessments
 • Report submission: Assess their understanding of the impact of tech and current trends on PLM for
 a specific industry. (A choice of 2-3 industries will be provided.) (Understanding, Analyzing)
@@ -7164,7 +7171,7 @@ Assessments
 • Final Exams –Q&A or Case Studies Based
 Instructional Methodology
 • N/A
-===== PAGE 181 =====
+===== PAGE 182 =====
 Learning Activities
 • N/A
 Title of the Course : Questions of Crime and Punishment in Literature
@@ -7210,7 +7217,7 @@ th
 Co, 2019.
 E-book Links : –
 Grading Plan :
-===== PAGE 182 =====
+===== PAGE 183 =====
 Type of Evaluation Weightage (in %)
 Quiz-1 (3-5 questions; answers of
 20%
@@ -7246,7 +7253,7 @@ and 4th Year students
 Course Outcomes :
 On successful completion of this course, students will be able to
 1. critically interpret, analyze, and appreciate Russian literature (and by extension, other kinds of texts
-===== PAGE 183 =====
+===== PAGE 184 =====
 and narratives as well) and its contributions to art and thought of the modern world;
 2. examine and discuss the literary merit of creative texts beyond casual impressions or value
 judgements, acquiring – in the process – fundamental skills in oral and written communication;
@@ -7290,7 +7297,7 @@ To do so, it will cover the following topics:
 1. Defining the Literary, Socio-Historical, and Global Context of Nineteenth-Century Russian Literature:
 the Russian Empire; the defeat of Napoleonic France in 1812; the Decembrist revolt of 1825; the court
 and country; the Crimean War of 1854-5; the annexation of the Caucasus; relations
-===== PAGE 184 =====
+===== PAGE 185 =====
 with the Ottomans, Persians, and the Chinese; urbanization and industrialization; 1861 Emancipation of
 the serfs; Nihilism and other political and intellectual developments.
 2. Mapping and Examining the Forms and Concerns of the Russian Short Story across the Nineteenth-
@@ -7329,7 +7336,7 @@ Introduction to a Culture (1996).
 Grading Plan :
 Type of Evaluation Weightage (in %)
 Quizzes 20% (2 x 10%)
-===== PAGE 185 =====
+===== PAGE 186 =====
 In-Class Writing
 20% (2 x 10%)
 Assignments
@@ -7365,7 +7372,7 @@ Semester, Year : Spring 2027
 Name of the Program : B.Tech in Computer Science and M.S. in Computing and Human Sciences by
 Research
 Pre-Requisites : Thinking and Knowing in the Human Sciences One and Two
-===== PAGE 186 =====
+===== PAGE 187 =====
 Course Outcomes :
 CO1:Identifythe main concepts of research method, and of methodology, in the human sciences
 CO2: Explainthe different qualitative and quantitative tools used in human sciences research
@@ -7404,7 +7411,7 @@ abstract, literature review, citation and references, plagiarism, other componen
 Preferred Text Books :
 1. AnolBhattacherjee (2012), Social Science Research: Principles, Methods, Practices, Textbook
 Collection 3. http://scholarcommons.usf.edu/oa_textbooks/3
-===== PAGE 187 =====
+===== PAGE 188 =====
 2. Paul S. Gray, et al (2007), The Research Imagination, Cambridge University Press.
 3. Shawn Graham, et al (2015), Exploring Big Historical Data: The Historian’s Macroscope, Imprerial
 College Press, http://www.themacroscope.org/2.0/
@@ -7449,7 +7456,7 @@ https://www.historians.org/publications-and-directories/perspectives-on-history/
 writing-leads-to-thinking
 27. Giovanni Sartori (1970), “Concept Misinformation in Comparative Politics”, American Political Science
 Review.
-===== PAGE 188 =====
+===== PAGE 189 =====
 28. Andreas Wimmer, Nina Glick Schiller (2003), “Methodological Nationalism, the Social Sciences, and
 the Study of Migration: An Essay in Historical Epistemology”, International Migration Review.
 29. Stephen Kern (2004), Cultural History of Causality : science, murder novels, and systems of thought,
@@ -7483,7 +7490,7 @@ Students will be asked to make presentations for their assignments, and will be 
 three or four for their project.
 Students will be expected to read about 1,500 pages of academic texts, as well as write about 8000 to
 10000 words.
-===== PAGE 189 =====
+===== PAGE 190 =====
 Title of the Course : Responsible & Safe AI Systems
 Name of the Faculty : Ponnurangam Kumaraguru
 Name of the Program : Applicable to all UG, MS & PhD Programs on campus
@@ -7522,7 +7529,7 @@ Module 2: Adversarial Robustness
 • ML Poisoning Attacks like Trojans
 • Implications for current and future AI safety
 • Tutorials + Assignment on implementing adversarial attacks and defenses
-===== PAGE 190 =====
+===== PAGE 191 =====
 Module 3: Transparency
 • Imminent and Long-term potential for transparency techniques
 • Mechanistic Interpretability
@@ -7559,7 +7566,7 @@ Project
 Total 100
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘-’ dash
 mark if not at all relevant).
-===== PAGE 191 =====
+===== PAGE 192 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 3 1 - - - 3 3 - - 3 - 1 3 - - 3
 CO2 3 1 - 1 - 3 - - - 3 - 1 3 - - 3
@@ -7589,7 +7596,7 @@ RELATION TO EXISTING IIIT COURSES:
 1. Fairness, Privacy and Ethics by Prof. Sujit Gujar – Our course is about potentially catastrophic harms
 from modern AI like misuse, deception, toxicity etc. We will not cover fairness, privacy, inequity
 concerns.
-===== PAGE 192 =====
+===== PAGE 193 =====
 2. Values, Ethics and AI by Prof. Shatrunjay Rawat – This course focuses on human values and how
 they should be kept in mind while designing technology like AI. Our course will only explore this in
 the inverse sense, how can we make sure future AIdon’t violate human values.
@@ -7632,7 +7639,7 @@ Unit 1: Classical AI Based Planning and its Limitations
 Unit 2: Sampling Based Kinematic Planners, Trajectory Optimization
 Unit 3: Model Predictive Control and Velocity Obstacles for Dynamic Scenes
 Unit 4: Uncertainty Modelling, Planning under Uncertainty
-===== PAGE 193 =====
+===== PAGE 194 =====
 Reference Books:
 1. Trajectory Planning for Automatic Machines and Robots by Luigi Biagiotti · Claudio Melchiorri
 2. Introduction to Robotics: Mechanics and Control by John J Craig
@@ -7673,7 +7680,7 @@ CO-5: appreciate that biology is very quantitative and how sequence analysis usi
 understanding the evolution, function of genes and proteins
 CO-6: carry out a mini-project to learn how to go from sequence to structure, function and disease
 association
-===== PAGE 194 =====
+===== PAGE 195 =====
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific Outcomes
 (PSOs) – Course Articulation Matrix
 FortheFirst Half ( Computing in Sciences ):
@@ -7712,7 +7719,7 @@ Unit 3: Genetics: Mendelian Genetics – Genetic Disorders, Mendelian Inheritanc
 Inheritance, Clinical Perspective
 Unit 4:Macromolecules: DNA, Proteins – Structure, Function, Analysis, Carbohydrates – Features,
 Structure, Metabolism, Kreb cycle
-===== PAGE 195 =====
+===== PAGE 196 =====
 Unit 5:Biological data analysis: Biological Data – sequence, structure, expression, etc., Sequence Data
 Analysis – alignment, database search, phylogeny, Applications
 Reference Books:
@@ -7754,7 +7761,7 @@ CO1
 CO2
 2 1 2 2 2 2 1 2 1 3 1 2 2 2 2 1
 CO3
-===== PAGE 196 =====
+===== PAGE 197 =====
 Note: Each Course Outcome (CO) may be mapped with one or more Program Outcomes (POs) and PSOs.
 Write ‘3’ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping
 4. Detailed Syllabus:
@@ -7796,7 +7803,7 @@ Research
 the CHD program); or Intro to Sociology, Intro to Politics, Intro to Philosophy.
 2. Course Outcomes (COs)
 After completion of this course successfully, the students will be able to:
-===== PAGE 197 =====
+===== PAGE 198 =====
 CO-1:
 Students will have a working knowledge of the key methodological and theoretical frameworks,key
 debates and contributions of scholarswithin STS.
@@ -7841,7 +7848,7 @@ Unit 4:
 Technological determinism and its debates with Social Construction of Technology: Introduction to the
 ideas of David Noble, Langdon Winner, Robert Heilbroner, David Harvey, Nathan Rosenberg.
 Unit 5:
-===== PAGE 198 =====
+===== PAGE 199 =====
 Digital Technologies in society: Discussion of recent research and case studies related to digital technologies.
 Reference Books:
 Harry M Collins and Trevor Pinch, The Golem: What You Should Know About Science (Cambridge: Cambridge
@@ -7887,7 +7894,7 @@ Students must have taken Intro to Software Systems, Design and Analysis of Softw
 courses
 2.Course Outcomes (COs) (5 to 8 for a 3 or 4 credit course):
 After completion of this course successfully, the students will be able to…
-===== PAGE 199 =====
+===== PAGE 200 =====
 CO-1: Demonstrate familiarity with various process models, design and code smells, design patterns,
 architecture patterns and the characteristics of good software architectures
 CO-2 Apply principles of low-level design, sub-system design and analyze the designs for good Software
@@ -7929,7 +7936,7 @@ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for
 Unit 1: Overview of the Software Development Lifecycle, AI-Augmented SDLC and Introduction to
 Modeling
 Unit 2: Technical debt and Smells; Metrics and Measurement; Refactoring and how AI can aid!
-===== PAGE 200 =====
+===== PAGE 201 =====
 Unit 3: Design Principles and Classification of Patterns
 o Structural patterns: Adapter, Composite
 o Behavioral patterns: Observer, Command, Memento, Strategy, Chain of Responsibility
@@ -7970,7 +7977,7 @@ P - Practical hours)
 Semester, Year : Spring 2027
 Name of the Program : Open to All Programs on Campus at UG, PG/PhD Level
 Pre-Requisites : Basic understanding of Locational Data and Computing – Any UG3,
-===== PAGE 201 =====
+===== PAGE 202 =====
 UG4, M.Tech., MS, and Ph.D. student should be able to take it.
 Prior course work in Spatial Informatics may help.
 Course Outcomes :
@@ -8018,7 +8025,7 @@ Press;2nd edition 2004
 3. Spatial Databases: A Tour. By S. Shekhar and S. Chawla, Prentice Hall, 2003, ISBN
 013-017480-7 .
 4. Selected Research Papers and Articles (will be shared with the topics taught on
-===== PAGE 202 =====
+===== PAGE 203 =====
 thecourse portal)
 Reference Books :
 1. Geographical Data Science and Spatial Data Analysis - An Introduction in R. By Lex
@@ -8056,7 +8063,7 @@ Short Presentation and Discussion led by Student Course
 project on conceptualization and implementationReal
 world applications
 Multi-disciplinary approach
-===== PAGE 203 =====
+===== PAGE 204 =====
 Title of the Course : Speech Signal Processing
 Course Code : EC5.408
 Name of the Faculty : Anil Kumar Vuppala
@@ -8097,7 +8104,7 @@ Unit-5: Applications of speech processing such as speech recognition, speaker re
 synthesis.
 Reference Books:
 1. Introduction to Digital Speech Processing by Lawrence R. Rabiner and Ronald W. Schafer, now
-===== PAGE 204 =====
+===== PAGE 205 =====
 Publishers Inc. Hanover, USA, 2007.
 2. Discrete Time Speech Signal Processing: Principles and Practice-Thomas F. Quateri, Ed., PE, 2004.
 3. Speech Communications Human and Machine by Douglas O Shaughnessy, 2nd Edition, IEEE Press,
@@ -8136,7 +8143,7 @@ CO2 3 3 3 1 1 3 3 1 3
 CO3 3 3 3 1 3 3 1 3
 CO4
 CO5
-===== PAGE 205 =====
+===== PAGE 206 =====
 Note: Each Course Outcome (CO) may be mapped with one or more Program Outcomes (POs) and PSOs.
 Write ‘3’ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping
 4. Detailed Syllabus:
@@ -8172,7 +8179,7 @@ Course Code : CS7.403
 L-T-P : 3:1:0
 Credits 4
 ( L= Lecture hours, T=Tutorial hours, P=Practical hours)
-===== PAGE 206 =====
+===== PAGE 207 =====
 Name of the Academic Program: Btech in CSE and Btech in ECE
 1. Prerequisite Course / Knowledge:
 Basic probability theory
@@ -8212,7 +8219,7 @@ October 2000
 The course involves heavy theory and programming components. The strategy is to first discuss a problem
 statement, introduce an algorithms and work out the details of the algorithm, and then use the algorithm
 to solve the problem. A lot of teaching on black board to discuss theory, large assignments are given for
-===== PAGE 207 =====
+===== PAGE 208 =====
 covering practical aspects and a large project is given mid-way of the course to cover the system building
 aspect.
 6. Assessment methods and weightages in brief (4 to 5 sentences):
@@ -8249,7 +8256,7 @@ and ARPU.
 ● CO4: Develop a comprehensive financial forecast and operational strategy to manage
 cash flow and extend runway.
 4. Course Modules & Session Plan
-===== PAGE 208 =====
+===== PAGE 209 =====
 Sl. Module Optimized Session Topic
 1 M1: Foundations From Business Plan to Operational
 Strategy
@@ -8269,7 +8276,7 @@ NRR, Sales Efficiency)
 9 M4: Financial Management & Financial Modeling for Startups
 Sustainable Operations
 10 Managing Burn, Runway & Cash Flow
-===== PAGE 209 =====
+===== PAGE 210 =====
 Capital Efficiency & Bootstrapping
 11
 Strategies
@@ -8290,7 +8297,7 @@ Part 3: The Ambition & Market (Defining a Unique Space)
 Part 4: The Execution (Making It Happen)
 ● "Playing to Win: How Strategy Really Works" by A.G. Lafley and Roger L. Martin
 ● "Measure What Matters" by John Doerr
-===== PAGE 210 =====
+===== PAGE 211 =====
 6. Grading Plan
 Type of Weightage (in
 Evaluation %)
@@ -8314,7 +8321,7 @@ CO4 1 2 3 2 2 2 2 2 3 3 3 3 3 3
 The course will be delivered on a live, interactive basis. The delivery will involve lectures to introduce
 frameworks, presentations, videos, and class discussions centered on real-world case studies. There will
 be periodic assignments which will enable participants to reflect and respond to situations based on
-===== PAGE 211 =====
+===== PAGE 212 =====
 their learning in the program. The final project will bring all the learnings together, challenging students
 to develop an actionable financial and operational plan for a real-life startup situation.
 Title of the Course : System and Network Security
@@ -8348,7 +8355,7 @@ and the Specter attack; privacy, anonymity, and censorship.
 Preferred Text Books :
 1. J. R. Vacca. "Network and System Security."
 2. B. Menezes. "Network Security and Cryptography."
-===== PAGE 212 =====
+===== PAGE 213 =====
 Reference Books :
 1. W. Stallings. "Cryptography and Network Security: Principles and Practice." Research papers.
 E-book Links :
@@ -8384,7 +8391,7 @@ Pre-Requisites : No prerequisites
 Course Outcomes :
 This course introduces the fundamentals of technology product entrepreneurship. You will learn the process
 of building a technology enterprise in a workshop format. Starting from a technology
-===== PAGE 213 =====
+===== PAGE 214 =====
 idea, mapping the idea to a high-potential commercial opportunity, defining/designing/validating the
 product, figuring out the market avenues & how to sell the product, and planning/managing rapid growth.
 The class will apply the learning to their tech product ideas and create a venture able product & plan; in a
@@ -8420,7 +8427,7 @@ Structure
 E-book Links:
 The Art of the Start by Guy Kawasaki
 1. Demand: Creating What People Love Before They Know They Want It by Adrian J. Slywotzky with
-===== PAGE 214 =====
+===== PAGE 215 =====
 Karl Weber
 2. The Innovator’s Dilemma: The Revolutionary Book That Will Change the Way You Do Business by
 Clayton M. Christensen
@@ -8450,7 +8457,7 @@ CO2 2 3 3 2 2 3 3 3 2 3 2 2 2 3
 CO3 2 3 2 2 3 3 3 2 2 3 3 2 2 2
 CO4 3 3 3 2 2 3 3 2 2 3 3 3 3 2
 Teaching-Learning Strategies in brief (4-5 sentences) :
-===== PAGE 215 =====
+===== PAGE 216 =====
 ● Introduction: Assignment: Create startup website; Vision; Basic Positioning statement;
 ● Creativity & Innovation: Assignment: Based on team’s tech idea considered, list 3 product
 possibilities, applying Idea hexagon framework.
@@ -8489,7 +8496,7 @@ city administrators use these tools and assesses outcomes of digitalization on u
 citizenship.
 The course is ideal for students interested in understanding contemporary issues of urbanization and working
 at the intersection of governance and digitalization.
-===== PAGE 216 =====
+===== PAGE 217 =====
 Course Outcomes :
 CO 1: Identify key concerns of urbanization
 CO 2: Compare and categorize public policies towards digital urban governance
@@ -8527,7 +8534,7 @@ transform cities.
 4.1 Digital literacy, the digital divide and democracy
 4.2 Services, safety and surveillance
 4.3 Sustainable development of cities
-===== PAGE 217 =====
+===== PAGE 218 =====
 Reference Books :
 • Ash, James, Rob Kitchin, and Agnieszka Leszczynski. 2018. Digital Geographies. London: Sage.
 • Baud, Isa, and J. de Wit, eds. 2008. New Forms of Urban Governance in India. New Delhi: Sage.
@@ -8563,7 +8570,7 @@ CO4 2 2 2 3 2 3 2 2 1 2 1 2 3 3 3 3
 CO5 3 3 3 3 3 3 2 2 3 2 1 3 3 3 3 3
 Teaching-Learning Strategies in brief (4-5 sentences):
 The course will be taught by using global case studies to compare and contrast varying elements of
-===== PAGE 218 =====
+===== PAGE 219 =====
 urbanization. In addition, students will have to spend some of their practical hours doing field visits in
 Hyderabad to get a hands-on understanding of local urban issues. Guest lecturers from companies such as
 Vassar Labs, Pixelvide, startups at T-Hub and representatives from Hyderabad and Telangana governments
@@ -8604,7 +8611,7 @@ https://doi.org/10.1017/9781108670203
 Reference Books :
 1. Information Theoretic Security, Foundations and Trends in Communications and
 Information Theory Vol. 5, 2009, Y. Liang, H. V. Poor and S. Shamai (Shitz) DOI:
-===== PAGE 219 =====
+===== PAGE 220 =====
 10.1561/0100000036
 2. Ilan Shomorony and Reinhard Heckel (2022), "Information-Theoretic Foundations of
 DNA Data Storage", Foundations and Trends® in Communications and Information
@@ -8644,7 +8651,7 @@ Term Paper
 Other Evaluation
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest,
 or a ‘-’ dash mark if not at all relevant). Program outcomes are posted at
-===== PAGE 220 =====
+===== PAGE 221 =====
 https://intranet.iiit.ac.in/offices/static/files/PEOs%2CPOs%26PSOs-ofAllProgrammes-Jan
 2023.pdf
 P P P P P P P P P PS PS PS PS
@@ -8682,7 +8689,7 @@ scale
 • CO-4 Explain the large-scale structure of the universe, including the essential evolutionary stages,
 like the inflationary stage, hot big-bang stage, nucleosynthesis, recombination, etc.
 • CO-5Recognize how physics at vastly different scales come together to shape the present universe
-===== PAGE 221 =====
+===== PAGE 222 =====
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific
 Outcomes (PSOs) – Course Articulation Matrix
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
@@ -8720,7 +8727,7 @@ Unit-3: Slow and big
 Reference Books:
 1. Introduction to Quantum Mechanics by David J Griffiths
 2. Introduction to Elementary Particles by David J Griffiths
-===== PAGE 222 =====
+===== PAGE 223 =====
 3. Dynamical Processes on Complex Networks by Alain Barrat, Marc Barthelemy, Alessandro Vespignani
 4. Introduction to Computational Physics, Lecture of Prof. H. J. Herrmann
 5. Introduction to Cosmology by Andrew Liddle
@@ -8755,7 +8762,7 @@ CO5
 Note: Each Course Outcome (CO) may be mapped with one or more Program Outcomes (POs) and PSOs.
 Write ‘3’ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping
 4. Detailed Syllabus:
-===== PAGE 223 =====
+===== PAGE 224 =====
 Unit 1: 1. Thermodynamic space, system and surroundings, variable, function, Thermodynamic process and
 energy transaction: Work, Heat; Walls: Diathermal, Adiabatic, (im)permeable 1L
 2. Properties of Gases: Perfect and real: 1L
@@ -8792,7 +8799,7 @@ Name of the Academic Program: CHD
 1. Prerequisite Course / Knowledge: Nil
 2. Course Outcomes (COs)
 After completion of this course successfully students will be able to:
-===== PAGE 224 =====
+===== PAGE 225 =====
 CO1: Explainthe basics of philosophical discourse and develop interpretative skills
 CO2: Demonstrate knowledge of conceptual challenges involved in philosophical analysis
 CO3: Discuss philosophical questions about the nature of thought, knowledge and understanding
@@ -8829,7 +8836,7 @@ Methods. Wiley-Blackwell.
 W.W. Norton and Co.
 4) Williamson, T. 2018. Doing Philosophy: From Common Curiosity to Logical Reasoning. Oxford University
 Press.
-===== PAGE 225 =====
+===== PAGE 226 =====
 Section B: Literature
 PREFERRED TEXT BOOKS FOR SECTION B
 Unit 1. Dickens, Charles. A Tale of two Cities. 1859.
@@ -8865,7 +8872,7 @@ Students are assessed for abilities like logically dissecting issues, questionin
 distinctions, and bringing out nuances. In assignments and exams, students are expected to demonstrate
 these abilities by presenting their views clearly, assessing competing positions systematically, anticipating
 possible objections to a reasoned conclusion and composing cogent responses to those objections. The
-===== PAGE 226 =====
+===== PAGE 227 =====
 assessment components and their weightages are as follows. Assignments: 35%, Essay 10%, and class
 participation: 10%.?
 Section A: Literature
@@ -8905,7 +8912,7 @@ Module 2: (5 lectures)
 ● Bellman Optimality Criteria
 ● Value Iteration & Policy Iteration
 ● Average cost criteria
-===== PAGE 227 =====
+===== PAGE 228 =====
 Module 3; (6 lectures)
 ● Introduction to RL
 ● Monte Carlo methods
@@ -8949,7 +8956,7 @@ mark if not at all relevant). Program outcomes are posted at
 PO PO PO PO PO1 PO1 PO1 PS PS PS PS
 PO1 PO2 PO3 PO5 PO7
 4 6 8 9 0 1 2 O1 O2 O3 O4
-===== PAGE 228 =====
+===== PAGE 229 =====
 CO1 3 3 3 2 2 2 - - 2 1 1 2 3 2 2 3
 CO2 3 3 3 2 2 2 - - 2 1 1 2 3 2 2 3
 CO3 3 3 3 2 2 2 - - 2 1 1 2 3 2 3 3
@@ -8990,7 +8997,7 @@ CO2 3 2 1 1 1 1 1 1 2 1 1 2 - 3 - -
 CO3 3 2 2 1 1 1 1 1 2 1 1 2 - 3 - -
 CO4 3 2 2 1 1 2 1 1 2 1 1 2 - 3 - -
 CO5 2 3 2 2 1 2 2 1 2 1 1 3 - 3 - -
-===== PAGE 229 =====
+===== PAGE 230 =====
 CO6 2 3 3 3 2 2 2 1 3 2 2 3 - 3 - -
 Each Course Outcome (CO) may be mapped with one or more Program Outcomes (POs). Write ‘3’ in the
 box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping
@@ -9014,7 +9021,7 @@ Assessment methods and weightages in brief (4 to 5 sentences):
 Quiz 20%
 Assignments 30%
 Project 50%
-===== PAGE 230 =====
+===== PAGE 231 =====
 Title of the Course : User Interaction and Usability of Digital Products
 Faculty : Raman Saxena
 Course Code : CS5.401
@@ -9060,7 +9067,7 @@ products and services amongst the targeted user group.
 LO-4: Demonstrate the ability and skills for Information and Data Visualization, Information Architecture,
 Interaction Models, User Interface Elements, Wireframes and Rapid Prototyping and to articulate new
 trends in HCI/UX and UI - including AI Influence on UI/UX, Conversational UI or chatbot interfaces
-===== PAGE 231 =====
+===== PAGE 232 =====
 LO-5: Demonstrate good understanding of software usability, usability matrix and skills to conduct usability
 evaluationsincluding heuristics reviews, usability testing of the software and digital products along with
 documenting deliverables and communicating course project outcomes
@@ -9099,7 +9106,7 @@ UX, UI andUsability learnings.
 spend around fourto five hours per week on home/field assignments.
 This course will consist of the following units.
 UNIT 1: Introduction to User Experience UNIT 2: Understanding Human-Machine System
-===== PAGE 232 =====
+===== PAGE 233 =====
 • What is User Experience and UX • Understanding Human-Machine System
 Design? • Human-Action Cycle (HAC)
 • How User interact with outside • 7 stages of Human-action cycle
@@ -9146,7 +9153,7 @@ questioner • Project Document/Project Report
 • How to run the usability test? • Submission and Evaluation
 • Test data collection and analysis
 • Identifying usability problems
-===== PAGE 233 =====
+===== PAGE 234 =====
 Reference Books & Case Studies
 1. Human-Computer Interaction in the New Millennium, by Carroll, John
 2. Learn Human-Computer interaction: Solve human problems and focus on rapid prototyping
@@ -9188,7 +9195,7 @@ Faculty Name : Indranil Chakrabarty, Saurabh Todaria
 Course Code : OC3.102
 L-T-P :12-6-0 (Total hours)
 Credits 2
-===== PAGE 234 =====
+===== PAGE 235 =====
 (L= Lecture hours, T=Tutorial hours, P=Practical hours)
 Name of the Academic Program: B. Tech. in ECE, BTech in CSE
 1. Prerequisite Course / Knowledge: -NIL-
@@ -9231,148 +9238,265 @@ difference are also organised for the batch.
 6.Assessment methods and weightages in brief (4 to 5 sentences):
 This is a Pass/Fail course. The assessment methods include submissions of assignments and term papers.
 Critical thinking is expected from watching relevant short films or by reading assigned books. The
-===== PAGE 235 =====
+===== PAGE 236 =====
 classroom participation is also taken into consideration for evaluation. There are a
 few community-based activities and projects also. Participation in them is also
 important.
 ----------------------------------------------------------------------------------------------------------------------------------------
-Title of the Course : Gutenberg Parenthesis
+Title of the Course : The Gutenberg Parenthesis
 Faculty Name : Aniket Alam
 Course Code : HS3.304
 Credits : 4
-L - T - P : 3 – 1 – 0
+L - T - P : 3 – 0 – 0
 Semester, Year : Spring 2027
 Name of the Program : B.Tech in Computer Science and Engineering
-Pre-Requisites : BTech Students: Passed Intro to Human Sciences, and One
-other HSS elective; CHD 3rd and 4th Year students.
+Pre-Requisites : BTech Students: Passed Intro to Human Sciences; CHD:
+Passed TKHS 1,2, and 3.
+Technologies are not simply tools that human beings invent and use;
+they shape how we work and think, how we communicate, the very
+organisation of society. This course explores this relationship through
+the history of communication and information technologies, from oral
+ones to the technology of script, of print and finally of digital modes. It
+uses the printing revolution as a central historical example to examine
+how a particular technology can transform not just the ways in which
+information is produced and circulated, but also the world at large.
 Course Outcomes:
-After completion of this course successfully students will be able to:
+After completion of this course, students will be able to:
 CO1: Define the concept of Orality, Literacy, and Textuality.
-CO2:Describe the features of Oral Societies and Literate Societies.
-CO3:Explain the importance of Print Technology in historical transformation and the
+CO2: Describe the features of Oral Societies and Literate Societies.
+CO3: Explain the historical importance of Print Technology and the
 concept of the Gutenberg Parenthesis.
-CO4: Analyze the various aspects of the emergence of Capitalism, Enlightenment,
-Modernity in relation to Print Cultures.
-CO5.Evaluate the range of academic theories relating to global historical
-transformations.
-CO6. Develop their own understanding about the role of technology, historical
-change, and emerging futures.
+CO4: Analyse various aspects of Capitalism, Enlightenment, Modernity
+in relation to Print Cultures.
+CO5: Evaluate competing theories about the relationship between
+communication technologies, social organisation and historical change.
+CO6: Develop an independent understanding of the relationship
+between technology, historical change and possible futures.
 Course Topics:
-The Gutenberg Parenthesis refers to the 500 year long period of modernity,
-coterminous with print cultures, within a longer stretch of oral civilisations. This
-parenthesis started with the print revolution in medieval Europe which turned the
-world textual over the next few centuries. The parenthesis is perhaps closing now
-with the emergence of the new, post-textual, orality of the digital age. The idea of
-the Gutenberg Parenthesis suggests that despite its dominance and prestige,
-print-literacy is an exception in the much longer trajectory of human thought,
-whose primacy may be in the process of being restored through digital modes of
-speech and instantaneous ephemeral communication, rather than that based on
-space and time delay.
-This course will study Print Cultures as an interregnum within the larger history of
-oral cultures. It will be organized into the following modules.
-===== PAGE 236 =====
-(1) Orality and Oral Cultures:The structures and features of oral communications.
-How this in turn structures mental categories and thought and thus social
-organization. The specificities of societies based on orality and how scholars
-define these terms. The idea of primary orality.
-(2) Literacy and Textual Cultures: The historical rise of script, literacy and text based
-civilisations. What are the features and consequences of this technology and how
-it restructures society.
-(3) Technology of Print and Print Cultures: The emergence of print technology in Asia
-and Europe and its main product: books. The definition of print culture and its
-historical spread.
-(4) Historical Transformations:The changes in society, economy and politics
-consequent to the spread of print technology and print cultures. The emergence
-of capitalism, colonialism, Enlightenment Rationality and the scientific revolution.
-The linkages between printing and new ways of thinking and communicating. The
-economic, political and cultural effects of mass literacy and education. How the
-world has become textual.
-(5) The New Orality: The emergence of digital technologies and re-emergence of
-orality and instantaneous communications. The new orality as secondary orality
-based on textual foundations. How is this secondary orality changing our ways of
-thinking, of communicating and our social/political structures.
-Preferred Text Books:
-1. Walter J. Ong: Orality and Literacy
-2. Elizabeth Eisenstein: The Printing Revolution in Early Modern Europe
-3. Alfred W. Crosby: The Measure of Reality
-4. Umberto Eco: This Is Not The End Of The Book;
-5. V. Gordon Childe: Man Makes Himself
-Reference Books:
-1. Lucien Febvre, Henri-Jean Martin: The Coming of the Book
-2. Fernand Braudel: Capitalism and Material Life, 1400-1800
-3. Eric Hobsbawm: Industry and Empire.
-4.
-5. Marshal McLuhan: The Gutenberg Galaxy: The Making of Typographical Man
-6. Neil MacGregor: The History of the World in 100 Objects
-7. Ruth Finnegan: Literacy and Orality: Studies in the Technology of communication.
-8. Ruth Finnegan: Oral Poetry – Its Nature, Significance and Social Context.
-9. Elizabeth Eisenstein: Divine Art, Infernal Machine: the Reception of Printing in the
-West from First Impressions to the Sense of Ending.
-10. Umberto Eco: Travels in Hyperreality.
-11. Roger Chartier: The Order of Books: Readers, Authors, and Libraries in Europe
-Between the Fourteenth and Eighteenth Centuries.
-12. David Diringer: The Book Before Printing.
-13. David Diringer: The Alphabet – The Key to the History of Mankind.
-14. Jack Goody: Literacy in Traditional Societies.
-15. Andre Gunder Frank: ReOrient – Global Economy in the Asian Age
-16. Bhavani Raman: Document Raj: Writing and Scribes in Early Colonial India
+The term Gutenberg Parenthesis refers to the roughly 500-year period in
+23
+6
 ===== PAGE 237 =====
-17. A R Venkatachalapathy: The Province of the Book
-18. Krishna Kumar: Politics of Education in Colonial India
-19. Eric Havelock: Communication Arts in the Ancient World.
-20. C. K. Ogden, I. A. Richards: The Meaning of Meaning – A Study of the Influence of
-Language upon Thought and of the Science of Symbolism.
-21. Pierre Maranda, Elli Kongas Maranda: Structural Analysis of Oral Tradition.
-22. Vladimir Propp: Morphology of the Folktale.
-23. Benjamin Stolz, Richard Shannon: Oral Literature and the Formula.
-24. Douglas Boyd, Mary Larson: Oral History and Digital Humanities – Voice, Access,
-and Engagement.
-25. Jan Vansina: Oral Tradition as History.
-26. Max Tegmark:Life 3.0: Being Human in the Age of Artificial Intelligence
-Reference Articles:
-1. Jack Goody and I. Watt: “The Consequences of Literacy” Comparative Studies in
-Society and History.
-2. Thomas Pettitt: “Opening the Gutenberg Parenthesis”
-3. Thomas Pettitt: “Bracketing the Gutenberg Parenthesis”
-4. The Edge: “What is the Most Important Invention in the Past Two Thousand
-Years?”
-5. Franz H. Bauml: “Varieties and Consequences of Medieval Literacy and Illiteracy”
-6. John Miles Foley: “The Traditional Oral Audience”.
-7. John Miles Foley: “Oral Literature – Premises and Problems”
-8. Eric Havelock: “The alphabetization of Homer”
-9. Bronislaw Malinowski: “The problem of meaning in primitive languages”
-Grading Plan :
-Weightage (in
-Type of Evaluation
-%)
-Quiz-1 10%
-Mid SemExam 20%
-Quiz-2 10%
-End Sem Exam 40%
+which print became the dominant technology of communication,
+transforming the way people produced, shared and stored knowledge.
+Before this period, human societies were largely organised around oral
+communication, storytelling and shared memory. Printing technologies
+made texts cheaper, easier to reproduce and widely available, gradually
+making reading and writing central to modern life. The theory of the
+Gutenberg Parenthesis argues that this print-dominated historical
+period may be an interval in a much longer history, where humans are
+primarily oral. Today, digital information technology may be bringing
+about a new kind of orality, based on sound, images and instantaneous
+communication, undermining print. But, unlike traditional oral
+communication, digital communication can also be recorded, stored and
+shared across distances, like print. This course explores these shifts,
+asking how information and communication technologies shape society
+and how social, economic and political changes fostered by it, in turn,
+shape the uses and effects of technology. It is organised into the
+following modules.
+(1) Orality and Oral Cultures: The structures and features of oral
+communications. How this in turn structures mental categories and
+thought and thus social organisation. The specificities of societies based
+on orality and how scholars define these terms. The idea of primary
+orality.
+(2) Writing, Alphabet, and Textual Cultures: The historical rise of script,
+literacy and text-based civilisations. What are the features and
+consequences of this technology and how it restructures society.
+(3) Technology of Print and Print Cultures: The emergence of print
+technology in Asia and Europe and its main product: books. The
+definition of print culture and its historical spread.
+(4) Historical Transformations: The changes in society, economy and
+politics consequent to the spread of print technology and print cultures.
+The emergence of capitalism, colonialism, enlightenment rationality and
+the scientific revolution. The linkages between printing and new ways of
+thinking and communicating. The economic, political and cultural
+effects of mass literacy and education. How the world has become
+textual.
+(5) Print, Colonialism, and India: The arrival of print in India and its
+encounter with existing oral and manuscript cultures; the role of
+missionary and colonial presses; the formation and standardisation of
+modern Indian languages; print, education and the colonial state; the
+relationship between print, language, identity and nationalism.
+23
+7
+===== PAGE 238 =====
+(6) The New Orality: The emergence of digital technologies and re-
+emergence of orality and instantaneous communications. The new
+orality as secondary orality based on textual foundations. How is this
+secondary orality changing our ways of thinking, of communicating and
+our social/political structures.
+READINGS
+Essential Readings
+1. Walter J. Ong, Orality and Literacy: The Technologizing of the Word
+2. Jack Goody, The Logic of Writing and the Organization of Society
+3. Elizabeth Eisenstein, The Printing Revolution in Early Modern Europe
+4. Alfred W. Crosby, The Measure of Reality: Quantification and Western
+Society, 1250–1600
+5. Thomas Pettitt, “Opening the Gutenberg Parenthesis”
+6. Thomas Pettitt, “Bracketing the Gutenberg Parenthesis”
+Reference Readings (some parts will be given)
+Module 1: Orality and Oral Cultures
+1. Walter J. Ong, Orality and Literacy: The Technologizing of the Word
+2. Ruth Finnegan, Literacy and Orality: Studies in the Technology of Communication
+3. Jack Goody, Literacy in Traditional Societies
+4. Jan Vansina, Oral Tradition as History
+5. Eric Havelock, Communication Arts in the Ancient World
+6. G. N. Devy and Geoffrey V. Davis, Orality and Language: Key
+Concepts in Indigenous Studies
+7. John Miles Foley, “The Traditional Oral Audience”
+8. John Miles Foley, “Oral Literature – Premises and Problems”
+9. A. K. Ramanujan, “Who Needs Folklore? The Relevance of Oral
+Traditions to South Asian Studies”
+10. A.K. Ramanujan, “Three Hundred Ramayanas: Five Examples and
+Three Thoughts on Translations”
+11. Jack Goody and Ian Watt, “The Consequences of Literacy”
+Module 2: Writing, Alphabet and Textual Cultures
+1. David Diringer, The Alphabet: A Key to the History of Mankind
+2. Walter J. Ong, Orality and Literacy: The Technologizing of the Word
+3. Eric Havelock, “The Alphabetization of Homer”
+4. Jack Goody, The Logic of Writing and the Organization of Society
+5. Jack Goody, Literacy in Traditional Societies
+6. Franz H. Bauml, “Varieties and Consequences of Medieval Literacy and Illiteracy”
+7. Bronislaw Malinowski, “The Problem of Meaning in Primitive Languages”
+8. Jack Goody and Ian Watt, “The Consequences of Literacy”
+Module 3: Technology of Print and Print Cultures
+1. Lucien Febvre and Henri-Jean Martin, The Coming of the Book: The
+23
+8
+===== PAGE 239 =====
+Impact of Printing 1450–1800
+2. Marshall McLuhan, The Gutenberg Galaxy
+3. Roger Chartier, The Order of Books: Readers, Authors, and Libraries in
+Europe between the Fourteenth and Eighteenth Centuries
+4. Elizabeth Eisenstein, The Printing Revolution in Early Modern Europe
+5. Elizabeth Eisenstein, Divine Art, Infernal Machine: The Reception of
+Printing in the West, from First Impressions to the Sense of an Ending
+6. Andrew Pettegree and Arthur der Weduwen, The Library: A Fragile History
+7. Robert Darnton, The Great Cat Massacre and Other Episodes in French Cultural History
+8. Jack Goody and Ian Watt, “The Consequences of Literacy”
+Module 4: Historical Transformations
+1. Alfred W. Crosby, The Measure of Reality: Quantification and Western
+Society, 1250–1600
+2. Fernand Braudel, Capitalism and Material Life, 1400–1800
+3. Elizabeth Eisenstein, The Printing Revolution in Early Modern Europe
+4. Karl Polanyi, The Great Transformation
+5. Eric Hobsbawm, Industry and Empire
+6. Ernest Gellner, Nations and Nationalism
+7. Benedict Anderson, Imagined Communities: Reflections on the
+Origin and Spread of Nationalism
+8. Michael Adas, Machines as the Measure of Men
+9. Vanessa Ogle, The Global Transformation of Time
+10. Marshall McLuhan, The Gutenberg Galaxy
+Module 5: Print, Colonialism and India
+1. Ulrike Stark, The Empire of Books: The Naval Kishore Press and the
+Diffusion of the Printed Word in Colonial India
+2. Peggy Mohan, Father Tongue, Motherland: The Birth of Language in South Asia
+3. Sheldon Pollock, ed., Literary Cultures in History: Reconstructions from South Asia
+4. A. R. Venkatachalapathy, The Province of the Book: Scholars, Scribes,
+and Scribblers in Colonial Tamil Nadu
+5. C. A. Bayly, Empire and Information: Intelligence Gathering and Social
+Communication in India, 1780–1870
+6. Krishna Kumar, Politics of Education in Colonial India
+7. Alok Rai, Hindi Nationalism
+8. Prachi Deshpande, Scripts of Power: Writing, Language Practices, and
+Cultural History in Western India
+9. Tapati Bharadwaj, A Beginner’s Guide to the Early Realm of Colonial Print Culture in India
+10. Tyler Williams, “‘If the Whole World Were Paper…’: A History of
+Writing in the North Indian Vernacular”
+11. Bernard Cohn, “The Command of Language and the Language of Command”
+12. A. K. Ramanujan, “Who Needs Folklore? The Relevance of Oral
+Traditions to South Asian Studies”
+23
+9
+===== PAGE 240 =====
+Module 6: The New Orality and Closing of the Gutenberg Parenthesis
+1. Thomas Pettitt, “Opening the Gutenberg Parenthesis”
+2. Thomas Pettitt, “Bracketing the Gutenberg Parenthesis”
+3. Jeff Jarvis, The Gutenberg Parenthesis: The Age of Print and Its Lessons
+for the Age of the Internet
+4. Walter J. Ong, Language as Hermeneutic: A Primer on the Word and Digitization
+5. Cecilia Cutler, May Ahmar and Soubeika Bahri, Digital Orality:
+Vernacular Writing in Online Spaces
+6. Marshall McLuhan, The Gutenberg Galaxy
+7. Umberto Eco, Jean-Claude Carrière, This Is Not the End of the Book
+8. Douglas Boyd and Mary Larson, Oral History and Digital Humanities:
+Voice, Access, and Engagement
+Reference Articles / Primary Sources
+1. Thomas Pettitt, “Opening the Gutenberg Parenthesis”
+2. Thomas Pettitt, “Bracketing the Gutenberg Parenthesis”
+3. “What is the Most Important Invention in the Past Two Thousand Years?” — The Edge
+4. Macaulay, “Minute on Indian Education”
+5. Selected early Indian newspapers and printed texts
+6. Selected colonial educational and linguistic documents
+Grading Plan:
+Type of Weightage (in %)
+Evaluation
+Quiz-1
+10%
+Mid Sem Exam
 20%
-Project
+Quiz-2 10%
+End Sem Exam 30%
+Surprise Tests, group
+30%
+work, micro-projects
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—
 Medium, 3 – Highest, or a ‘-’ dash mark if not at all relevant).
-===== PAGE 238 =====
+24
+0
+===== PAGE 241 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 - - 1 2 1 3 2 3 2 1 - 3 - 2 1 3
 CO2 - - 1 1 1 2 2 2 2 1 - 3 - 1 1 2
-CO3 1 - 1 2 1 3 3 3 1 1 - 3 - 2 1 3
-CO4 - - 1 2 1 3 3 3 2 1 1 3 - 1 2 2
-CO5 - - 1 1 1 3 2 2 1 1 1 3 - 1 2 3
-CO6 1 1 3 2 2 3 3 3 2 2 1 3 - 2 3 3
+1 - 1 2 1 3 3 3 1 1 - 3 - 2 1 3
+CO3
+- - 1 2 1 3 3 3 2 1 1 3 - 1 2 2
+CO4
+- - 1 1 1 3 2 2 1 1 1 3 - 1 2 3
+CO5
+1 1 3 2 2 3 3 3 2 2 1 3 - 2 3 3
+CO6
 Teaching-Learning Strategies in brief (4-5 sentences) :
-The course will be based on classroom lectures and will require intensive
-reading and writing. On an average, each student will be required to read
-between 1,000 to 1,500 pages of books and articles and submit written work
-between 6,000 to 8,000 words, cumulatively.
-In each class some select students will be given a small topic from the next
-class to read up on, and they will be expected to initiate discussions around
-these.
-Pictures, Extracts from primary sources, audio and video resources will be
-used to illustrate the points being taught.
-The project will focus on training students to develop their own ideas, and
-apply computer science tools, to the topic given.
+The course will be based on classroom lectures and will require intensive reading and
+writing. On an average, each student will be required to read between 1,000 to 1,500
+pages of books and articles and cumulatively write between 7,000 to 10,000 words
+over all assessments.
+In each class some select students will be given a small topic from the next class to
+read up on, and they will be expected to initiate discussions around these.
+Pictures, Extracts from primary sources, audio and video resources will be used to
+illustrate the points being taught.
+Classroom discussions, short individual and group exercises, and micro-projects will
+be used to help students engage actively with the concepts and historical examples
+discussed in class.
+Course Policy on Use of Artificial Intelligence
+Artificial intelligence is itself part of the technological transformations examined in
+this course. Students are therefore encouraged to think critically about AI as an object
+of study and may use AI tools in limited and appropriate ways in their coursework.
+AI tools may be used for brainstorming, generating questions, exploring alternative
+explanations, language editing, translation, and obtaining preliminary suggestions for
+further reading or investigation. Students may also use AI to experiment with different
+forms of communication as part of class exercises and projects, where such use is explicitly
+relevant to the assignment.
+However, AI-generated text must not substitute for the student's own reading, thinking,
+analysis or writing. Students are expected to engage directly with the assigned readings
+and class material and to develop their own arguments. Submitting AI-generated writing,
+analysis or answers as one's own work, without substantial intellectual engagement and
+without disclosure where required, will be treated as academic misconduct.
+Students should be aware that AI systems can produce inaccurate information, fabricate2d4
+1
+===== PAGE 242 =====
+references, misleading interpretations and historically anachronistic claims. Any
+information, quotation or reference obtained through an AI system must therefore be
+independently verified before being used in academic work. AI-generated citations should
+never be assumed to be genuine.
+Where AI has been used substantially in an assignment, students may be asked to
+disclose how it was used. The instructor may also ask students to explain, discuss or
+reproduce the reasoning underlying their submitted work.
+The central principle is simple: AI may assist your work, but it cannot replace the
+intellectual work that this course is designed to develop. Since this course examines how
+communication technologies reshape knowledge, thought and social organisation,
+students are also encouraged to reflect critically on what changes when the production of
+language and knowledge itself becomes technologically mediated.
 Title of the Course : Music, Mind, and Technology
 Course Code : CG4.401
 Faculty : Vinoo Alluri
@@ -9390,7 +9514,6 @@ CO-2 understand the role of the individual in musical experiences in
 relation to music experience including music consumption, music industry,
 mental well-being, and critically think about the relationship between
 diverse fields that comprise music cognition such as psychology, music
-===== PAGE 239 =====
 information retrieval, and neuroscience.
 CO-3 understand the relation between physical aspects of sound and
 perceptual processes including sensation and perception
@@ -9402,7 +9525,10 @@ differences thereof (eg: musical expertise, empathy, gender). Analyze brain
 responses to music which includes an interdisciplinary approach combining
 sound- and brain-signal processing, statistical methods, and perceptual
 experimentation to analyze experimental data from human neurological
+24
 experiments
+2
+===== PAGE 243 =====
 CO-6 combine knowledge gained from CO-1-4 to formulate own research
 idea and go about solving it.
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and
@@ -9430,7 +9556,6 @@ information retrieval
 Unit 6:
 Neuromusicology
 Reference Material:
-===== PAGE 240 =====
 Lecture slides and supplementary reading materials (journal articles, review
 articles) will be uploaded on the course page on Moodle.
 5. Teaching-Learning Strategies inbrief:
@@ -9440,6 +9565,9 @@ Music Cognition and Technology. Students will learn about topics in music
 psychology (from perception to cognition), familiarize yourselves with music
 signal analysis and music information retrieval (MIR), ending with the
 interdisciplinary field of cognitive neurosciences of music (with a focus on
+24
+3
+===== PAGE 244 =====
 functional magnetic resonance imaging (fMRI) studies). Apart from this, the
 course provides an overview of main areas of contemporary research of music
 perception and cognition such as musical preferences and personality, music
@@ -9475,12 +9603,14 @@ Course Code : CS7.504
 L-T-P…… : 3.1.0
 Credits…… : 2
 (L= Lecture hours, T=Tutorial hours, P=Practical hours)
-===== PAGE 241 =====
 Name of the Academic Program B. Tech. in CSE
 1.Prerequisite Course / Knowledge: Course: Statistical Methods in AI,
 Knowledge: Machine learning, probability theory, Complexity Theory and
 Advanced Algorithms
 2.Course Outcomes (COs) (5 to 8 for a 3 or 4 credit course):
+24
+4
+===== PAGE 245 =====
 After completion of this course successfully, the students will be able to
 CO-1 Understand sources of unfairness in AI systems
 CO-2 Demonstrate familiarity with different notions of individual fairness as well
@@ -9512,12 +9642,14 @@ Unit 1: Bias in the data, causality, Individual fairness vs group fairness
 Unit 2: Individual fairness: envy freeness, max-min share, proportionality.
 Algorithms to achieve them such as round robin, cycle elimination, etc.
 Unit 3: Impossibility of fair classifier with perfect calibration
-===== PAGE 242 =====
 Unit 4: Group fairness (equalized odds, disparate impact, accuracy parity,
 predictive parity). Different preprocessing, post processing techniques and over
 all approach to build AI to mitigate discrimination
 Unit 5: Differential Privacy (DP), Need for newer privacy measures, especially
 when federated learning is on rise. Possible attacks even data is anonymized
+24
+5
+===== PAGE 246 =====
 Unit 6: Techniques such as Laplace mechanism, gaussian mechanism, local DP,
 Bayesian DP
 Reference Books:
@@ -9553,8 +9685,10 @@ Reading Assignment 10
 Use Case Development 10
 Scribes 5
 Course Participation 5
-===== PAGE 243 =====
 --------------------------------------------------------------------------------------------------------------------------------------
+24
+6
+===== PAGE 247 =====
 Title of the Course : Environment and Politics in India
 Faculty Name : Radhika Krishnan
 Name of the Academic Program : Humanities Elective offered to UG3/UG4.
@@ -9592,8 +9726,9 @@ significance, as well as the impact of these various expressions on environmenta
 narratives in India.
 3.Mapping of Course Outcomes (COs) with Program Outcomes (POs) and
 Program Specific Outcomes (PSOs) – Course Articulation Matrix
-===== PAGE 244 =====
-Applicable for CSE
+Applicable for CSE 24
+7
+===== PAGE 248 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 2 1 3 3 3 2
 CO2 1 1 3 3 3 2
@@ -9629,9 +9764,11 @@ Movement in the West and its implications for environmentalism in India.
 Environmentalism of the poor.
 Unit 4:
 Environmental Legislation in India: Introduction to Political Ecology. Dynamics of
+24
+8
+===== PAGE 249 =====
 environmental law-making. Identifying various stakeholders, multiple and
 conflicting concerns and their management.
-===== PAGE 245 =====
 Case Studies used include Forest/Wildlife Management in India, Big Dams in India.
 Unit5:
 Various expressions of environmentalism in India: Trade Union and their
@@ -9667,7 +9804,9 @@ Each assignment involves 40-50 pages of intense reading. Students also submit
 one long term paper, which requires them to collect information, read extensively
 and apply concepts discussed in the class.
 6.Assessment methods and weightages in brief (4 to 5 sentences):
-===== PAGE 246 =====
+24
+9
+===== PAGE 250 =====
 Type of Evaluation Weightage (in %)
 12.5%. Questions designed to evaluate
 Mid Sem- Exam
@@ -9700,7 +9839,9 @@ CO-2: Infer the design principles of biological systems
 CO-3: Analyze biological systems by mathematical modelling
 3.Mapping of Course Outcomes (COs) with Program Outcomes (POs) and
 Program Specific Outcomes (PSOs) – Course Articulation Matrix
-===== PAGE 247 =====
+25
+0
+===== PAGE 251 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 3 1 1 1 1 1 3 1 3
 CO1
@@ -9729,16 +9870,18 @@ systems using mathematical modelling. Lectures include solving problems in
 class and participation of students and include discussion on research
 articles. Evaluations test their ability to solve and implement models using
 computers.
+25
+1
+===== PAGE 252 =====
 6.Assessment methods and weightages in brief (4 to 5 sentences):
  Quiz - 20%
  End semester exam – 30%
  Assignments – 30%
  Short project – 20%
-===== PAGE 248 =====
-Title of the Course : Cyber Law and Cybersecurity
+Title of the Course : Cyber Law and Cyber Security
 Faculty/Instructor Name(s) : K.V.K. Santhy, Aakansha Natani, Rohit Negi
 Name of the Program : B.Tech
-Course Code : TBD
+Course Code : OC6. 401
 Credits : 04
 L – T – P : 3-1-0
 (L – Lecture hours, T – Tutorial hours, P Practical hours)
@@ -9763,7 +9906,9 @@ and LLM-based workflows, to analyse cybersecurity policies, map compliance
 requirements to security controls, identify potential gaps, and recommend
 governance and compliance improvements.
 Course Topics
-Module 1: [NALSAR] Foundations of Cyber Law and Legal Framework: Introduction to
+Module 1: [NALSAR] Foundations of Cyber Law and Legal Framework: Introduction to 25
+2
+===== PAGE 253 =====
 cyber law: meaning, scope, evolution and importance; Legal recognition of electronic
 records, electronic signatures and digital contracts; Information Technology Act,
 2000, and its major provisions; Cybercrime and legal liability: hacking, identity theft,
@@ -9775,7 +9920,6 @@ Rules; Consent, data collection, processing, storage and disclosure; Data breach
 cybersecurity obligations and incident reporting; Social media regulation, intermediary
 due diligence and content moderation; Cybersecurity governance, CERT-In and
 organisational compliance; Emerging legal challenges involving artificial intelligence,
-===== PAGE 249 =====
 deepfakes and surveillance.
 Module 3: [NALSAR] Investigation, Digital Evidence and Emerging Issues: Legal
 procedures for reporting and investigating cybercrime; Collection, preservation and
@@ -9808,7 +9952,9 @@ Press, 2010 Link
 2. Cyber Security: Understanding Cyber Crimes, Computer Forensics and
 Legal Perspectives, Sumit Belapure and Nina Godbole, Wiley India Pvt. Ltd.,
 First Edition, 2011 Link
-3. Security in the Digital Age: Social Media Security Threats and
+3. Security in the Digital Age: Social Media Security Threats and 25
+3
+===== PAGE 254 =====
 Vulnerabilities, Henry A. Oliver, CreateSpace Independent Publishing Platform
 Link
 4. Cyber Laws: Intellectual Property & E-Commerce Security, K. Kumar,
@@ -9821,7 +9967,6 @@ Link
 8. Augmenting analyst thinking through human-centered design to
 enable asset management in cybersecurity Link
 9. CERT-In Technical Guidelines on SBOM, QBOM, CBOM, AIBOM, and
-===== PAGE 250 =====
 HBOM
 Link
 10. System and method for cybersecurity risk management Link
@@ -9852,6 +9997,9 @@ The following table is indicative.
 Type of Evaluation Weightage
 (in %)
 Quiz-1 / Assignment -1 (Cyber Law) 20
+25
+4
+===== PAGE 255 =====
 Mid Sem (Cyber Law) 30
 Quiz-2:/ Assignment -2 (Cybersecurity) 10
 End Sem / Project (Cybersecurity) 40
@@ -9863,7 +10011,6 @@ CO 1 2 0 1 0 3 1 3 0 2 0 1 0 0 0 1
 1
 CO 1 2 1 1 0 3 1 3 0 2 0 1 0 0 0 1
 2
-===== PAGE 251 =====
 CO 1 3 2 3 1 3 0 3 1 3 1 1 0 0 0 2
 3
 CO 2 3 2 2 2 2 1 2 1 2 0 2 1 1 2 2
@@ -9889,6 +10036,9 @@ L-T-P : 3-0-0
 (L = Lecture hours, T = Tutorial hours, P = Practical hours)
 CREDITS : 04
 1. Prerequisite: Nil
+25
+5
+===== PAGE 256 =====
 2. Course Outcomes (COs):
 After completion of this course successfully, the students will be able to:
  CO1: identify the difference between argument and rhetoric.
@@ -9901,7 +10051,6 @@ different contexts.
 3. Mapping of Course Outcomes (COs) with Program Outcomes (POs) and
 Program Specific Outcomes (PSOs) – Course Articulation Matrix for CSE and
 ECE
-===== PAGE 252 =====
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11PO12 PS PS PS PS
 O1 O2 O3 O4
 - -
@@ -9929,6 +10078,9 @@ Types of arguments: Deductive, Inductive, and Abductive (Nyāya)
 Mapping an argument: identifying reasons and conclusions
 Fallacies in debate: jalpa (disputation), vitaṇḍā (wrangling) and hetvābhāsa
 (defective reasoning)
+25
+6
+===== PAGE 257 =====
 Unit 3: Epistemology in Indian Philosophy: How Do We Know?
 Sources of knowledge: Pratyakṣa (perception), Anumāna (inference), Śabda
 (verbal testimony), Upamāna (comparison), and Arthāpatti (postulation)
@@ -9945,7 +10097,6 @@ Unit 5: Philosophy of Mind in Classical Indian Philosophy
 Mind and cognition: Manas (Nyāya), Antaḥprakṛti (Sāṃkhya), Citta-vṛtti (Yoga),
 and Antaḥkaraṇa (Vedānta)
 Nature of consciousness: emergent (Cārvāka), adventitious (Nyāya), and self-
-===== PAGE 253 =====
 luminous (Sāṃkhya and Vedānta)
 Perceiving universals: the Buddhist–Naiyāyika debate on perception
 Unit 7: Ethics and Action in Indian Philosophy
@@ -9971,7 +10122,9 @@ Ganeri, Jonardon. Philosophy in Classical India. Motilal Banarasidas
 Ganeri, Jonardon. The Concealed Art of the Soul: Theories of Self and Practices of
 Truth in Indian Ethics and Epistemology. Oxford: Oxford University Press.
 Hiriyanna, M. Essentials of Indian Philosophy. Delhi: Motilal Banarsidass.
-Matilal, Bimal. Ethics and Epics: The Dialogue of Civilization in Indian Philosophy.
+Matilal, Bimal. Ethics and Epics: The Dialogue of Civilization in Indian Philosophy. 25
+7
+===== PAGE 258 =====
 Delhi: Oxford University Press.
 Matilal, Bimal. Moral Dilemmas in the Mahābhārata. Shimla: Indian Institute of
 Advanced Study.
@@ -9993,7 +10146,6 @@ and West 54, no. 3 (2004): 367–382.
 Taber, John, 1990, “The Mīmāṃsā Theory of Self-Recognition,” Philosophy East
 and West, 40(1): 35–57.
 Taber, John, 1992, “What Did Kumārila Bhaṭṭa Mean by Svataḥ Prāmāṇya?”
-===== PAGE 254 =====
 Journal of the American Oriental Society, 112(3–4): 204–221.
 Ganeri, Jonardon, 1999, “Self-Intimation, Memory and Personal Identity,”
 Journal of Indian Philosophy, 27: 469–483.
@@ -10016,7 +10168,9 @@ purpose of philosophical debate is to distinguish bad reasoning from sound
 reasoning without rushing to conclusions. At the same time, these debates will
 help cultivate critical thinking, empathy, and openness toward other points of
 view.
-Towards the end of the course, students will be required to submit a project in
+Towards the end of the course, students will be required to submit a project in 25
+8
+===== PAGE 259 =====
 which they are required to identify and analyze episodes from philosophical
 texts which engage with contemporary concerns such as environment, social
 harmony, and justice.
@@ -10028,7 +10182,6 @@ Mid-term 20
 End term 35
 Project 25
 =================================================================
-===== PAGE 255 =====
 Title of the Course : Thinking Through Design and Use of Artefacts'.
 Faculty Name : Ashwin Jayanti
 Name of the Academic Programs :
@@ -10046,7 +10199,10 @@ perspectives in each of these domains
 CO-3: Understand the significance of normative ethics as it applies to practices
 surrounding technologies.
 CO-4: Evaluate and assess the arguments for technology itself as embodying ethics and
+25
 or technology as an ethical practice.
+9
+===== PAGE 260 =====
 CO-5: Develop and synthesize arguments in the light of the above as well as current
 evidence and attempt to think through frameworks for a normative ethics of
 technological design and use.
@@ -10059,7 +10215,9 @@ CO2 - - 1 - - 3 2 2 - - - 3 - - 1 1
 CO3 - - 1 - - 3 2 2 - 1 - 3 - - 1 1
 CO4 - - 2 1 - 3 3 3 1 2 - 3 - - 1 1
 CO5 - 1 3 3 - 3 3 3 1 2 - 3 - - 1 1
-===== PAGE 256 =====
+26
+0
+===== PAGE 261 =====
 4. Detailed Syllabus:
 Unit I – Introduction to ethics concerning technological artefacts; defining
 ‘technology’; normativity and ontology of technical artefacts;
@@ -10089,8 +10247,9 @@ Microcosm. Techne: Research in Philosophy & Technology, 27(1).
 REFERENCE BOOKS
 Ahmed, S. (2019). What’s the use: On the uses of use. Durham: Duke University Press
 Albrechtslund, A. (2007). Ethics and technology design. Ethics and information
-technology, 9(1), 63-72.
-===== PAGE 257 =====
+technology, 9(1), 63-72. 26
+1
+===== PAGE 262 =====
 Brunton and Nissenbaum. (2015). Obfuscation: A user’s guide for privacy and protest.
 MIT Press.
 Ludlow, P. (1996). High noon on the electronic frontier: Conceptual issues in
@@ -10122,7 +10281,9 @@ Type of Evaluation Weightage (in %)
 Quiz 20
 Pop quiz 20
 Endsem 60
-===== PAGE 258 =====
+26
+2
+===== PAGE 263 =====
 Title of the course: Sustainabe AI: Hardware, Software and Policy Landscape
 Faculty Name : Aakansha Natani, Karthik Vaidhyanathan, Priyesh Shukla
 Name of the Program: B.Tech in Computer Science and Engineering
@@ -10159,8 +10320,9 @@ Union, United States, China), geopolitics of AI Sustainability, policy directive
 United Nations agencies, India's policy landscape, the Global North-South divide
 and policy design dilemmas.
 Suggested Readings-Module 1: Hardware
-Sze, V., Chen, Y.-H., Yang, T.-J., and Emer, J. S. Efficient Processing of Deep Neural
-===== PAGE 259 =====
+Sze, V., Chen, Y.-H., Yang, T.-J., and Emer, J. S. Efficient Processing of Deep Neural 26
+3
+===== PAGE 264 =====
 Networks. Synthesis Lectures on Computer Architecture, Morgan & Claypool,
 2020.
 Hennessy, J. L., and Patterson, D. A. Computer Architecture: A Quantitative
@@ -10192,9 +10354,10 @@ Vaidhyanathan, and Ivano Malavolta. "Generating Energy-Efficient Code via Large-
 Language Models-Where are we now?." In Proceedings of the 2026 IEEE/ACM
 48th International Conference on Software Engineering, pp. 426-439. 2026.
 Jain, Hemang, Shailender Goyal, Divyansh Pandey, and Karthik
-Vaidhyanathan. "Dissecting Transformers: A CLEAR Perspective towards
+Vaidhyanathan. "Dissecting Transformers: A CLEAR Perspective towards 26
+4
 Green AI." EMNLP 2026,
-===== PAGE 260 =====
+===== PAGE 265 =====
 Bhatt, Hiya, Shaunak Biswas, Srinivasan Rakhunathan, and Karthik
 Vaidhyanathan. "HarmonE: A Self-Adaptive Approach to Architecting
 Sustainable MLOps." ECSA 2025
@@ -10225,7 +10388,9 @@ Grading Plan :(The table is only indicative)
 Type of Weight
 Evaluatio age (in
 n %)
-===== PAGE 261 =====
+26
+5
+===== PAGE 266 =====
 Quiz-
 1/Assignm 25%
 ent
@@ -10246,7 +10411,9 @@ Matrix for ECE
 P O1 P O2 P O3 P O4 P O5 P O6 P O7 P O8 P O9 PO 10 PO 11 PO 12
 CO1 1 1 1 2 2 3 3 3 3 2 3 1
 CO2 1 1 1 2 2 3 3 3 3 2 3 1
-===== PAGE 262 =====
+26
+6
+===== PAGE 267 =====
 CO3 1 1 1 2 2 3 3 3 3 2 3 1
 Teaching-Learning Strategies in brief (4-5 sentences) :
 The course will be based on classroom lectures and in-class discussions of assigned
@@ -10283,9 +10450,11 @@ through the application of these concepts.
 Students will engage in critical readings on algorithmic ethics and examine contemporary
 debates through case studies. They will also work towards conducting an ethical audit of
 existing algorithmic platforms.
+26
 Course Outcomes:
+7
 CO1: Identify ethical foundations for better algorithmic design
-===== PAGE 263 =====
+===== PAGE 268 =====
 CO2: Compare key social debates around algorithmic ethics
 CO3: Evaluate the functioning of existing algorithmic systems
 Course Topics:
@@ -10322,7 +10491,9 @@ c. Social Ranking and Scoring
 d. Welfare
 e. Warfare
 f. Social Media algorithm
-===== PAGE 264 =====
+26
+8
+===== PAGE 269 =====
 Required Reading: Multiple
 Reference Books:
  Broussard, M. (2018). Artificial unintelligence: How computers misunderstand the
@@ -10360,13 +10531,15 @@ study approach by drawing attention to contemporary issues around
 algorithms reported in academic and public literature. The final assessment for
 the course requires students to design and test an ‘ethical audit’ protocol for
 platforms.
+26
 =======================================================================
-===== PAGE 265 =====
+9
+===== PAGE 270 =====
 Title of the Course : Condensed Matter Physics: Quantum Many-Body Systems
 and Ultracold Gases
 Faculty Name : Rukmani Bai
 Name of the Program :
-Course Code : LEVEL 4 (to be assigned after Institute Approval)
+Course Code : SC1. 426 LEVEL 4 (to be assigned after Institute Approval)
 Credits : 4
 L - T - P : 3-0-0
 (L - Lecture hours, T-Tutorial hours, P - Practical hours)
@@ -10393,15 +10566,16 @@ Introduction to Phase transitions, order parameters and spontaneous symmetry
 breaking; Ising model; mean-field theory; Landau theory; critical fluctuations, scaling
 and universality.
 Module II — Quantum Magnetism and Spin Models
-Quantum spins and spin-1/2 systems; Ising, XY and Heisenberg models;
+27
+Quantum spins and spin-1/2 systems; Ising, XY and Heisenberg models; 0
 ferromagnetism and antiferromagnetism; quantum fluctuations; mean-field theory
 of magnetic order; Heisenberg antiferromagnet.
+===== PAGE 271 =====
 Module III — Ultracold Quantum Gases and Optical Lattices
 Ultracold atomic gases and quantum degeneracy (Fermi and Bose gas); Bose-
 Einstein condensation; interacting Bose gases and Gross-Pitaevskii theory; optical
 lattices, Bloch bands and Wannier functions; tight-binding approximation;
 realization of lattice many-body systems.
-===== PAGE 266 =====
 Module IV — Hubbard Models and Strongly Correlated Quantum Matter
 Bose-Hubbard model; competition between tunneling and interactions; superfluid–
 Mott-insulator transition; Fermi-Hubbard model; Mott insulating state; strong-
@@ -10427,9 +10601,10 @@ I. Bloch, J. Dalibard and W. Zwerger, “Many-Body Physics with Ultracold Gases,
 Reviews of Modern Physics 80, 885 (2008).
 Reference Books :
 (The library will maintain one or two copies in the reference section)
-E-book Links :
-(for Core courses provide e-book title)
+E-book Links : 27
+(for Core courses provide e-book title) 1
 Grading Plan : (The table is only indicative)
+===== PAGE 272 =====
 Type of Evaluation Weightage (in %)
 Quiz-1 5 %
 Mid Sem Exam 20 %
@@ -10438,7 +10613,6 @@ End Sem Exam 50 %
 Assignments 10 %
 Project 10 %
 Term Paper
-===== PAGE 267 =====
 Other Evaluation
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 –
 Highest, or a ‘-’ dash mark if not at all relevant). Program outcomes are posted at
@@ -10464,9 +10638,12 @@ used to introduce students to many-body calculations. Selected research papers
 and recent developments will be discussed to connect the course with current
 research.
 ===================================================================
+27
+2
 Title of the Course : Literary Translation: Theory and Practice
 Faculty Name : Nazia Akhtar
 Name of the Program : CHD Elective
+===== PAGE 273 =====
 Course Code : HS1.211
 Credits : 2 credits
 L - T - P : 21 hours (14 lectures)
@@ -10474,7 +10651,6 @@ Semester, Year : Spring 2027
 Pre-Requisites : Thinking and Knowing in the Human Sciences I
 Course Outcomes :
 On successful completion of this course, students will be able to
-===== PAGE 268 =====
 1. translate a literary text with some facility, demonstrating their knowledge of
 how to critically interpret and assess the qualities of a literary text that must be
 transmitted in translation;
@@ -10501,9 +10677,11 @@ ambiguity, and absences and silences in texts. Furthermore, literary criticism
 stresses that how words make meaning is as important to ascertain as what
 meaning(s) it is that they offer. This aspect is as critical for translators of literary
 texts as it for scholars. Therefore, this course will prompt student translators to
-think about the narrative and stylistic aspects of a literary text. For example,
+27
+think about the narrative and stylistic aspects of a literary text. For example, 3
 how do narrative and stylistic aspects work in any given text? How do changes
 to these in translation affect the text and the way it makes meaning?
+===== PAGE 274 =====
 This aspect of literary criticism meets creative writing in the middle, so that
 the translation of literary texts requires understanding how texts make
 meaning and how best to recreate that meaning in translation. Student
@@ -10519,7 +10697,6 @@ students will also delve deep into the historical and cultural context of a text
 without which it would be impossible to grasp the context in which the text
 was and will be produced, consumed, and circulated.
 These considerations also beg the question of the politics of translation. Some
-===== PAGE 269 =====
 of the important questions this course will engage with after establishing the
 discipline’s contours and workings will have to do with the politics of translation
 and questions of power and representation. Who gets to translate a text? How
@@ -10547,9 +10724,11 @@ students. This will give them an insight into the questions and problems that
 translators grapple with and, thus, a connection to the theory that they will
 read in tandem. They will have the opportunity to develop craftsmanship and
 precision in delivering a creative vision in words. Translating a literary text also
-offers undergraduate students the opportunity to actively participate in the life
+27
+offers undergraduate students the opportunity to actively participate in the life 4
 of a text in the world. In the process, students participate in the production of
 “new” knowledge and contribute to shaping literary traditions and how texts
+===== PAGE 275 =====
 are read, produced, and circulated.
 To this end, this course is divided into two units:
  Unit I: What is Translation? Why do we translate?
@@ -10565,7 +10744,6 @@ Vernaculars.”
  GN Devy, “Literary History and Translation: An Indian View.”
  Andre Lefevre, “Composing the Other.”
  Selections from Tejaswini Niranjana, Siting Translation.
-===== PAGE 270 =====
 Preferred Textbooks:
 Bassnett, Susan, and Harish Trivedi, editors. Post-Colonial Translation: Theory
 and
@@ -10581,7 +10759,10 @@ Mapping of Course Outcomes to Program Objectives:
 PO PO PO PO PO PO PO PO PO PSO PSO PSO PSO
 PO1 PO11 PO12
 2 3 4 5 6 7 8 9 10 1 2 3 4
+27
+5
 CO1 - - 1 3 - 3 2 3 3 1 - 3 - 1 1 3
+===== PAGE 276 =====
 CO - - 1 3 - 3 2 3 3 1 - 3 - 1 1 3
 2
 CO - - 1 3 - 3 2 3 3 3 - 3 - 1 1 3
@@ -10599,7 +10780,6 @@ activity to enable active learning and critical thinking and work towards
 completing the project. This learning will be further consolidated through
 assessments that will be designed to test and develop the student’s knowledge
 and skills, especially in literary translation and the interpretative reading of
-===== PAGE 271 =====
 theory.
 ================================================================
 Title of the Course : Ethics in Applied Linguistics Research
@@ -10620,10 +10800,13 @@ context-specific ethical dilemmas that arise throughout the research lifecycle. 
 course also explores how researchers’ positionality and underlying assumptions
 shape research practices and their implications for research participants and
 communities. Key topics include informed consent, participant confidentiality,
+27
 validity and reliability, research integrity, questionable research practices, and open
+6
 science. Through case studies, students will engage with ethical challenges in
 language assessment and measurement, experimental data elicitation, corpus
 construction and the reuse of language data, with particular attention to
+===== PAGE 277 =====
 multilingual child language research.
 Course Outcomes
 By the end of this course, students will be able to:
@@ -10641,7 +10824,6 @@ Course Topics
 Module I: Foundations of Ethics in Applied Linguistics
 Theoretical foundations and underlying assumptions, macroethics vs microethics
 (ethics-in-practice), procedural ethics and institutional review board (IRB) protocols,
-===== PAGE 272 =====
 ethics creep, ethical reflexivity and researcher positionality, ethics of care and
 relational accountability, power asymmetries and researcher-participant relationships,
 informed consent (dynamic, ongoing, and cross-cultural consent protocols), ethical
@@ -10656,9 +10838,10 @@ replication studies in research quality reform, sampling biases and the generali
 of findings beyond WEIRD populations.
 Validity, Measurement, and Assessment Ethics
 Argument-based validation (Kane’s framework), psychometric justice, fairness and
-bias, operationalising constructs and defining variables, validity and reliability in
-language assessment/measurement, measurement error and variance partitioning.
+bias, operationalising constructs and defining variables, validity and reliability in 27
+language assessment/measurement, measurement error and variance partitioning. 7
 Ethical and Methodological Issues in Child Language Research
+===== PAGE 278 =====
 Research methods in child language research, naturalistic and elicited language
 data, designing language elicitation tasks, transcribing and coding child speech,
 morphosyntactic and lexical indices in child language assessment, bi-/multilingual
@@ -10681,7 +10864,6 @@ Phakiti (Eds.), Research methods in applied linguistics: A practical resource (p
 2. Thomas, M., & Pettitt, N. (2017). Informed consent in research on second language
 acquisition. Second Language Research, 33(2), 271–288.
 https://doi.org/10.1177/0267658316670206
-===== PAGE 273 =====
 3. Mackey, A., & Gass, S. M. (2022). Second language research: Methodology and design
 (3rd ed.). Routledge. https://doi.org/10.4324/9781003188414
 Selected chapters: Chapters 1, 3, 4, and 5.
@@ -10693,8 +10875,11 @@ Rabie-Ahmed, & C. Cinaglia (Eds.), Ethical issues in applied linguistics scholar
 28–44). John Benjamins. https://doi.org/10.1075/rmal.7.02bro
 Additional Reading
 1. British Association for Applied Linguistics. (2021). Recommendations on good
+27
 practice in applied linguistics (4th ed.). https://www.baal.org.uk/wp-
+8
 content/uploads/2021/03/BAAL-Good-Practice-Guidelines-2021.pdf
+===== PAGE 279 =====
 2. British Educational Research Association. (2024). Ethical guidelines for educational
 research (5th ed.). https://www.bera.ac.uk/publication/ethicalguidelines-for-
 educational-research-2024
@@ -10721,7 +10906,6 @@ Grading Plan
 Grounded in an Assessment for Learning (AfL) framework, assessment in this
 course comprises a formative quiz (20%) and a summative research proposal (80%),
 which constitutes the mid-semester evaluation. The formative quiz assesses
-===== PAGE 274 =====
 students’ understanding of the theoretical foundations and ethical paradigms
 introduced in Module I. Following the quiz, students will develop an empirical
 research proposal addressing a novel research question or issue in Applied
@@ -10731,7 +10915,10 @@ construction of a linguistic corpus. The proposal will provide a comprehensive
 account of the research rationale, methodological design, ethical reflexivity, ethical
 decision-making, and relevant procedural protocols.
 Type of Evaluation Weightage
+27
 Quiz (Formative Assessment) 20%
+9
+===== PAGE 280 =====
 Research Proposal (Summative 80%
 Assessment)
 Total 100%
@@ -10748,7 +10935,7 @@ better understand the concepts learnt in modules II and III, while they
 ==================================================================
 Title of the Course : Science and Literature
 Faculty Name : Harjinder Singh
-Course Code : TBD
+Course Code : SC6.401
 Course Credits : 4
 Course Type : General Elective
 Semester & Year : Spring 2027
@@ -10762,14 +10949,15 @@ literary literacy: while science builds critical thinking and equips us with too
 the world through empirical epistemology, literature elevates human experience and
 deepens our understanding of how these discoveries impact us. Ultimately, neither
 science nor literature is merely a theoretical system of knowledge. Each derives its power
-===== PAGE 275 =====
 from shaping our worldview and influencing how we apply it—whether in technological
 leaps from the simple wheel to the internet, or in negotiating the complex ethical
 questions that follow.
 Course Outcomes :
-At the end of the course, students will be able to:
+At the end of the course, students will be able to: 28
+0
 CO1: See science and literature as distinct and yet complementary epistemes
 CO2: Formulate meaningful questions on contemporary literature and science
+===== PAGE 281 =====
 CO3: Internalise intellectual goals pursued in literature and science
 CO4: Follow historical intersections of science and literature
 CO5: Pursue research in the interface of science and literature
@@ -10800,13 +10988,15 @@ alternative realities, and modern physics.
 Module IV : 6 L
 Science fiction in Indian Literature
 Readings from The Gollancz book of South Asian fiction Readings from J Narlikar’s works
-===== PAGE 276 =====
 Module V : Presentations by students : 3 L
 Required readings: Other than the readings mentioned above; relevant chapters from:
 Samir Okasha, Philosophy of Science, OUP Monograph Sundar Sarukkai, What is Science,
+28
 NBT
+1
 Richard van de Lagemaat, Theory of Knowledge, Cambridge Univ Press
 GRADING (tentative): One Mid Sem (25%) and Final exam 35%
+===== PAGE 282 =====
 presentations: 20% assignments : 20%
 Mapping of Course Outcomes to Program Objectives:
 PO
@@ -10829,7 +11019,7 @@ CO
 Title of the Course : Personal Financial Planning
 Name of the Faculty : Dr Rajiv V Shah [Guest]
 Name of the Program :
-Course Code : TBD
+Course Code : OC6.301
 Credits : 2
 L - T - P : 3-1-0
 (L - Lecture hours, T-Tutorial hours, P - Practical hours)
@@ -10839,12 +11029,13 @@ Course Outcomes :
 1. Construct a comprehensive personal budget and design a goal-based financial
 plan with a suitable asset allocation strategy for the early stage of a professional
 career.
-===== PAGE 277 =====
 2. Evaluate the major investment instruments available in India, including equity,
 fixed income, mutual funds, and alternatives, by analysing their risk-return
-profiles, tax treatment, and suitability for specific financial goals.
+28
+profiles, tax treatment, and suitability for specific financial goals. 2
 3. Critique behavioural biases that distort investment decision-making and devise
 strategies to improve long-term financial choices.
+===== PAGE 283 =====
 4. Apply income-tax provisions relating to salary income, deductions, and capital
 gains to design a tax-efficient investment portfolio for a salaried individual.
 Course Topics :
@@ -10882,10 +11073,11 @@ Reference Books :
 3. The Psychology of Money by Morgan Housel (Harriman House, 2020).
 4. Personal Finance by Jeff Madura (Pearson).
 5. Rich Dad Poor Dad by Robert T. Kiyosaki (Warner Books, 1997)
-6. SEBI Investor Education Portal: sebi.gov.in/investor-education.
+28
+6. SEBI Investor Education Portal: sebi.gov.in/investor-education. 3
 7. AMFI Investor Education: amfiindia.com
-===== PAGE 278 =====
 8. Incometax.gov.in and Cleartax.in.
+===== PAGE 284 =====
 Grading Plan :
 Type of
 Weightage (in %)
@@ -10921,8 +11113,10 @@ behavioural finance module uses self-reflection activities to help students
 recognise their own cognitive biases. An overarching personal financial plan
 project integrates all five units, requiring each student to construct a coherent,
 goal-based plan for their first three years of employment.
+28
+4
 ================================================================
-===== PAGE 279 =====
+===== PAGE 285 =====
 Title of the Course : Speculative Design
 Name of the Faculty : Raman Saxena + Guest Faculty
 Course Code : PD2.406
@@ -10958,9 +11152,10 @@ CO2
 CO3
 2 2 2 3 3 3 1 1 3 2 2 2 2 1
 CO4
-4. Detailed Syllabus
+28
+4. Detailed Syllabus 5
+===== PAGE 286 =====
 Week Unit Topic Key Concepts / Class Activities
-===== PAGE 280 =====
 Foundations of Beyond HCD; The PPPP Model (Probable, Plausible,
 1-2 Speculation Possible, Preferable); Critical Design vs. Affirmative
 Design.
@@ -10990,7 +11185,9 @@ Case Studies:
  Studio-Based Learning: 40% Theory, 60% Hands-on making.
  The "Reverse Pitch": Instead of pitching a solution, students pitch a "Problem
 from the Future."
-===== PAGE 281 =====
+28
+6
+===== PAGE 287 =====
  Critique (Crits): Regular peer review sessions focusing on the logic of the
 speculation rather than just the aesthetics.
  Expert Guest Lectures: Sessions with futurists and policy makers.
@@ -11027,14 +11224,14 @@ CO-4: Assess the limitations of unimodal representations and their differences i
 CO-5: Compare the different multimodal co-learning methods used in existing applications.
 CO-6: Designing algorithms for generation, alignment and modeling.
 Course Topics :
-(Please list the order in which they will be covered and preferably arrange these as five to six
-modules.)
+(Please list the order in which they will be covered and preferably arrange these as five2 8to six
+modules.) 7
 Unit-1: Introduction – Multimodality and its components, Multimodal NLP – Speech, text and
 vision. Core challenges.
+===== PAGE 288 =====
 Unit-2: Unimodal representations – Speech, text and image. Traditional models, Foundation
 models. Usage, limitations, and biases of the representations. Computational bottlenecks of the
 representations.
-===== PAGE 282 =====
 Unit-3: Cross-modal generation -- Text to speech, traditional & neural approaches, comparison
 and gaps. Image to speech and Image to text generation, neural vocoders. Speech to text,
 cascaded and end-to-end neural approaches, their challenges and beyond.
@@ -11070,13 +11267,14 @@ End Sem Exam (90 mins) 15%
 Seminars 10%
 Project 40%
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘-’
-dash mark if not at all relevant). Program outcomes are posted at
+dash mark if not at all relevant). Program outcomes are posted at 28
+8
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
+===== PAGE 289 =====
 CO1 2 3 1 1 1 1 1 1 2 1 1 2 2 3 - 1
 CO2 3 2 2 1 1 1 3 1 2 1 1 2 2 3 1 1
 CO3 3 3 3 3 2 1 2 1 3 1 1 3 2 3 2 2
 CO4 3 2 3 1 1 2 3 1 2 1 1 2 2 3 2 2
-===== PAGE 283 =====
 CO5 2 3 1 2 1 2 2 1 2 1 1 2 2 3 2 2
 CO6 3 3 3 3 3 2 3 1 3 3 2 3 2 3 3 2
 Teaching-Learning Strategies in brief (4-5 sentences):
@@ -11110,7 +11308,10 @@ CO-5. Adapt diffusion, flow and SSM models to speech, and diagnose why they trai
 converge differently on speech than on text.
 CO-6. Design, implement, and evaluate a non-autoregressive or sub-quadratic architecture,
 including a matched baseline and ablations, and report it reproducibly.
+28
+9
 Course Topics :
+===== PAGE 290 =====
 This course studies the architectures that are challenging the autoregressive Transformer as the
 default for generative sequence modeling: diffusion and flow models for discrete data, state space
 models and modern RNNs, and memory-based models that learn at test time. Each family is taught
@@ -11120,7 +11321,6 @@ This unit provides a common vocabulary for comparing all architectures later in 
 the main generative paradigms, recaps the Transformer with a focus on its costs (quadratic attention,
 KV cache, left-to-right decoding), and sets up the three lenses used throughout: attention, recurrence,
 and convolution.
-===== PAGE 284 =====
 • Generative paradigms: autoregressive models, VAEs, GANs, normalizing flows, energy-based models,
 diffusion
 • Transformer recap: attention, positional encoding, KV cache, sampling strategies, scaling behavior
@@ -11153,9 +11353,12 @@ Titans, Atlas and Nested Learning arrive as extensions of ideas students already
 model's state can be treated as the weights of a small network that is trained while the model reads.
 • Memory as weights: attention as associative memory, fast weight programmers, the delta rule and
 DeltaNet
+29
 • Learning at test time: TTT layers, the inner-loop and outer-loop view, gated DeltaNet
+0
 • Titans: a neural long-term memory driven by surprise, with forgetting; how it is combined with
 attention
+===== PAGE 291 =====
 • Atlas: memorizing the context window rather than single tokens, and the general design space of
 memory objectives and optimizers
 • Nested Learning: models as nested optimization problems at different time scales; catastrophic
@@ -11167,7 +11370,6 @@ TTS (F5-TTS)
 • SSMs for audio and speech: SaShiMi, Mamba-based ASR and speech enhancement
 • Text versus speech: continuous signals, sequence length, tokenization and codecs, and why
 convergence is harder for speech
-===== PAGE 285 =====
 Preferred Textbooks :
 None. Mostly Research Papers
 i. Ho, J., Jain, A., & Abbeel, P. (2020). Denoising diffusion probabilistic models. Advances in neural
@@ -11191,9 +11393,12 @@ None
 E-book Links :
 None
 Grading Plan : (The table is only indicative)
+29
 Type of Evaluation Weightage (in %)
+1
 Mid Sem Exam 15
 End Sem Exam 15
+===== PAGE 292 =====
 Project 60
 Seminar 10
 Project (60%)
@@ -11206,7 +11411,6 @@ change of your own (for example, block diffusion with a new remasking schedule).
 generation, speech synthesis or recognition, or long-document modeling.
 3. Comparative study: train two or more architecture families under the same compute budget and
 analyse where each wins (for example, Mamba vs. DeltaNet vs. Transformer on a recall-heavy task).
-===== PAGE 286 =====
 Project Milestones:
 Milestone When Deliverable Weight
 Proposal Week 4 2-page proposal: question, method, data, 10%
@@ -11223,9 +11427,11 @@ https://intranet.iiit.ac.in/offices/static/files/PEOs%2CPOs%26PSOs-ofAllProgramm
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
 CO1 3 3 1 2 – – – – – – – 2 3 2 – 2
 CO2 3 3 2 2 3 – – – – – – 1 3 1 2 2
-CO3 3 3 2 2 3 1 – – – – – – 3 2 1 2
+CO3 3 3 2 2 3 1 – – – – – – 3 2 1 229
+2
 CO4 3 3 – 3 – – – – – 2 – 3 3 2 – 3
 CO5 3 2 2 3 2 – – – – 2 – 2 3 2 1 2
+===== PAGE 293 =====
 CO6 2 3 3 3 3 1 – 2 3 3 2 3 2 3 3 3
 Teaching-Learning Strategies in brief (4-5 sentences):
 Student teams present and critique recent papers in class. Two programming assignments and a
@@ -11235,7 +11441,6 @@ milestones. Guest lectures from the speech group extend the methods to a second 
 show how they behave beyond text
 Evaluation based on personal viva to judge deeper understanding.
 =======================================================================
-===== PAGE 287 =====
 Course Title : Eco-Informatics
 Faculty Name : Rama Chandra Prasad Pillutla
 Name of the Program : CGD stream elective /Open elective
@@ -11259,10 +11464,13 @@ Unit-2: Ecology: Basic concepts of ecology; Intro on Geographical ecology.
 Ecological Applications of Qualitative reasoning, fuzzy logic, unsupervised ANN, Genetic
 Algorithms, Evolutionary computation, adaptive agents to current ecological management issues.
 – Case studies
+29
 Unit-3: Spatial Ecology- Pattern and Processes: models and applications
+3
 Unit-4: Ecological modeling – Theory and Models in ecology, Resource Management, Case studies.
 Unit-5: Other topics: Biodiversity informatics, Wetland informatics, Agro informatics, Forest
 Informatics, Machine learning models in ecological studies.
+===== PAGE 294 =====
 Preferred Textbooks :
 1. Friedrich Recknagel (2006) Ecological Informatics Scope, Techniques and Applications. Springer,
 Berlin, Heidelberg, 2, XXXVI, 496 pages, DOI 10.1007/978-3-662-05150
@@ -11274,7 +11482,6 @@ Computation. ISBN 978-3-662-05152-8 ISBN 978-3-662-05150-4 (eBook).
 4. Wen-Jun Zhang. (2012) Ecological modeling. ISBN 978-1-62417-275-5 (eBook). Published by Nova
 Science Publishers, Inc. New York,
 Grading Plan :
-===== PAGE 288 =====
 Type of Evaluation Weightage (in %)
 Quiz-1 5
 Mid Sem Exam 15
@@ -11294,13 +11501,14 @@ CO5 2 3 2 2 3 2 3 2 1 1 1 2 2 2 2 2
 CO6 2 2 2 2 2 2 2 2 1 1 1 2 2 1 2 2
 Teaching-Learning Strategies in brief (4-5 sentences):
 Teaching various ecological processes and approaches of integrating computational techniques,
-presentations by students on chosen topic, assignments with respect to understanding scientific
-computational ecology papers, periodical evaluation of course project implemented with open data
+presentations by students on chosen topic, assignments with respect to understanding scie2n9tific
+computational ecology papers, periodical evaluation of course project implemented with open4 data
 and tools to understand, simulate ecological processes and possible design of open-source tools.
 =======================================================================
+===== PAGE 295 =====
 Title of the Course : Theory of Innovation: the UPI experience
 Course Faculty : Santanu Paul and Ramesh Loganathan
-Course Code : TBD
+Course Code : OC6.401
 Credits : 2 Credits (half sem)
 1. Course Overview
 Course desc: Theoretical Foundations of Innovation: Theory, Systems, and Digital Public
@@ -11313,7 +11521,6 @@ Arthur’s combinatorial innovation, Henry Chesbrough’s open innovation and ec
 governance, and Everett Rogers’ diffusion of innovations to analyze how transformative payment
 systems emerge, scale, and reshape markets. The course is assessed through a combination of
 participation, assignments, a mid-term failure and architecture audit, a final capstone research
-===== PAGE 289 =====
 paper
 Learning Objectives
 This course bridges foundational innovation theory with the empirical realities of Digital Public
@@ -11330,9 +11537,11 @@ outdated structures. This relentless cycle eliminates legacy monopolies and forc
 to adapt, modernize, and grow.
 b. Clayton Christensen’s Disruptive Innovation Model
 Showed how smaller companies can challenge established market giants by targeting overlooked
-customers with simpler, more affordable alternatives. These disrupters start at the
+29
+customers with simpler, more affordable alternatives. These disrupters start at the 5
 bottom of the market and steadily improve their offerings until they completely take over the
 mainstream.
+===== PAGE 296 =====
 c. Henry Chesbrough’s Open Innovation Framework
 That companies cannot rely solely on in-house R&D and must instead look outward to succeed. By
 actively partnering with startups, research institutions, and other industries, businesses can bring in
@@ -11348,7 +11557,6 @@ company or inventor. It highlights how continuous, collaborative interaction bet
 businesses, government agencies, and civil society creates a robust ecosystem that drives
 technological and social progress.
 2. Course Outcomes
-===== PAGE 290 =====
 By the end of this course, students will be able to:
 CO1-Understand how to evaluate Innovation needs and opportunities
 Deconstruct the technical and architectural origins of UPI through Petroski’s Form Follows Failure
@@ -11363,8 +11571,10 @@ Innovations and Christensen’s Disruptive Innovation.
 CO4- Models to scale innovation leveraging broader ecosystem
 Synthesize economic growth theory (Schumpeter’s Creative Destruction) and multi-level
 organizational processes to design or scale modern innovation systems.[Systems of Innovation:
-Triple/Quadruple Helix Model]
+Triple/Quadruple Helix Model] 29
+6
 3. Pedagogy
+===== PAGE 297 =====
 An UPI technology development journey as a case study, present various theories and how it
 applies to UPI experience.
 4 module structure. Each module will have one concept covered thru example, related reading
@@ -11381,7 +11591,6 @@ School’s architectural innovation lens.
 ● Ecosystems & Open Standards: Adapts the University of Zurich’s inter-organizational alliance focus
 and Chesbrough’s open innovation framework to public-utility rails.
 ● Diffusion & Market Disruption: Draws on Columbia Business School (B7667) customer adoption
-===== PAGE 291 =====
 psychology, Rogers’ diffusion curves, and Christensen’s disruption mechanics.
 4. Assessment Structure
 Component Weight Deliverable Description
@@ -11395,9 +11604,11 @@ Failure & an emerging bottleneck in Indian DPI
 Architecture
 Audit
 Final 20 A 5,000-word scholarly paper or policy proposal
-Capstone evaluating a major innovation system across all
+29
+Capstone evaluating a major innovation system across a7l l
 Research four theoretical lenses, India centered
 Paper
+===== PAGE 298 =====
 Endsem Exam 20
 3.Mapping of Course Outcomes (COs) with Program Outcomes (POs) and Program Specific Outcomes
 (PSOs) – Course Articulation Matrix
@@ -11409,7 +11620,6 @@ CO3 2 3 2 2 3 3 3 2 2 3 3 2 2 2
 CO4 3 3 3 2 2 3 3 2 2 3 3 3 3 2
 Objectives are similar to Design for Social Innovation course
 ANNEXURE: COURSE STRUCTURE DETAILS
-===== PAGE 292 =====
 Four-Module Curriculum Structure
 Module I: Form Follows Failure (Henry Petroski)
 Primary Theoretical Lens: Henry Petroski’s Form Follows Failure (The Evolution of Useful Things;
@@ -11425,8 +11635,11 @@ Systemic Resilience & Paradox of Success. Applying Petroski’s warning—that s
 complacency and novel failure modes—to single-point-of-failure risks, cyber fraud, and system
 load management.
 Module II: Combinatorial Innovation (W. Brian Arthur)
+29
+8
 Primary Theoretical Lens: W. Brian Arthur’s Combinatorial Innovation (The Nature of Technology),
 supported by Henderson & Clark’s architectural innovation (CBS benchmark). Core Concept: Novel
+===== PAGE 299 =====
 technologies are constructed by combining existing components, protocols, and capabilities into
 new architectures that become building blocks for further innovation.
 Regular Progression & UPI Application:
@@ -11449,7 +11662,6 @@ PhonePe, Google Pay, and Paytm) competing on user interface.
 Part 6: The Quadruple Helix & Institutional Coopetition. Aligning government/regulators (RBI,
 Ministry of Finance), think-tank volunteers (iSPIRT), competing commercial banks, and civil society
 within a shared standard-setting governance model.
-===== PAGE 293 =====
 Module IV: Diffusion of Innovations (Everett Rogers)
 Primary Theoretical Lens: Everett Rogers’ Diffusion of Innovations, supported by Christensen’s
 Disruptive Innovation, Schumpeterian Creative Destruction (IFP benchmark), and MIT Sloan’s
@@ -11464,8 +11676,10 @@ soundbox alerts).
 Part 8: Crossing the Chasm Across Adopter Categories. Tracing UPI’s trajectory from
 tech-savvy urban innovators and demonetization-era early adopters to Tier-2/3 merchants and rural
 late-majority populations.
-Core References List
+29
+Core References List 9
 PAPERS
+===== PAGE 300 =====
 * Schumpeter, J. A. (1934). *The Theory of Economic Development*. Harvard University Press.
 * Schumpeter, J. A. (1942). *Capitalism, Socialism and Democracy*. Harper & Bros.
 * Rogers, E. M. (1962). *Diffusion of Innovations*. Free Press.
@@ -11494,7 +11708,6 @@ Combinatorial Innovation
 ○ Arthur, W. B. (2009). The Nature of Technology: What It Is and How It Evolves.
 ○ Henderson, R. M., & Clark, K. B. (1990). "Architectural Innovation: The Reconfiguration of Existing
 Product Technologies and the Failure of Established Firms." Administrative Science Quarterly.
-===== PAGE 294 =====
 Open Innovation
 ○ Chesbrough, H. W. (2003). Open Innovation: The New Imperative for Creating and Profiting from
 Technology.
@@ -11504,9 +11717,12 @@ Technology.
 Title of the Course : Digital Photogrammetry and UAV Data Processing
 Name of the Faculty : KS Rajan and Kuldeep Kurte
 Name of the Program: Open to All Programs on Campus at UG, PG/PhD Level
+30
 Course Code : GS1.502
+0
 Credits : 4
 L - T - P : 3 – 1 – 0
+===== PAGE 301 =====
 (L - Lecture hours, T-Tutorial hours, P - Practical hours)
 Semester, Year : Spring 2027
 Open to Graduate Level UG4 & PG (MS/MTech/PhD) Level [For CGD Students, it will be RS Stream
@@ -11528,7 +11744,6 @@ Course Topics :
 modules.)
 Module 1: Basic Principles of Photogrammetry
 This module will introduce and empower students with the fundamentals of photogrammetry in
-===== PAGE 295 =====
 remote sensing. The sub-topics will include:
  Basic geometric characteristics of aerial photographs including stereo photography/images
  Photographic Scale, ground coverage of aerial photographs, area measurement
@@ -11538,9 +11753,12 @@ remote sensing. The sub-topics will include:
  From stereo pairs to maps: orthophotos, DSM and contours
  Flight planning for UAV surveys
 Module 2: UAV and LiDAR platforms
+30
 This module will build upon the Module-1 and introduce the UAV and LiDAR technology through
+1
 following sub-topics:
  UAV setup and the role of GNSS
+===== PAGE 302 =====
  Sensors in UAVs (Visible, Multispectral, LiDAR)
  LiDAR principles, georeferencing
  Data acquisition and processing challenges, pre-processing requirements, processing at scale
@@ -11563,17 +11781,17 @@ studies.
 Module 5: Interfacing with Industries in this domain
 This module will help understand how this technology is being used in the industry and provide
 the first-hand experience to the students about the instruments. Various experts from industry
-===== PAGE 296 =====
 and national labs will be invited for lectures and demo:
  Various instruments, including UAVs, LiDAR, and Photogrammetry will be introduced
  Practical realization of flight planning, data acquisition, pre-processing
  Practical challenges on data processing
  How this technology is being used in various real-world projects?
 Module 6: Learning by demonstration
-The purpose of this module is to build-upon the module-4 whereby students will pick-up
-challenges identified by industries and start building the solutions. The focus is to empower
+The purpose of this module is to build-upon the module-4 whereby students will pick-up 30
+challenges identified by industries and start building the solutions. The focus is to empower2
 students with following:
  State-of-the-art of the technology landscape in this domain
+===== PAGE 303 =====
  Understand real-world data challenges
  Be a solution provider and demonstrate it in-front of the experts from the industries and
 national labs.
@@ -11595,15 +11813,18 @@ Class Quizzes +
 20.0
 Assignments
 Mid Sem Exams 15.0
-End Sem Exam 25.0
-===== PAGE 297 =====
+25.0
+End Sem Exam
 Project/Term paper
 40
 demonstrating the
 Practical applications
 Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘-
 ’ dash mark if not at all relevant). Program outcomes are posted at
+30
+3
 PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
+===== PAGE 304 =====
 CO1 3 2 - - - - - - - 3 - 2 3 3 1 1
 CO2 3 3 - 1 1 - - - 1 3 - 2 3 2 1 1
 CO3 3 3 2 1 2 1 1 - - 3 - 2 3 2 3 2
@@ -11632,13 +11853,15 @@ Credits : 4
 L - T - P : 3-1-0
 (L - Lecture hours, T-Tutorial hours, P - Practical hours)
 Semester, Year : Spring, 2027
-===== PAGE 298 =====
 Pre-Requisites : Computer Systems Organization/Processor Architecture fundamentals, VLSI
 basics, and AI/ML Fundamentals (preferrable but not mandatory).
 Course Outcomes :
+30
 After completion of the course, the students should be able to
+4
 CO1. Explain the processing techniques of specialized hardware accelerators for deep learning
 models
+===== PAGE 305 =====
 CO2. Apply the knowledge to solve the problem of energy and memory bottlenecks to process
 deep neural networks
 CO3. Analyze complex trade-offs among AI/ML model accuracy, performance, energy, area and
@@ -11686,18 +11909,18 @@ CUDA Programming &
 Kernel Optimization
 kernels; cuBLAS/cuDNN
 C. Specialized Accelerators and Co-Design
-===== PAGE 299 =====
-Lectur
-Topic Key Contents
-e
 Data reuse and stationary dataflows; TPU
 8 Systolic Arrays & TPUs matrix/vector units, on-chip memory and host
 interface
-Weight/output/input/row-stationary energy
+Weight/output/input/row-stationary energy 30
 Dataflow & Spatial
-9 trade-offs; reconfigurable dataflow
+9 trade-offs; reconfigurable dataflow 5
 Accelerators
 (SambaNova RDU, Cerebras, Groq TSP)
+===== PAGE 306 =====
+Lectur
+Topic Key Contents
+e
 Loop-nest tiling and scheduling;
 Mapping, Tiling & Design-
 10 Timeloop/Accelergy cost models; latency–
@@ -11743,11 +11966,12 @@ Reference Books :
 Networks. Morgan & Claypool Publishers, 2020.
 2. Hwu, Wen-mei W., David B. Kirk, and Izzat El Hajj. Programming Massively Parallel Processors: A
 Hands-on Approach, 4th ed. Morgan Kaufmann, 2022.
-===== PAGE 300 =====
 3. Hennessy, John L., and David A. Patterson. Computer Architecture: A Quantitative Approach, 6th
 ed. Morgan Kaufmann, 2017.
-4. Reagen, Brandon, Robert Adolf, Paul Whatmough, Gu-Yeon Wei, and David Brooks. Deep
+30
+4. Reagen, Brandon, Robert Adolf, Paul Whatmough, Gu-Yeon Wei, and David Brooks. D6e ep
 Learning for Computer Architects. Morgan & Claypool Publishers, 2017.
+===== PAGE 307 =====
 5. Daneshtalab, Masoud, and Mehdi Modarressi. Hardware Architectures for Deep Learning.
 Institution of Engineering and Technology, 2020.
 E-book Links : N/A
@@ -11775,11 +11999,12 @@ software toolchains to efficiently process AI/ML algorithms (course content will
 of-the-art research papers and products on AI hardware).
  We will especially analyze the complex trade-offs among key metrics – model accuracy,
 performance (latency/throughput), energy/consumption, silicon area (H/W resources) and cost
-across various accelerator designs and systems for varying workloads and ML models.
-===== PAGE 301 =====
+across various accelerator designs and systems for varying workloads and ML models. 30
+7
  The course targets both ECE and CS students. CS students will benefit with developing AI hardware
 architecture-aware highly efficient AI/ML algorithms and compiler toolchains/software stack. ECE
 students will benefit with developing energy/area efficient devices/circuits/architectures/systems
+===== PAGE 308 =====
 for AI/ML. Students will get a multidisciplinary exposure towards developing an optimized AI
 processing system.
  Major portion of evaluation will be through semester-long group projects to design and benchmark
@@ -11793,7 +12018,7 @@ who design AI/ML accelerators.
 Title of the Course : Compilers for Machine Learning
 Faculty Name(s) : Suresh Purini
 Name of the Program: B.Tech in Computer Science and Engineering
-Course Code : TBD
+Course Code : CS1.411
 Credits : 4 (proposed)
 L - T – P : 3 - 1 - 0 (proposed)
 (L - Lecture hours, T-Tutorial hours, P - Practical hours)
@@ -11815,7 +12040,9 @@ CO5. Build and evaluate learned cost models and optimization policies against he
 baselines using held-out workloads and equal tuning budgets.
 CO6. Conduct a team compiler project through literature review, problem scoping, implementation and
 reproducible experiments, and communicate results in a report and presentation.
-===== PAGE 302 =====
+30
+8
+===== PAGE 309 =====
 Course Topics
 The first three quarters of the course will focus on Compilers for ML, and the final quarter will focus on
 ML for Compilers.
@@ -11854,12 +12081,12 @@ ApX, ML Compiler & Runtime Optimization Techniques. https://apxml.com/courses/co
 optimization-ml
 UIUC, Machine Learning for Compilers and Architecture, Fall 2023.
 https://mlcomp.cs.illinois.edu/fa2023/
-UIUC, Machine Learning for Compilers and Architecture, Fall 2022.
-https://charithm.web.illinois.edu/cs598cm/fa2022/
+UIUC, Machine Learning for Compilers and Architecture, Fall 2022. 30
+https://charithm.web.illinois.edu/cs598cm/fa2022/ 9
 UIUC CS 526, Advanced Compiler Construction, Spring 2026.
 https://charithm.web.illinois.edu/cs526/sp2026/
+===== PAGE 310 =====
 Aussie AI online book contents. https://www.aussieai.com/book/toc
-===== PAGE 303 =====
 PyTorch ASPLOS 2024 workshop. https://github.com/meta-
 pytorch/workshops/blob/master/ASPLOS_2024/README.md
 Stanford CS149, Domain-Specific Programming Systems and AI-Driven Performance Optimization.
@@ -11874,7 +12101,9 @@ End Sem Exam 25
 Assignments 10
 Project 30
 Class Participation 5
-===== PAGE 304 =====
+31
+0
+===== PAGE 311 =====
 Mapping of Course Outcomes to Program Outcomes and Program Specific Outcomes
 The project assesses PO9 through team contributions, PO10 through written and oral
 communication, PO11 through scope and milestones, and PO8 through attribution and honest
@@ -11909,11 +12138,12 @@ Probability and Statistics) : must have understanding of important distributions
 Binomial), concept of joint probability distributions and conditional distributions with associated chain
 rule, Bayes theorem, Central Limit Theorem, basic ideas of functions of random variables and their
 expectation.
-Course Outcomes :
+31
+Course Outcomes : 1
 Students at the end of the course should be able to:
+===== PAGE 312 =====
 1. Define and name some examples the notion of channels, channel capacity and capacity achieving
 codes, with examples such as LDPC codes, Reed Muller Codes.
-===== PAGE 305 =====
 2. Understand principle of message passing decoding (MPD) and employ MPD for LDPC Codes for Binary
 Erasure Channel and Binary Symmetric Channel.
 3. Define Reed Muller Codes and demonstrate majority logic decoding.
@@ -11951,13 +12181,14 @@ CO 3 2 2 1 2 1 2 3 1 2 2 2 2 3 2
 1
 CO 3 2 2 2 2 2 2 3 2 3 2 2 2 3 2
 2
-CO 2 2 3 2 2 2 2 3 3 3 2 2 2 3 2
+31
+CO 2 2 3 2 2 2 2 3 3 3 2 2 2 3 2 2
 3
+===== PAGE 313 =====
 CO 2 2 3 2 2 2 2 3 3 3 2 2 2 3 2
 4
 CO 2 2 3 2 3 2 2 3 3 3 2 2 2 3 3
 5
-===== PAGE 306 =====
 Teaching-Learning Strategies in brief (4-5 sentences):
 The students’ learning in this course would strongly supported by project and assignments which would be
 done in teams possibly. The assignments would have a number of programming questions where the
@@ -11967,7 +12198,7 @@ the classroom to effectively learn about how these codes perform when deployed i
 Title of the Course : Mathematics for Finance
 Name of the Faculty : Sukrit Mittal
 Name of the Program : Mathematics of Finance
-Course Code : MA8.402
+Course Code : OC6.303
 Credits : 4
 L - T - P : 3-1-0
 (L - Lecture hours, T-Tutorial hours, P - Practical hours)
@@ -11988,10 +12219,13 @@ Module 1: Fundamentals of financial instruments (6 lectures)
 ● Annuities and perpetuities
 ● Zero-coupon and coupon bonds
 ● Forward contracts
+31
 Module 2: Portfolio management (6 lectures)
+3
 ● Quantifying single asset risk and return
 ● Two-asset portfolios and diversification
 ● Minimum variance portfolio and Efficient Frontier
+===== PAGE 314 =====
 ● Risk-free asset and capital market line
 ● Asset pricing model and systematic risk
 Module 3: Options and options pricing (6 lectures)
@@ -12000,7 +12234,6 @@ Module 3: Options and options pricing (6 lectures)
 ● Binomial option pricing model
 ● American & European options, options greeks
 ● Black-Scholes-Merton model
-===== PAGE 307 =====
 Module 4: Continuous and discrete time models (6 lectures)
 ● Introduction to stochastic calculus
 ● Discrete-time models (beyond options)
@@ -12031,15 +12264,17 @@ CO
 CO
 3 3 2 1 2 2 - 1 2 1 - 2 2 2 2 2
 4
+31
 Teaching-Learning Strategies in brief (4-5 sentences):
+4
 ● The course is designed to balance theoretical foundations with practical applications in quantitative
 finance.
+===== PAGE 315 =====
 ● Theoretical concepts from the Capinski textbook will be introduced contextually, as needed to
 support modeling and analysis.
 ● Students will engage with numerous examples and exercises, including pricing models, portfolio
 construction, and risk management strategies.
 ========================================================================
-===== PAGE 308 =====
 Title of the Course : Social Science Perspective on Human-Computer Interaction
 Course Code : CS9.425
 Faculty Name : Nimmi Rangaswamy
@@ -12065,10 +12300,13 @@ CO2 2 2 3 3 3 1 1 1 2 3 3 2 2
 CO3 3 3 3 3 2 1 1 1 2 3 3 2 2
 CO4 3 3 3 3 3 2 3 3 1 2 2 2 2
 CO5 3 3 3 3 2 1 1 2 3 3 3 2 2
+31
 ‘3’ in the box denotes ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping
+5
 Course Structure in Detail
 Overview of Course
 Quote: “A sushi restaurant puts sensors on its plates to assess, in real time, what’s being eaten so it can
+===== PAGE 316 =====
 adjust its food offerings” [ Goodman, The Atomic Age of Data, 2015] Radically different ways of
 interacting with computationally based systems are possible, ranging from the visual [surfaces, input
 devices] to the invisible [ sensor technologies, backend processors] and importantly social [ which
@@ -12078,7 +12316,6 @@ smartness due to computing power. As computational technologies continue to ‘d
 with the physical world, becoming increasingly tangible, embedded and embodied in a range of
 environments, architectures and artifacts, new research agendas and design approaches are called for
 [ Nansen et al, 2014].
-===== PAGE 309 =====
 Broad Objectives:
 To introduce Human-Computer Interaction as an inter-disciplinary domain of study to students of
 Engineering and the Social Sciences
@@ -12113,10 +12350,13 @@ examples of the above are:
 Case Studies- 14 Hours
 Understanding social interactions with a webcam as an important new development in
 communication interfaces and its widespread adoption in the real world supporting family
+31
 relationships, business work flows and social networking.
+6
 A deep look at social networking as everyday HCI- Facebook; Twitter; Messaging applications
 Another example will be looking at technologies driven by data science, like mobile marketing
 analytics, and their consequences for society
+===== PAGE 317 =====
 A third example will be studying real world application of big data to social situations: real time
 traffic; real world geographic navigation; geo-location-based services [ food delivery; friendship;
 dating]; Consumer-centric health care services [ monitoring parameters; precision medicine; Health
@@ -12127,7 +12367,6 @@ are expected to do all the readings. Students will be evaluated with a quizzes, 
 design, research report, and 2 class presentations. The students will also be evaluated on the ability
 in engaging with and comprehending the course readings in classroom discussions. The quiz/test and
 the research projects will be based on the class lectures and readings assigned for the course
-===== PAGE 310 =====
 PREFERRED TEXTBOOKS:
 *REFERENCE BOOKS:
 Lucy Suchman Human-machine reconfigurations, Cambridge University Press
@@ -12154,9 +12393,114 @@ Type of Evaluation Weightage (in %)
 Quizzes/exam 40%
 Individual Research Project 50%
 Class participation 10%
-OUTCOME:
+31
+OUTCOME: 7
 Students will be able to identify and apply a sociological lens to a human-computer interaction context.
 This will mean applying informed ways to draw boundaries to an HCI context, use the right theoretical
+===== PAGE 318 =====
 tools of study and processing appropriate data to conduct an independent academic study of selective
 HCI situations in the real world.
 ================================================================================
+Title of the Course : Learning and Dynamics in Games
+Faculty Name : Khushboo Agarwal
+Name of the Program : ECE/CSE
+Course Code : CS1.410
+Credits : 4
+L - T - P : 3 - 1 - 0
+(L - Lecture hours, T-Tutorial hours, P - Practical hours)
+Semester, Year : Spring 2027
+Pre-Requisites : None
+Course Outcomes:
+1. Understand how to define a game. Learn the famous solution concept,
+namely the Nash equilibrium, its various interpretations, and its existence.
+2. Given the payoff structure of a game, analyse how the population dynamics evolves over time.
+3. Understand how players learn to play a game through repeated interactions and
+feedback, and what outcomes emerge from their learning processes.
+4. Learn the mathematical technique of Stochastic Approximation used to analyse
+the above-mentioned dynamics and learning aspects of the game.
+5. Discuss the notion of bounded rationality and learn various related models.
+6. Understand the strategic interactions involved in various practical scenarios, such
+as resource allocation, communication networks, and social learning.
+Course Topics : The following is the tentative list of topics, broadly
+divided into 6 modules, to be covered over 24 lectures. (Each lecture is 90
+mins)
+Module 1: Foundations of game theory — 3 lectures
+• Normal-form games, pure and mixed strategies
+• Best responses and Nash equilibrium: existence and its
+interpretations Module 2: Evolutionary game theory — 3 lectures
+• Population games and Evolutionarily stable strategies (ESS)
+31
+• Replicator dynamics, and their relationship with Nash equilibrium 8
+and ESS Module 3: Dynamics in games — 6 lectures
+===== PAGE 319 =====
+• Differential equations, differential inclusions and stochastic approximation
+• Best-response dynamics
+• Brown–von Neumann–Nash (BNN) dynamics
+• Comparison of replicator, best-response and BNN
+dynamics Module 4: Learning in games — 5 lectures
+• Fictitious play, Smooth fictitious play
+• Reinforcement learning and payoff-based learning
+• Belief-based versus payoff-based
+learning Module 5: Online learning — 2
+lectures
+• Regret minimisation in repeated decision-making
+• Multiplicative weights algorithm
+• No-regret learning and its connection to Nash
+equilibrium Module 6: Stochastic and behavioural game
+dynamics — 5 lectures
+• Noisy best responses and logit dynamics
+• Random perturbations and stochastic stability
+• Bounded rationality and heterogeneous agents
+• Social influence and imitation
+Preferred Textbooks :
+1. Narahari, Y. (2014). Game theory and Mechanism design (Vol. 4). Singapore: World Scientific.
+2. Webb, J. N. (2007). Game theory: decisions, interaction and Evolution. London:
+Springer London.
+3. Vivek Borkar, Stochastic Approximation: A Dynamical Systems Viewpoint (2008).
+4. D. Fudenberg and D.K. Levine, Theory of Learning in Games, M.I.T. Press, 1998.
+5. N. Cesa-Bianchi and G. Lugosi, Prediction, Learning and Games, Cambridge
+University Press, 2006.
+6. Prosch, B. (2018). Colin F. Camerer: Behavioral Game Theory. Experiments in
+Strategic Interaction. AUC PHILOSOPHICA ET HISTORICA, 2004(1), 139-140.
+7. Matthew O. Jackson, Social and Economic Networks (2008) 31
+9
+Reference Books :
+1. K. Sigmund (Editor), Evolutionary Game Dynamics, AMS, 2011.
+===== PAGE 320 =====
+2. W.H. Sandholm, Population Games and Evolutionary Dynamics, M.I.T. Press, 2010.
+3. J. Hofbauer and K. Sigmund, Evolutionary Games and Population Dynamics,
+Cambridge University Press, 1998.
+4. Several recent and relevant research and survey papers.
+E-book Links : NA
+Grading Plan :
+(The table is only indicative)
+Type of Evaluation Weightage (in %)
+Quiz-1 10
+Mid Sem Exam 30
+Quiz-2 10
+End Sem Exam 30
+Project 20
+Mapping of Course Outcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest,
+PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO2 PSO3 PSO4
+1 3 1 2 - - - - 1 1 - 2 2 - - 3
+CO1
+1 3 1 3 - - - - 1 - - 2 2 - - 3
+CO2
+1 3 1 3 - - - - 1 - - 2 2 - - 3
+CO3
+1 3 1 3 - - - - 1 - - 2 2 - - 3
+CO4
+1 3 1 3 - - - - 1 1 - 2 2 - - 3
+CO5
+1 3 1 3 - - - - 1 2 - 3 2 - - 3
+CO6
+or a ‘-’ dash mark if not at all relevant).
+Teaching-Learning Strategies in brief (4-5 sentences):
+The course does not assume any prerequisites. The first module will provide a basic
+framework that students can easily follow for the rest of the course. The students will
+be evaluated regularly with quizzes. In-class interactions will be highly encouraged. As
+part of the evaluations, a reading assignment will be proposed to expose students to
+the latest research in this domain.
+32
+===============================================================
+0
