@@ -1,6 +1,6 @@
 // Course data for Spring 2027 (2026-27 Semester II), curated from:
 //   CourseOfferings-S27-V3.pdf (15 Dec 2026)       - courses, faculty, caps, programmes
-//   Lecture-Timetable_S27-V3.pdf                   - meeting slots (MEET table below)
+//   Lecture-Timetable_S27-V4.pdf                   - meeting slots (MEET table below)
 // Course details come from the Spring 2027 syllabus (js/syllabi-s27.js). A
 // course missing from it falls back to the Spring 2026 syllabus
 // (js/syllabi-s26.js, matched by course code), marked as a stand-in. The S26
@@ -388,7 +388,7 @@
   def("PD9.404", "PDM Project-4", "0-2-6-8", "", { nonCourse: true });
   def("PD9.602", "PDM Seminar", "0 Cr", "Guest Speakers", { nonCourse: true });
 
-  /* ---------------- Meeting slots (Lecture-Timetable_S27-V3) ----------------
+  /* ---------------- Meeting slots (Lecture-Timetable_S27-V4) ----------------
      Generated from the grid with `node scripts/s27-grid.js`. Lab blocks span the
      periods their time covers (e.g. 2-5pm = periods 4 and 5). */
   var MEET = {
@@ -408,22 +408,22 @@
     "EC4.202": "Tue4 Fri4", "EC5.206": "Tue1 Fri1", "EC2.206": "Tue4 Fri4", "EC2.207": "Tue1 Fri1",
     "CS7.504a": "Wed2 Sat2", "HS0.208": "Wed2 Sat2", "HS0.222": "Wed2 Sat2", "HS0.225": "Wed2 Sat2",
     "HS0.210": "Tue6 Fri6", "HS0.223": "Tue5 Fri5", "HS0.224": "Wed2 Sat2", "CS1.404": "Mon1 Thu1",
-    "CS1.406": "Tue4 Fri4", "CS8.401": "Mon3 Thu3", "CS4.401": "Tue4 Fri4", "CS6.401": "Tue2 Fri2",
+    "CS1.406": "Tue4 Fri4", "CS8.401": "Mon3 Thu3", "CS4.401": "Wed3 Sat3", "CS6.401": "Tue2 Fri2",
     "CS3.401": "Wed1 Sat1", "CS1.403": "Tue6 Fri6", "CS7.403": "Mon5 Thu5", "CS7.505": "Tue2 Fri2",
     "EC4.404": "Tue6 Fri6", "GS2.503": "Tue6 Fri6", "HS3.304": "Mon6 Thu6", "HS4.303": "Tue5 Fri5",
     "HS3.305": "Tue5 Fri5", "HS4.301": "Wed2 Sat2", "HS0.306": "Mon6 Thu6", "HS1.302": "Tue5 Fri5",
     "HS8.304": "Tue5 Fri5", "HS1.209": "Tue5 Fri5", "CS9.425": "Tue5 Fri5", "HS7.301": "Tue2 Fri2",
     "SC4.411": "Mon2 Thu2", "SC2.301": "Mon2 Thu2", "SC2.316": "Tue1 Fri1", "SC1.308": "Mon2 Thu2",
-    "SC1.420": "Tue1 Fri1", "SC3.316": "Tue1 Fri1", "SC2.315": "Tue1 Fri1", "SC1.426": "Mon2 Thu2",
-    "SC3.404": "Tue1 Fri1", "SC3.410": "Mon2 Thu2", "MA7.501": "Mon4 Thu4", "CS1.502": "Tue4 Fri4",
-    "MA4.301": "Tue3 Fri3", "CL5.401": "Mon1 Thu1", "EC5.408": "Mon3 Thu3", "CL3.408": "Tue2 Fri2",
-    "CL3.409": "Tue4 Fri4", "CL3.413": "Tue4 Fri4", "CL3.414": "Tue3 Fri3", "CL3.406": "Wed1 Sat1",
-    "EC5.414": "Tue2 Fri2", "EC2.401": "Tue2 Fri2", "EC2.502": "Mon5 Thu5", "EC2.411": "Tue2 Fri2",
-    "EC2.412": "Mon1 Thu1", "EC4.403": "Mon3 Thu3", "CS7.401": "Wed1 Sat1", "CS8.403": "Tue3 Fri3",
-    "CS8.402": "Mon1 Thu1", "CS3.404": "Tue2 Fri2", "CG3.501": "Tue4 Fri4", "CG3.403": "Mon3 Thu3",
-    "CG2.401": "Mon3 Thu3", "CS7.603": "Mon4 Thu4", "CG9.600": "Mon3 Thu3", "CS7.405": "Mon3 Thu3",
-    "GS1.401": "Tue4 Fri4", "CG4.401": "Tue4 Fri4", "EC5.411": "Tue6 Fri6", "CS7.506": "Tue4 Fri4",
-    "EC4.501": "Tue4 Fri4", "CS1.411": "Mon5 Thu5", "CS1.410": "Tue3 Fri3", "CS7.504b": "Wed2 Sat2",
+    "SC1.420": "Tue1 Fri1", "SC3.316": "Tue1 Fri1", "SC1.426": "Mon2 Thu2", "SC3.404": "Tue1 Fri1",
+    "SC3.410": "Mon2 Thu2", "MA7.501": "Mon4 Thu4", "CS1.502": "Tue4 Fri4", "MA4.301": "Tue3 Fri3",
+    "CL5.401": "Mon1 Thu1", "EC5.408": "Mon3 Thu3", "CL3.408": "Tue2 Fri2", "CL3.409": "Tue4 Fri4",
+    "CL3.413": "Tue4 Fri4", "CL3.414": "Tue3 Fri3", "CL3.406": "Wed1 Sat1", "EC5.414": "Tue2 Fri2",
+    "EC2.401": "Tue2 Fri2", "EC2.502": "Mon5 Thu5", "EC2.411": "Tue2 Fri2", "EC2.412": "Mon1 Thu1",
+    "EC4.403": "Mon3 Thu3", "CS7.401": "Wed1 Sat1", "CS8.403": "Tue3 Fri3", "CS8.402": "Mon1 Thu1",
+    "CS3.404": "Tue2 Fri2", "CG3.501": "Tue4 Fri4", "CG3.403": "Mon3 Thu3", "CG2.401": "Mon3 Thu3",
+    "CS7.603": "Mon4 Thu4", "CG9.600": "Mon3 Thu3", "CS7.405": "Mon3 Thu3", "GS1.401": "Tue4 Fri4",
+    "CG4.401": "Tue4 Fri4", "EC5.411": "Tue6 Fri6", "CS7.506": "Tue4 Fri4", "EC4.501": "Tue4 Fri4",
+    "CS1.411": "Mon5 Thu5", "CS1.410": "Tue3 Fri3", "CS7.504b": "Wed2 Sat2",
     "EC2.417": "Wed2 Wed3 Wed4 Wed5", "GS3.404": "Mon3 Thu3", "GS1.502": "Tue2 Fri2",
     "CG5.405": "Mon5 Thu5", "CS6.504": "Mon3 Thu3", "OC6.303": "Tue4 Fri4", "CS9.433": "Tue3 Fri3",
     "CS5.401": "Mon1 Thu1", "CE8.401": "Tue3 Fri3", "CS9.441": "Tue4 Fri4", "OC6.301": "Mon3 Thu3",
@@ -448,9 +448,11 @@
     "SC4.111": "Lab on Tuesday and Friday 2:00-5:00 PM.",
     "PD2.422": "Saturday 2:00-5:00 PM.",
     "EC2.417": "Wednesday 10:30 AM-5:30 PM.",
-    "CS8.301": "The timetable lists it at Mon and Thu 3:35 PM, marked (H2) on Monday and both (H1) " +
-      "and (H2) on Thursday; the offerings document lists it as H1.",
+    "CS8.301": "The timetable lists it at Mon and Thu 3:35 PM marked (H2); the offerings document " +
+      "lists it as H1. Check which half before planning around it.",
     "OC3.102": "Wednesday only.",
+    "CS1.305": "Timetable V4 lists a second section (CS1.305b) in the same Tue/Fri 8:30 AM slot.",
+    "SC2.315": "Dropped from lecture timetable V4 (it was Tue/Fri 8:30 AM in V3), though still in the offerings document.",
     "GS3.401": "Project based; the timetable lists it at Mon and Thu 2:00 PM."
   };
 
@@ -628,14 +630,14 @@
     meta: {
       semester: "Spring 2027 (2026-27 Semester II)",
       offeringsVersion: "V3 (15 December 2026)",
-      timetableVersion: "V3",
+      timetableVersion: "V4",
       syllabusVersion: "V2 (10 December 2026)",
       // Shown in the course details for a course with no slot in the timetable.
-      scheduleMissing: "Not on the lecture timetable (V3).",
+      scheduleMissing: "Not on the lecture timetable (V4).",
       syllabusMissing: "Will be updated once Syllabus doc is released.",
       // Top-of-page note on the Courses page.
       pageNote: "Course details are from the Spring 2027 syllabus (V2, 10 Dec 2026); " +
-        "slots are from the Spring 2027 lecture timetable (V3).",
+        "slots are from the Spring 2027 lecture timetable (V4).",
       // Fallback syllabus (js/syllabi-s26.js) for courses missing from S27;
       // also the baseline for the "faculty changed" highlight.
       prevSource: "Spring 2026",

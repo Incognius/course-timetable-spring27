@@ -65,6 +65,8 @@ const ALIAS = {
   // (CS1.411) is its own entry and matches by name.
   "cognitive science seminar": "CG9.600",
   "geospatial for sustainable development": "GS3.401",
+  // V4 adds a second section of Algorithms Engineering in the same slot.
+  "introduction to algorithms engineering cs1 305b": "CS1.305",
   "compilers": "CS1.403"
 };
 
