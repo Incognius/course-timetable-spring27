@@ -1,6 +1,6 @@
 // Course data for Spring 2027 (2026-27 Semester II), curated from:
 //   CourseOfferings-S27-V3.pdf (15 Dec 2026)       - courses, faculty, caps, programmes
-//   Lecture-Timetable_S27-V4.pdf                   - meeting slots (MEET table below)
+//   Lecture-Timetable_S27-V6.pdf                   - meeting slots (MEET table below)
 // Course details come from the Spring 2027 syllabus (js/syllabi-s27.js). A
 // course missing from it falls back to the Spring 2026 syllabus
 // (js/syllabi-s26.js, matched by course code), marked as a stand-in. The S26
@@ -388,7 +388,7 @@
   def("PD9.404", "PDM Project-4", "0-2-6-8", "", { nonCourse: true });
   def("PD9.602", "PDM Seminar", "0 Cr", "Guest Speakers", { nonCourse: true });
 
-  /* ---------------- Meeting slots (Lecture-Timetable_S27-V4) ----------------
+  /* ---------------- Meeting slots (Lecture-Timetable_S27-V6) ----------------
      Generated from the grid with `node scripts/s27-grid.js`. Lab blocks span the
      periods their time covers (e.g. 2-5pm = periods 4 and 5). */
   var MEET = {
@@ -399,7 +399,7 @@
     "HS0.201": "Tue2 Fri2", "GS0.301": "Mon3 Thu3", "OC2.102": "Wed2 Sat2", "CS6.301": "Mon2 Thu2",
     "CS7.301": "Wed2 Sat2", "HS8.102a": "Mon3 Thu3", "HS8.102b": "Mon4 Thu4", "SC1.111a": "Tue6 Fri6",
     "SC1.111b": "Wed3 Sat3", "OC3.102": "Wed3", "EC5.203": "Tue5 Fri5", "EC2.202": "Tue2 Tue3 Fri2 Fri3",
-    "EC2.204": "Mon4 Thu4", "SC1.204": "Mon4 Thu4", "SC1.205": "Tue2 Fri2", "SC2.203": "Tue2 Fri2",
+    "EC2.204": "Mon4 Thu4", "SC1.204": "Mon4 Thu4", "SC1.205": "Tue3 Fri3", "SC2.203": "Tue2 Fri2",
     "SC2.202": "Mon3 Thu3", "SC4.111": "Tue4 Tue5 Fri4 Fri5", "CL2.204": "Tue3 Fri3",
     "HS0.302": "Tue3 Fri3", "HS1.211": "Mon4 Thu4", "GS3.401": "Mon4 Thu4", "SC3.203": "Mon4 Thu4",
     "CS8.301": "Mon5 Thu5", "EC5.205": "Mon1 Thu1", "CS1.305": "Tue1 Fri1", "CS9.312": "Tue1 Fri1",
@@ -429,7 +429,7 @@
     "CS5.401": "Mon1 Thu1", "CE8.401": "Tue3 Fri3", "CS9.441": "Tue4 Fri4", "OC6.301": "Mon3 Thu3",
     "SC6.401": "Mon6 Thu6", "CS2.502": "Mon3 Thu3", "OC6.302": "Tue4 Fri4", "OC6.401": "Mon4 Thu4",
     "PD1.411": "Mon5 Thu5", "PD2.406": "Mon5 Thu5", "CS9.424": "Mon3 Thu3", "PD2.403": "Mon6 Thu6",
-    "PD2.502": "Tue1 Fri1", "CE1.603": "Mon1 Thu1", "CE1.608": "Tue2 Fri2", "CE1.609": "Tue3 Fri3",
+    "PD2.502": "Tue1 Fri1", "CE1.603": "Mon1 Thu1", "CE1.608": "Mon5 Thu5", "CE1.609": "Tue3 Fri3",
     "CE1.601": "Mon2 Thu2", "CS0.302": "Tue2 Fri2", "PD2.422": "Sat4 Sat5"
   };
 
@@ -451,7 +451,7 @@
     "CS8.301": "The timetable lists it at Mon and Thu 3:35 PM marked (H2); the offerings document " +
       "lists it as H1. Check which half before planning around it.",
     "OC3.102": "Wednesday only.",
-    "CS1.305": "Timetable V4 lists a second section (CS1.305b) in the same Tue/Fri 8:30 AM slot.",
+    "CS1.305": "Timetable V4 added a second section (printed CS1.305b in V4, CS1.405b in V6) in the same Tue/Fri 8:30 AM slot.",
     "SC2.315": "Dropped from lecture timetable V4 (it was Tue/Fri 8:30 AM in V3), though still in the offerings document.",
     "GS3.401": "Project based; the timetable lists it at Mon and Thu 2:00 PM."
   };
@@ -630,14 +630,14 @@
     meta: {
       semester: "Spring 2027 (2026-27 Semester II)",
       offeringsVersion: "V3 (15 December 2026)",
-      timetableVersion: "V4",
+      timetableVersion: "V6",
       syllabusVersion: "V3 (17 December 2026)",
       // Shown in the course details for a course with no slot in the timetable.
-      scheduleMissing: "Not on the lecture timetable (V4).",
+      scheduleMissing: "Not on the lecture timetable (V6).",
       syllabusMissing: "Will be updated once Syllabus doc is released.",
       // Top-of-page note on the Courses page.
       pageNote: "Course details are from the Spring 2027 syllabus (V3, 17 Dec 2026); " +
-        "slots are from the Spring 2027 lecture timetable (V4).",
+        "slots are from the Spring 2027 lecture timetable (V6).",
       // Fallback syllabus (js/syllabi-s26.js) for courses missing from S27;
       // also the baseline for the "faculty changed" highlight.
       prevSource: "Spring 2026",

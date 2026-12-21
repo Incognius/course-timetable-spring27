@@ -67,13 +67,15 @@ const ALIAS = {
   "geospatial for sustainable development": "GS3.401",
   // V4 adds a second section of Algorithms Engineering in the same slot.
   "introduction to algorithms engineering cs1 305b": "CS1.305",
+  "introduction to algorithms engineering cs1 405b": "CS1.305", // V6 misprints the code as CS1.405b
   "compilers": "CS1.403"
 };
 
 // Grid entries with no course in the offerings V2 document.
 const NOT_OFFERED = new Set([
   "ethics of witnessing", // in timetable V1, dropped from offerings V2
-  "engineering virtual reality systems" // CS6.402 is not in offerings V2
+  "engineering virtual reality systems", // CS6.402 is not in offerings V2
+  "ai in structural engineering" // new in timetable V6 (Mon/Thu 2 PM); not in offerings V3 or syllabus V3
 ]);
 
 // Non-course cells.

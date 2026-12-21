@@ -19,7 +19,7 @@ Semester II)**.
   since Spring 2026, the details highlight it and show who taught it then.
 - **Timetable** (`timetable.html`) — the builder: pick a programme (cores
   fill in), add electives by click or drag, see clashes and the credit total,
-  export an `.ics`. Slots come from `Lecture-Timetable_S27-V4.pdf`.
+  export an `.ics`. Slots come from `Lecture-Timetable_S27-V6.pdf`.
 
 **Semester switch** — the toggle in the header flips the whole site between
 **Spring 2027** (default) and **Monsoon 2026** (last semester: offerings V5,
@@ -61,10 +61,13 @@ that are kept as published, each with a note on the course:
 - *"Compilers"* (Tue/Fri 17:10) is CS1.403; Compilers for Machine Learning
   (CS1.411) has its own slot. Sports-2, Sports-4 and Molecular Symmetry and
   Quantum Mechanics (dropped from timetable V4) have no slot. V4 also lists a
-  second section of Introduction to Algorithms Engineering (CS1.305b) in the
-  same slot as the first.
-- *Engineering Virtual Reality Systems* is in the grid but not in the
-  offerings, so it is skipped.
+  second section of Introduction to Algorithms Engineering in the same slot
+  as the first (printed CS1.305b in V4, CS1.405b in V6).
+- V6 moved Statistical Mechanics (H2) to Tue/Fri 11:40 and Analysis & Design
+  of Precast and Prestressed Structures to Mon/Thu 15:35.
+- *Engineering Virtual Reality Systems* and *AI in Structural Engineering*
+  (new in V6, Mon/Thu 14:00) are in the grid but not in the offerings, so
+  they are skipped.
 - Timetable V2 resolved the three core clashes V1 had (UG1 CHD, UG2 CSE,
   UG2 ECE); the validator reports any that come back.
 - The Spring 2027 academic calendar isn't out, so the `.ics` export assumes
@@ -100,7 +103,7 @@ All data is derived from the three official PDFs (kept in the repo root):
 | `Consolidated Lecture Time Table_M26.pdf` | weekly slot for each course |
 | `Courses-Syllabus_M26-V1.pdf` | verbatim syllabus text |
 | `CourseOfferings-S27-V3.pdf` | Spring 2027 courses, credits, faculty, programme cores |
-| `Lecture-Timetable_S27-V4.pdf` | Spring 2027 weekly slot for each course |
+| `Lecture-Timetable_S27-V6.pdf` | Spring 2027 weekly slot for each course |
 | `Courses-Syllabus_S27-V3.pdf` | Spring 2027 syllabus: course details |
 | `Courses-Syllabus_S26-V1.pdf` | Spring 2026 syllabus: stand-in for courses missing from S27, and the Spring 2026 faculty |
 
