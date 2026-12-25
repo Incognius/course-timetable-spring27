@@ -1,7 +1,8 @@
-// Timetable export as an image (PNG) or a one-page PDF.
-// The grid is drawn on a canvas (always in light colours, so it prints well);
-// the PDF wraps that drawing as a JPEG in a minimal hand-written PDF file, so
-// no library is needed and it works offline / over file://.
+// Timetable export as an image (PNG) or a one-page PDF, from a dialog that
+// previews the image. The grid is drawn on a canvas (always in light
+// colours, so it prints well); the PDF wraps that drawing as a JPEG in a
+// minimal hand-written PDF file, so no library is needed and it works
+// offline / over file://.
 
 (function () {
   "use strict";
@@ -286,20 +287,6 @@
     return canvas;
   }
 
-  function save(blob, filename) {
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = filename;
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-  }
-
-  function png(selection, info, filename) {
-    var canvas = render(selection, info);
-    canvas.toBlob(function (blob) { save(blob, filename); }, "image/png");
-  }
-
   // One-page PDF holding the drawing as a JPEG (PDFs embed JPEG data as is,
   // via /DCTDecode). A4, landscape or portrait to suit the drawing's shape.
   function pdfBytes(jpeg, imgW, imgH) {
@@ -339,13 +326,76 @@
     return new Blob(parts, { type: "application/pdf" });
   }
 
-  function pdf(selection, info, filename) {
-    var canvas = render(selection, info);
-    var b64 = canvas.toDataURL("image/jpeg", 0.92).split(",")[1];
-    var bin = atob(b64), jpeg = new Uint8Array(bin.length);
-    for (var i = 0; i < bin.length; i++) jpeg[i] = bin.charCodeAt(i);
-    save(pdfBytes(jpeg, canvas.width, canvas.height), filename);
+  function canvasBytes(canvas, type, quality) {
+    // synchronous (toDataURL), so everything happens inside the click
+    var b64 = canvas.toDataURL(type, quality).split(",")[1];
+    var bin = atob(b64), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return bytes;
   }
 
-  window.TT_EXPORT = { render: render, png: png, pdf: pdf };
+  // Export dialog: a preview of the image plus real links to the PNG and the
+  // PDF. Tapping a plain <a download> link is what works most widely (iPhone
+  // Safari, Android); in-app browsers (WhatsApp, Instagram) often block
+  // downloads, so the dialog also offers Share and press-and-hold on the image.
+  var urls = [];
+  function dialog() {
+    var el = document.getElementById("export-overlay");
+    if (el) return el;
+    el = document.createElement("div");
+    el.id = "export-overlay";
+    el.className = "modal-overlay export-overlay";
+    el.innerHTML =
+      '<div class="modal export-modal" role="dialog" aria-modal="true" aria-labelledby="export-title">' +
+      '<button class="close" type="button" aria-label="Close">×</button>' +
+      '<h2 id="export-title">Export timetable</h2>' +
+      '<div class="export-actions">' +
+      '<a class="btn primary" id="export-png">Download image (PNG)</a>' +
+      '<a class="btn" id="export-pdf">Download PDF</a>' +
+      '<button class="btn" type="button" id="export-share" hidden>Share…</button>' +
+      "</div>" +
+      '<p class="export-hint">On a phone you can also press and hold the image to save it. ' +
+      "If nothing downloads inside WhatsApp or Instagram, open the site in Safari or Chrome.</p>" +
+      '<img id="export-img" alt="Timetable preview">' +
+      "</div>";
+    document.body.appendChild(el);
+    function close() {
+      el.classList.remove("open");
+      urls.forEach(function (u) { URL.revokeObjectURL(u); });
+      urls = [];
+    }
+    el.addEventListener("click", function (e) {
+      if (e.target === el || e.target.closest(".close")) close();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && el.classList.contains("open")) close();
+    });
+    return el;
+  }
+
+  function open(selection, info, baseName) {
+    var canvas = render(selection, info);
+    var pngBytes = canvasBytes(canvas, "image/png");
+    var png = new Blob([pngBytes], { type: "image/png" });
+    var pdf = pdfBytes(canvasBytes(canvas, "image/jpeg", 0.92), canvas.width, canvas.height);
+    var el = dialog();
+    var pngUrl = URL.createObjectURL(png), pdfUrl = URL.createObjectURL(pdf);
+    urls.push(pngUrl, pdfUrl);
+    var a = el.querySelector("#export-png"), b = el.querySelector("#export-pdf");
+    a.href = pngUrl; a.download = baseName + ".png";
+    b.href = pdfUrl; b.download = baseName + ".pdf";
+    el.querySelector("#export-img").src = pngUrl;
+
+    var share = el.querySelector("#export-share");
+    var file = typeof File === "function" ? new File([png], baseName + ".png", { type: "image/png" }) : null;
+    var canShare = !!(file && navigator.canShare && navigator.canShare({ files: [file] }));
+    share.hidden = !canShare;
+    share.onclick = canShare ? function () {
+      navigator.share({ files: [file], title: info.title }).catch(function () { /* cancelled */ });
+    } : null;
+    el.classList.add("open");
+    a.focus();
+  }
+
+  window.TT_EXPORT = { render: render, open: open, pdfBytes: pdfBytes };
 })();

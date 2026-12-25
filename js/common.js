@@ -163,7 +163,7 @@
     btn.addEventListener("click", function () {
       var next = current() === "dark" ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
-      localStorage.setItem("m26-theme", next);
+      try { localStorage.setItem("m26-theme", next); } catch (e) { /* storage blocked */ }
       label();
     });
     label();

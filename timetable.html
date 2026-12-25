@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timetable — Spring 2027</title>
-<script>(function(){var t=localStorage.getItem("m26-theme");if(t)document.documentElement.setAttribute("data-theme",t);})();</script>
-<link rel="stylesheet" href="css/style.css">
+<script>(function(){try{var t=localStorage.getItem("m26-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<link rel="stylesheet" href="css/style.css?v=20261225">
 </head>
 <body class="tt-page">
 
@@ -40,8 +40,7 @@
       <span id="grid-title" style="font-weight:600"></span>
       <span class="spacer"></span>
       <button class="btn" id="btn-reset">Reset selection</button>
-      <button class="btn" id="btn-png" title="Save the timetable as a PNG image">Export image</button>
-      <button class="btn" id="btn-pdf" title="Save the timetable as a one-page PDF">Export PDF</button>
+      <button class="btn" id="btn-export" title="Save the timetable as an image or a PDF">Export image / PDF</button>
       <button class="btn primary" id="btn-ics">Export .ics</button>
     </div>
     <div class="grid-wrap"><table class="timetable" id="tt-table"></table></div>
@@ -50,9 +49,12 @@
       H1/H2 half-semester courses sharing a slot do not clash.
     </p>
     <p class="grid-note" id="ics-note"></p>
-    <div class="detail-card" id="detail-card">
-      <div class="placeholder">Select a course to see its details here.</div>
+    <div class="cmp-head">
+      <h2>Course details</h2>
+      <span class="cmp-hint">Click a course to preview · double-click or Pin to compare side by side</span>
+      <button class="btn small" id="cmp-clear" type="button" hidden>Close all</button>
     </div>
+    <div class="detail-card" id="detail-card"></div>
   </main>
 
   <aside class="tt-side">
@@ -72,11 +74,11 @@
 
 </div>
 
-<script src="js/semester.js"></script>
-<script src="js/common.js"></script>
-<script src="js/ics.js"></script>
-<script src="js/export.js"></script>
-<script src="js/timetable.js"></script>
+<script src="js/semester.js?v=20261225"></script>
+<script src="js/common.js?v=20261225"></script>
+<script src="js/ics.js?v=20261225"></script>
+<script src="js/export.js?v=20261225"></script>
+<script src="js/timetable.js?v=20261225"></script>
 <script data-goatcounter="https://incog.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
 </body>

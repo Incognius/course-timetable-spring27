@@ -50,8 +50,14 @@
     }
   };
 
+  // Cache-busting: the pages load this file as js/semester.js?v=<version>;
+  // the data files get the same ?v= so a deploy never mixes old and new files.
+  var me = document.currentScript && document.currentScript.src;
+  var ver = me && /[?&]v=([^&#]+)/.exec(me);
+  var suffix = ver ? "?v=" + ver[1] : "";
+
   document.documentElement.setAttribute("data-sem", id);
   SEMESTERS[id].scripts.forEach(function (src) {
-    document.write('<script src="' + src + '"><\/script>');
+    document.write('<script src="' + src + suffix + '"><\/script>');
   });
 })();

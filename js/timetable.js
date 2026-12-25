@@ -22,18 +22,22 @@
   var state = load() || {};
   state.programme = state.programme || "";
   state.courses = state.courses || [];       // [{code, sectionLabel}]
-  state.lastSelected = state.lastSelected || null;
+  state.lastSelected = state.lastSelected || null; // the course in the preview pane
+  state.pinned = state.pinned || [];               // courses kept open side by side
   // Drop anything saved under a code the current data no longer has (codes
   // change between document versions, e.g. "New" courses getting real codes).
   state.courses = state.courses.filter(function (s) { return s && D.courses[s.code]; });
   if (state.lastSelected && !D.courses[state.lastSelected]) state.lastSelected = null;
+  state.pinned = state.pinned.filter(function (code) { return D.courses[code]; });
   if (state.programme && !D.programmes[state.programme]) state.programme = "";
 
   function load() {
     try { return JSON.parse(localStorage.getItem(STORE_KEY)); }
     catch (e) { return null; }
   }
-  function save() { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* storage blocked: works for this visit */ }
+  }
 
   function selected(code) {
     return state.courses.find(function (s) { return s.code === code; }) || null;
@@ -186,7 +190,9 @@
       return (
         '<div class="' + cls + '" draggable="true" data-code="' + esc(code) + '">' +
         '<div class="top"><span class="code">' + esc(code) + "</span>" +
-        '<span class="code">' + esc(c.ltpc) + "</span></div>" +
+        '<span class="code">' + esc(c.ltpc) +
+        '<button class="peek" type="button" data-peek="' + esc(code) + '" title="Show details without adding">Details</button>' +
+        "</span></div>" +
         "<div>" + esc(c.name) + "</div>" +
         '<div class="slot">' + esc(slotTxt) +
         (c.half ? " · " + esc(c.half) : "") + "</div>" +
@@ -214,6 +220,8 @@
       e.stopPropagation();
       return;
     }
+    var peek = e.target.closest("button[data-peek]");
+    if (peek) { preview(peek.getAttribute("data-peek")); e.stopPropagation(); return; }
     var row = e.target.closest(".pick-row");
     if (!row) return;
     toggleCourse(row.getAttribute("data-code"));
@@ -229,7 +237,6 @@
 
   function removeCourse(code) {
     state.courses = state.courses.filter(function (s) { return s.code !== code; });
-    if (state.lastSelected === code) state.lastSelected = null;
     save();
     renderAll();
   }
@@ -280,7 +287,10 @@
           var sub = [];
           if (sel.sectionLabel) sub.push("Sec " + sel.sectionLabel);
           if (c.half) sub.push(c.half);
-          return '<div class="ev">' + esc(shorten(c.name)) +
+          var shown = state.pinned.indexOf(sel.code) !== -1 ? " pinned" :
+            sel.code === state.lastSelected ? " previewed" : "";
+          return '<div class="ev' + shown + '" data-code="' + esc(sel.code) + '"' +
+            ' title="Click: show details · Double-click: pin to compare">' + esc(shorten(c.name)) +
             (sub.length ? '<div class="sub2">' + esc(sub.join(" · ")) + "</div>" : "") +
             "</div>";
         }).join("") + "</td>";
@@ -343,7 +353,7 @@
       if (sel.sectionLabel) extra.push("Sec " + sel.sectionLabel);
       extra.push(c.credits != null ? c.credits + " cr" : c.ltpc);
       return '<div class="sel-row' + (noslot ? " noslot" : "") + '">' +
-        '<span class="nm">' + esc(c.name) +
+        '<span class="nm" data-code="' + esc(sel.code) + '" title="Click: show details · Double-click: pin to compare">' + esc(c.name) +
         ' <span style="color:var(--text-dim);font-size:0.7rem">(' + esc(extra.join(", ")) + ")</span></span>" +
         '<button class="rm" data-code="' + esc(sel.code) + '" title="Remove">×</button>' +
         "</div>";
@@ -352,23 +362,76 @@
 
   $("sel-list").addEventListener("click", function (e) {
     var btn = e.target.closest("button.rm");
-    if (btn) removeCourse(btn.getAttribute("data-code"));
+    if (btn) { removeCourse(btn.getAttribute("data-code")); return; }
+    var nm = e.target.closest(".nm[data-code]");
+    if (nm) preview(nm.getAttribute("data-code"));
+  });
+  $("sel-list").addEventListener("dblclick", function (e) {
+    var nm = e.target.closest(".nm[data-code]");
+    if (nm) pin(nm.getAttribute("data-code"));
   });
 
-  /* ---------- course detail card (most recently selected) ---------- */
-  function sylBlock(title, body) {
-    if (!body) return "";
-    return "<div><h3>" + esc(title) + '</h3><div class="syl">' + esc(body) + "</div></div>";
+  /* ---------- course details: preview pane + pinned panes ----------
+     Click a course (grid block, selected list, or "Details" in the list) to
+     show it in the preview pane; double-click it, or press Pin, to keep it
+     open. Pinned panes sit side by side for comparing; × closes one. */
+  function preview(code) {
+    if (!D.courses[code]) return;
+    state.lastSelected = code;
+    save();
+    markGrid();
+    renderDetail();
+    flash(code);
   }
 
-  function renderDetail() {
-    var card = $("detail-card");
-    var code = state.lastSelected;
-    if (!code || !D.courses[code]) {
-      card.innerHTML = '<div class="placeholder">Select a course to see its details here.</div>';
-      return;
-    }
+  function pin(code) {
+    if (!D.courses[code]) return;
+    if (state.pinned.indexOf(code) === -1) state.pinned.push(code);
+    if (state.lastSelected === code) state.lastSelected = null;
+    save();
+    markGrid();
+    renderDetail();
+    flash(code);
+  }
+
+  function closePane(code) {
+    state.pinned = state.pinned.filter(function (c) { return c !== code; });
+    if (state.lastSelected === code) state.lastSelected = null;
+    save();
+    markGrid();
+    renderDetail();
+  }
+
+  // Mark the grid blocks shown below, in place: re-rendering the grid between
+  // the two clicks of a double-click would swallow the double-click.
+  function markGrid() {
+    Array.prototype.forEach.call(document.querySelectorAll("#tt-table .ev[data-code]"), function (el) {
+      var code = el.getAttribute("data-code");
+      var pinned = state.pinned.indexOf(code) !== -1;
+      el.classList.toggle("pinned", pinned);
+      el.classList.toggle("previewed", !pinned && code === state.lastSelected);
+    });
+  }
+
+  // bring a pane into view and blink it, so the click visibly did something
+  function flash(code) {
+    var pane = document.querySelector('.pane[data-code="' + code + '"]');
+    if (!pane) return;
+    pane.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
+    pane.classList.remove("flash");
+    void pane.offsetWidth;
+    pane.classList.add("flash");
+  }
+
+  function sylBlock(title, body, open) {
+    if (!body) return "";
+    return "<details" + (open ? " open" : "") + "><summary>" + esc(title) + "</summary>" +
+      '<div class="syl">' + esc(body) + "</div></details>";
+  }
+
+  function paneHtml(code, pinned) {
     var c = D.courses[code];
+    var sel = selected(code);
     // This semester's syllabus; else the previous offering's as a marked stand-in.
     var prev = A.syllabusFor(window.SYLLABI_S26, code);
     var cur = A.syllabusFor(A.SYLLABI, code);
@@ -379,35 +442,90 @@
     var schedule = c.sections.map(function (s) {
       return (s.label ? "Sec " + s.label + ": " : "") + A.meetingsText(s.meetings);
     }).join(" · ") || D.meta.scheduleMissing || "No scheduled slot on the lecture grid";
-    var facts = [
-      c.faculty.length ? c.faculty.join(", ") : null,
-      schedule,
-      c.categories.length ? "Counts as: " + c.categories.map(A.categoryLabel).join(", ") : null,
-      c.cap ? "Seat cap " + c.cap : null,
-      c.note
-    ].filter(Boolean).join(" · ");
+    var clash = !sel && wouldClash(code);
 
     var html =
-      '<div class="dc-head"><h2>' + esc(c.name) + "</h2>" +
-      '<span class="sub">' + esc(c.code) + " · " + esc(c.ltpc) +
-      (c.half ? " · " + esc(c.half) : "") + "</span></div>" +
-      '<p class="dc-facts">' + esc(facts) + "</p>" +
+      '<div class="pane' + (pinned ? " is-pinned" : " is-preview") + '" data-code="' + esc(code) + '">' +
+      '<div class="pane-bar">' +
+      '<span class="pane-tag">' + (pinned ? "Pinned" : "Preview") + "</span>" +
+      (pinned ? "" : '<button class="pane-btn" type="button" data-pin="' + esc(code) + '" title="Keep this open to compare">Pin</button>') +
+      '<button class="pane-btn" type="button" data-toggle="' + esc(code) + '" title="' +
+        (sel ? "Remove from your timetable" : "Add to your timetable") + '">' + (sel ? "Remove" : "+ Add") + "</button>" +
+      '<button class="pane-x" type="button" data-close="' + esc(code) + '" aria-label="Close">×</button>' +
+      "</div>" +
+      '<h3 class="pane-title">' + esc(c.name) + "</h3>" +
+      '<div class="pane-sub">' + esc(c.code) + " · " + esc(c.ltpc) +
+      (c.credits != null ? " · " + c.credits + " credits" : "") + (c.half ? " · " + esc(c.half) : "") + "</div>" +
+      '<dl class="pane-facts">' +
+      "<dt>Faculty</dt><dd>" + esc(c.faculty.join(", ") || "—") + "</dd>" +
+      "<dt>Slot</dt><dd>" + esc(schedule) +
+      (clash ? ' <span class="pane-warn">clashes with your selection</span>' : "") + "</dd>" +
+      (c.categories.length ? "<dt>Counts as</dt><dd>" + esc(c.categories.map(A.categoryLabel).join(", ")) + "</dd>" : "") +
+      (c.cap ? "<dt>Seat cap</dt><dd>" + esc(c.cap) + "</dd>" : "") +
+      (c.note ? "<dt>Note</dt><dd>" + esc(c.note) + "</dd>" : "") +
+      "</dl>" +
       (fc ? '<div class="fac-change"><strong>Faculty changed since ' + esc(src) + ".</strong> " +
         esc(src) + ": " + esc(fc.before) + "</div>" : "");
-
     if (syl) {
       if (standIn && D.meta.standInNote) html += '<div class="syl-note">' + esc(D.meta.standInNote) + "</div>";
-      var left = sylBlock("Prerequisites", syl.prerequisites) +
-                 sylBlock("Course outcomes", syl.outcomes) +
-                 sylBlock("Assessment", syl.assessment);
-      var right = sylBlock("Detailed syllabus", syl.topics) ||
-                  (syl.raw ? sylBlock("Syllabus (as published)", syl.raw) : "");
-      html += '<div class="dc-cols"><div>' + left + "</div><div>" + right + "</div></div>";
+      html += sylBlock("Prerequisites", syl.prerequisites, true) +
+              sylBlock("Course outcomes", syl.outcomes, true) +
+              sylBlock("Assessment", syl.assessment, true) +
+              (sylBlock("Detailed syllabus", syl.topics, false) ||
+               (syl.raw ? sylBlock("Syllabus (as published)", syl.raw, false) : ""));
     } else {
       html += '<p class="missing">' + esc(D.meta.syllabusMissing || "No syllabus available.") + "</p>";
     }
-    card.innerHTML = html;
+    return html + "</div>";
   }
+
+  function renderDetail() {
+    var card = $("detail-card");
+    var codes = state.pinned.slice();
+    var prevCode = state.lastSelected;
+    var showPreview = prevCode && D.courses[prevCode] && codes.indexOf(prevCode) === -1;
+    $("cmp-clear").hidden = codes.length + (showPreview ? 1 : 0) < 2;
+    if (!codes.length && !showPreview) {
+      card.className = "detail-card empty";
+      card.innerHTML = '<div class="placeholder">Click a course on the timetable, in your list, or ' +
+        '"Details" in the course list to see it here. Double-click (or Pin) to keep it open ' +
+        "and compare courses side by side.</div>";
+      return;
+    }
+    card.className = "detail-card";
+    card.innerHTML = codes.map(function (code) { return paneHtml(code, true); }).join("") +
+      (showPreview ? paneHtml(prevCode, false) : "");
+  }
+
+  $("detail-card").addEventListener("click", function (e) {
+    var b;
+    if ((b = e.target.closest("[data-pin]"))) pin(b.getAttribute("data-pin"));
+    else if ((b = e.target.closest("[data-close]"))) closePane(b.getAttribute("data-close"));
+    else if ((b = e.target.closest("[data-toggle]"))) {
+      var code = b.getAttribute("data-toggle");
+      var keepPreview = state.lastSelected;
+      toggleCourse(code);
+      // adding a course normally previews it; keep the panes as they were
+      if (state.lastSelected !== keepPreview && selected(code)) { state.lastSelected = keepPreview; save(); renderAll(); }
+    }
+  });
+  $("cmp-clear").addEventListener("click", function () {
+    state.pinned = [];
+    state.lastSelected = null;
+    save();
+    markGrid();
+    renderDetail();
+  });
+
+  // grid blocks: click = preview, double-click = pin
+  $("tt-table").addEventListener("click", function (e) {
+    var ev = e.target.closest(".ev[data-code]");
+    if (ev) preview(ev.getAttribute("data-code"));
+  });
+  $("tt-table").addEventListener("dblclick", function (e) {
+    var ev = e.target.closest(".ev[data-code]");
+    if (ev) { pin(ev.getAttribute("data-code")); window.getSelection && window.getSelection().removeAllRanges(); }
+  });
 
   /* ---------- toolbar ---------- */
   $("btn-reset").addEventListener("click", function () {
@@ -436,14 +554,11 @@
       footer: "Made with " + (url || "the course timetable site") + " · check the official documents before registering"
     };
   }
-  function exportName(ext) {
-    return (D.meta.icsFile || "timetable.ics").replace(/\.ics$/, "") + "." + ext;
+  function exportName() {
+    return (D.meta.icsFile || "timetable.ics").replace(/\.ics$/, "");
   }
-  $("btn-png").addEventListener("click", function () {
-    if (!$("btn-png").disabled) window.TT_EXPORT.png(state.courses, exportInfo(), exportName("png"));
-  });
-  $("btn-pdf").addEventListener("click", function () {
-    if (!$("btn-pdf").disabled) window.TT_EXPORT.pdf(state.courses, exportInfo(), exportName("pdf"));
+  $("btn-export").addEventListener("click", function () {
+    if (!$("btn-export").disabled) window.TT_EXPORT.open(state.courses, exportInfo(), exportName());
   });
 
   function renderAll() {
@@ -454,7 +569,7 @@
     var anySlot = state.courses.some(function (sel) {
       return D.courses[sel.code] && D.courses[sel.code].sections.length;
     });
-    $("btn-ics").disabled = $("btn-png").disabled = $("btn-pdf").disabled = !anySlot;
+    $("btn-ics").disabled = $("btn-export").disabled = !anySlot;
   }
 
   renderAll();
