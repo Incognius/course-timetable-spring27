@@ -19,7 +19,13 @@ Semester II)**.
   since Spring 2026, the details highlight it and show who taught it then.
 - **Timetable** (`timetable.html`) — the builder: pick a programme (cores
   fill in), add electives by click or drag, see clashes and the credit total,
-  export an `.ics`. Slots come from `Lecture-Timetable_S27-V6.pdf`.
+  export it as an `.ics`, a PNG image or a one-page PDF (`js/export.js`
+  draws the grid on a canvas; the PDF embeds that drawing, no library).
+  Slots come from `Lecture-Timetable_S27-V6.pdf`.
+- **Search** (both pages) — by code, name, faculty or short name: initials
+  are worked out from each course name, so "mlns", "smai", "dvd", "pois",
+  "ssp", "rl" or "tkhs1" find their course with no list to maintain
+  (`shortNames` in `js/common.js`). Exact short-name hits come first.
 
 **Semester switch** — the toggle in the header flips the whole site between
 **Spring 2027** (default) and **Monsoon 2026** (last semester: offerings V5,

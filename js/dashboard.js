@@ -106,7 +106,7 @@
     var codes = CODES.filter(function (code) {
       return passes(D.courses[code]);
     });
-    codes.sort();
+    A.sortByQuery(codes, $("f-search").value);
     tilesEl.innerHTML = codes.map(function (code) { return tileHtml(D.courses[code]); }).join("");
     $("f-count").textContent = codes.length + " of " + CODES.length + " courses";
   }

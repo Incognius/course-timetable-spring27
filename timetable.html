@@ -25,7 +25,7 @@
   <aside class="tt-picker">
     <div class="controls">
       <select id="prog-select"><option value="">Select your programme…</option></select>
-      <input type="search" id="pick-search" placeholder="Search courses" autocomplete="off">
+      <input type="search" id="pick-search" placeholder="Search courses or short names (SMAI…)" autocomplete="off">
       <select id="pick-filter">
         <option value="">All courses</option>
         <option value="noncourse">Honours / Thesis / Seminars</option>
@@ -40,6 +40,8 @@
       <span id="grid-title" style="font-weight:600"></span>
       <span class="spacer"></span>
       <button class="btn" id="btn-reset">Reset selection</button>
+      <button class="btn" id="btn-png" title="Save the timetable as a PNG image">Export image</button>
+      <button class="btn" id="btn-pdf" title="Save the timetable as a one-page PDF">Export PDF</button>
       <button class="btn primary" id="btn-ics">Export .ics</button>
     </div>
     <div class="grid-wrap"><table class="timetable" id="tt-table"></table></div>
@@ -73,6 +75,7 @@
 <script src="js/semester.js"></script>
 <script src="js/common.js"></script>
 <script src="js/ics.js"></script>
+<script src="js/export.js"></script>
 <script src="js/timetable.js"></script>
 <script data-goatcounter="https://incog.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>

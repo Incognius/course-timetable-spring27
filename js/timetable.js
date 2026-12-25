@@ -172,7 +172,8 @@
         if (cat && c.categories.indexOf(cat) === -1) return false;
       }
       return A.matchesQuery(c, q);
-    }).sort();
+    });
+    A.sortByQuery(codes, q);
 
     pickList.innerHTML = codes.map(function (code) {
       var c = D.courses[code];
@@ -421,14 +422,39 @@
     window.ICS.download(state.courses, D.meta.icsFile || "timetable.ics");
   });
 
+  // Image / PDF export of the grid (js/export.js).
+  function exportInfo() {
+    var prog = state.programme ? D.programmes[state.programme] : null;
+    var sem = (window.SEMESTER && window.SEMESTER.label) || D.meta.semester;
+    var src = ["Offerings " + D.meta.offeringsVersion];
+    if (D.meta.timetableVersion) src.push("Timetable " + D.meta.timetableVersion);
+    var url = /^https?:/.test(location.protocol) ? location.origin + location.pathname.replace(/[^/]*$/, "") : "";
+    return {
+      title: sem + " timetable" + (prog ? " · " + prog.label : ""),
+      subtitle: D.meta.semester + " · " + src.join(" · ") +
+        " · H1/H2 half-semester courses sharing a slot do not clash",
+      footer: "Made with " + (url || "the course timetable site") + " · check the official documents before registering"
+    };
+  }
+  function exportName(ext) {
+    return (D.meta.icsFile || "timetable.ics").replace(/\.ics$/, "") + "." + ext;
+  }
+  $("btn-png").addEventListener("click", function () {
+    if (!$("btn-png").disabled) window.TT_EXPORT.png(state.courses, exportInfo(), exportName("png"));
+  });
+  $("btn-pdf").addEventListener("click", function () {
+    if (!$("btn-pdf").disabled) window.TT_EXPORT.pdf(state.courses, exportInfo(), exportName("pdf"));
+  });
+
   function renderAll() {
     renderPicker();
     renderGrid();
     renderSide();
     renderDetail();
-    $("btn-ics").disabled = !state.courses.some(function (sel) {
+    var anySlot = state.courses.some(function (sel) {
       return D.courses[sel.code] && D.courses[sel.code].sections.length;
     });
+    $("btn-ics").disabled = $("btn-png").disabled = $("btn-pdf").disabled = !anySlot;
   }
 
   renderAll();

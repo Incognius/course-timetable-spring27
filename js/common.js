@@ -66,16 +66,88 @@
     return course.categories.some(function (c) { return cats.indexOf(c) !== -1; });
   }
 
-  // Search that tolerates punctuation in course codes: "cs7403", "cs7.403"
-  // and "CS 7.403" all match CS7.403; otherwise plain substring on
-  // code+name+faculty.
-  function matchesQuery(course, q) {
-    q = q.trim().toLowerCase();
-    if (!q) return true;
+  // ---- short names ("mlns", "smai", "dvd", "pois", "tkhs1") ----
+  // Built from the course name's initials, so no list needs maintaining.
+  // Several spellings are generated for each course, and a query matches
+  // if it equals or starts one of them:
+  //   - with and without small words (of, and, in, for, ...): PoIS / PIS
+  //   - acronyms inside the name kept whole or as one letter: SMAI / DVD
+  //   - without a leading "Introduction to" / "Topics in" / ...: SSP, RL
+  //   - roman numerals as digits: Science II -> s2, TKHS-I -> tkhs1
+  var SMALL_WORDS = /^(a|an|and|the|of|in|on|for|to|with|at|by|from|vs|via|into)$/;
+  var LEAD_WORDS = /^(introduction|intro|topics|advanced|advances|fundamentals|foundations|principles|basics|special)$/;
+  var ROMAN = { i: "1", ii: "2", iii: "3", iv: "4", v: "5", vi: "6" };
+
+  function cleanName(name) {
+    return String(name || "").replace(/\([^)]*\)/g, " "); // "(H1)", "(Section A, B&C)"
+  }
+
+  function shortNames(name) {
+    var words = cleanName(name).split(/[^A-Za-z0-9]+/).filter(Boolean);
+    var out = {};
+    function build(ws, capsWhole, keepSmall) {
+      return ws.filter(function (w) { return keepSmall || !SMALL_WORDS.test(w.toLowerCase()); })
+        .map(function (w) {
+          var lw = w.toLowerCase();
+          if (ROMAN[lw] && w === w.toUpperCase()) return ROMAN[lw];
+          if (/^\d+$/.test(w)) return w;
+          if (capsWhole && /^[A-Z][A-Za-z]*[A-Z]$/.test(w)) return lw; // AI, NLP, VLSI, IoT
+          return lw[0];
+        }).join("");
+    }
+    var sets = [words];
+    if (words.length > 1 && LEAD_WORDS.test(words[0].toLowerCase())) sets.push(words.slice(1));
+    sets.forEach(function (ws) {
+      [false, true].forEach(function (capsWhole) {
+        [false, true].forEach(function (keepSmall) {
+          var a = build(ws, capsWhole, keepSmall);
+          if (a.length >= 2) out[a] = true;
+        });
+      });
+    });
+    return Object.keys(out);
+  }
+
+  var shortCache = {};
+  function shortNamesOf(course) {
+    var k = course.code + "|" + course.name;
+    return shortCache[k] || (shortCache[k] = shortNames(course.name));
+  }
+
+  // "Science II" also matches "science 2".
+  function numeralsToDigits(s) {
+    return s.replace(/\b(i{1,3}|iv|vi?)\b/g, function (m) { return ROMAN[m]; });
+  }
+
+  // How well a course matches a search: 0 = its short name exactly,
+  // 1 = code or the start of a short name, 2 = text match, -1 = no match.
+  // Search tolerates punctuation in course codes: "cs7403", "cs7.403" and
+  // "CS 7.403" all match CS7.403.
+  function queryRank(course, q) {
+    q = String(q || "").trim().toLowerCase();
+    if (!q) return 2;
     var qCode = q.replace(/[^a-z0-9]/g, "");
-    if (qCode && course.code.toLowerCase().replace(/[^a-z0-9]/g, "").indexOf(qCode) !== -1) return true;
+    if (qCode.length >= 2) {
+      var names = shortNamesOf(course);
+      if (names.indexOf(qCode) !== -1) return 0;
+      if (names.some(function (a) { return a.indexOf(qCode) === 0; })) return 1;
+    }
+    if (qCode && course.code.toLowerCase().replace(/[^a-z0-9]/g, "").indexOf(qCode) !== -1) return 1;
     var hay = (course.code + " " + course.name + " " + course.faculty.join(" ")).toLowerCase();
-    return hay.indexOf(q) !== -1;
+    if (hay.indexOf(q) !== -1) return 2;
+    if (numeralsToDigits(hay).indexOf(numeralsToDigits(q)) !== -1) return 2;
+    return -1;
+  }
+
+  function matchesQuery(course, q) { return queryRank(course, q) !== -1; }
+
+  // Sort codes for a search: best matches first, then by code.
+  function sortByQuery(codes, q) {
+    var rank = {};
+    codes.forEach(function (code) { rank[code] = queryRank(D.courses[code], q); });
+    return codes.sort(function (a, b) {
+      return rank[a] - rank[b] || (a < b ? -1 : a > b ? 1 : 0);
+    });
   }
 
   // ---- theme toggle (system default; explicit choice persisted) ----
@@ -209,6 +281,9 @@
     DAY_ORDER: DAY_ORDER,
     AREA_LABELS: AREA_LABELS,
     matchesQuery: matchesQuery,
+    queryRank: queryRank,
+    sortByQuery: sortByQuery,
+    shortNames: shortNames,
     initThemeToggle: initThemeToggle,
     initSemesterSwitch: initSemesterSwitch,
     esc: esc,
